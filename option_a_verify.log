@@ -1,0 +1,850 @@
+============================================================
+[START] 2026-11-21 04:09:51 UTC
+Host: rh-verify-a (redacted GCE host) | CPUs: 32 | RAM: 251Gi
+============================================================
+[1/6] Installing dependencies (zstd, git, curl, time, build-essential)...
+Preconfiguring packages ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 80360 files and directories currently installed.)
+Preparing to unpack .../libc6_2.39-0ubuntu8.12_amd64.deb ...
+Unpacking libc6:amd64 (2.39-0ubuntu8.12) over (2.39-0ubuntu8.9) ...
+Setting up libc6:amd64 (2.39-0ubuntu8.12) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 80360 files and directories currently installed.)
+Preparing to unpack .../libc-bin_2.39-0ubuntu8.12_amd64.deb ...
+Unpacking libc-bin (2.39-0ubuntu8.12) over (2.39-0ubuntu8.9) ...
+Setting up libc-bin (2.39-0ubuntu8.12) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 80360 files and directories currently installed.)
+Preparing to unpack .../00-locales_2.39-0ubuntu8.12_all.deb ...
+Unpacking locales (2.39-0ubuntu8.12) over (2.39-0ubuntu8.9) ...
+Selecting previously unselected package binutils-common:amd64.
+Preparing to unpack .../01-binutils-common_2.42-4ubuntu2.10_amd64.deb ...
+Unpacking binutils-common:amd64 (2.42-4ubuntu2.10) ...
+Selecting previously unselected package libsframe1:amd64.
+Preparing to unpack .../02-libsframe1_2.42-4ubuntu2.10_amd64.deb ...
+Unpacking libsframe1:amd64 (2.42-4ubuntu2.10) ...
+Selecting previously unselected package libbinutils:amd64.
+Preparing to unpack .../03-libbinutils_2.42-4ubuntu2.10_amd64.deb ...
+Unpacking libbinutils:amd64 (2.42-4ubuntu2.10) ...
+Selecting previously unselected package libctf-nobfd0:amd64.
+Preparing to unpack .../04-libctf-nobfd0_2.42-4ubuntu2.10_amd64.deb ...
+Unpacking libctf-nobfd0:amd64 (2.42-4ubuntu2.10) ...
+Selecting previously unselected package libctf0:amd64.
+Preparing to unpack .../05-libctf0_2.42-4ubuntu2.10_amd64.deb ...
+Unpacking libctf0:amd64 (2.42-4ubuntu2.10) ...
+Selecting previously unselected package libgprofng0:amd64.
+Preparing to unpack .../06-libgprofng0_2.42-4ubuntu2.10_amd64.deb ...
+Unpacking libgprofng0:amd64 (2.42-4ubuntu2.10) ...
+Selecting previously unselected package binutils-x86-64-linux-gnu.
+Preparing to unpack .../07-binutils-x86-64-linux-gnu_2.42-4ubuntu2.10_amd64.deb ...
+Unpacking binutils-x86-64-linux-gnu (2.42-4ubuntu2.10) ...
+Selecting previously unselected package binutils.
+Preparing to unpack .../08-binutils_2.42-4ubuntu2.10_amd64.deb ...
+Unpacking binutils (2.42-4ubuntu2.10) ...
+Selecting previously unselected package libc-dev-bin.
+Preparing to unpack .../09-libc-dev-bin_2.39-0ubuntu8.12_amd64.deb ...
+Unpacking libc-dev-bin (2.39-0ubuntu8.12) ...
+Selecting previously unselected package linux-libc-dev:amd64.
+Preparing to unpack .../10-linux-libc-dev_6.8.0-151.151_amd64.deb ...
+Unpacking linux-libc-dev:amd64 (6.8.0-151.151) ...
+Selecting previously unselected package libcrypt-dev:amd64.
+Preparing to unpack .../11-libcrypt-dev_1%3a4.4.36-4build1_amd64.deb ...
+Unpacking libcrypt-dev:amd64 (1:4.4.36-4build1) ...
+Selecting previously unselected package rpcsvc-proto.
+Preparing to unpack .../12-rpcsvc-proto_1.4.2-0ubuntu7_amd64.deb ...
+Unpacking rpcsvc-proto (1.4.2-0ubuntu7) ...
+Selecting previously unselected package libc6-dev:amd64.
+Preparing to unpack .../13-libc6-dev_2.39-0ubuntu8.12_amd64.deb ...
+Unpacking libc6-dev:amd64 (2.39-0ubuntu8.12) ...
+Selecting previously unselected package gcc-13-base:amd64.
+Preparing to unpack .../14-gcc-13-base_13.3.0-6ubuntu2~24.04.1_amd64.deb ...
+Unpacking gcc-13-base:amd64 (13.3.0-6ubuntu2~24.04.1) ...
+Selecting previously unselected package libisl23:amd64.
+Preparing to unpack .../15-libisl23_0.26-3build1.1_amd64.deb ...
+Unpacking libisl23:amd64 (0.26-3build1.1) ...
+Selecting previously unselected package libmpc3:amd64.
+Preparing to unpack .../16-libmpc3_1.3.1-1build1.1_amd64.deb ...
+Unpacking libmpc3:amd64 (1.3.1-1build1.1) ...
+Selecting previously unselected package cpp-13-x86-64-linux-gnu.
+Preparing to unpack .../17-cpp-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04.1_amd64.deb ...
+Unpacking cpp-13-x86-64-linux-gnu (13.3.0-6ubuntu2~24.04.1) ...
+Selecting previously unselected package cpp-13.
+Preparing to unpack .../18-cpp-13_13.3.0-6ubuntu2~24.04.1_amd64.deb ...
+Unpacking cpp-13 (13.3.0-6ubuntu2~24.04.1) ...
+Selecting previously unselected package cpp-x86-64-linux-gnu.
+Preparing to unpack .../19-cpp-x86-64-linux-gnu_4%3a13.2.0-7ubuntu1_amd64.deb ...
+Unpacking cpp-x86-64-linux-gnu (4:13.2.0-7ubuntu1) ...
+Selecting previously unselected package cpp.
+Preparing to unpack .../20-cpp_4%3a13.2.0-7ubuntu1_amd64.deb ...
+Unpacking cpp (4:13.2.0-7ubuntu1) ...
+Selecting previously unselected package libcc1-0:amd64.
+Preparing to unpack .../21-libcc1-0_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+Unpacking libcc1-0:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Selecting previously unselected package libgomp1:amd64.
+Preparing to unpack .../22-libgomp1_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+Unpacking libgomp1:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Selecting previously unselected package libitm1:amd64.
+Preparing to unpack .../23-libitm1_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+Unpacking libitm1:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Selecting previously unselected package libatomic1:amd64.
+Preparing to unpack .../24-libatomic1_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+Unpacking libatomic1:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Selecting previously unselected package libasan8:amd64.
+Preparing to unpack .../25-libasan8_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+Unpacking libasan8:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Selecting previously unselected package liblsan0:amd64.
+Preparing to unpack .../26-liblsan0_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+Unpacking liblsan0:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Selecting previously unselected package libtsan2:amd64.
+Preparing to unpack .../27-libtsan2_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+Unpacking libtsan2:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Selecting previously unselected package libubsan1:amd64.
+Preparing to unpack .../28-libubsan1_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+Unpacking libubsan1:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Selecting previously unselected package libhwasan0:amd64.
+Preparing to unpack .../29-libhwasan0_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+Unpacking libhwasan0:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Selecting previously unselected package libquadmath0:amd64.
+Preparing to unpack .../30-libquadmath0_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+Unpacking libquadmath0:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Selecting previously unselected package libgcc-13-dev:amd64.
+Preparing to unpack .../31-libgcc-13-dev_13.3.0-6ubuntu2~24.04.1_amd64.deb ...
+Unpacking libgcc-13-dev:amd64 (13.3.0-6ubuntu2~24.04.1) ...
+Selecting previously unselected package gcc-13-x86-64-linux-gnu.
+Preparing to unpack .../32-gcc-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04.1_amd64.deb ...
+Unpacking gcc-13-x86-64-linux-gnu (13.3.0-6ubuntu2~24.04.1) ...
+Selecting previously unselected package gcc-13.
+Preparing to unpack .../33-gcc-13_13.3.0-6ubuntu2~24.04.1_amd64.deb ...
+Unpacking gcc-13 (13.3.0-6ubuntu2~24.04.1) ...
+Selecting previously unselected package gcc-x86-64-linux-gnu.
+Preparing to unpack .../34-gcc-x86-64-linux-gnu_4%3a13.2.0-7ubuntu1_amd64.deb ...
+Unpacking gcc-x86-64-linux-gnu (4:13.2.0-7ubuntu1) ...
+Selecting previously unselected package gcc.
+Preparing to unpack .../35-gcc_4%3a13.2.0-7ubuntu1_amd64.deb ...
+Unpacking gcc (4:13.2.0-7ubuntu1) ...
+Selecting previously unselected package libstdc++-13-dev:amd64.
+Preparing to unpack .../36-libstdc++-13-dev_13.3.0-6ubuntu2~24.04.1_amd64.deb ...
+Unpacking libstdc++-13-dev:amd64 (13.3.0-6ubuntu2~24.04.1) ...
+Selecting previously unselected package g++-13-x86-64-linux-gnu.
+Preparing to unpack .../37-g++-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04.1_amd64.deb ...
+Unpacking g++-13-x86-64-linux-gnu (13.3.0-6ubuntu2~24.04.1) ...
+Selecting previously unselected package g++-13.
+Preparing to unpack .../38-g++-13_13.3.0-6ubuntu2~24.04.1_amd64.deb ...
+Unpacking g++-13 (13.3.0-6ubuntu2~24.04.1) ...
+Selecting previously unselected package g++-x86-64-linux-gnu.
+Preparing to unpack .../39-g++-x86-64-linux-gnu_4%3a13.2.0-7ubuntu1_amd64.deb ...
+Unpacking g++-x86-64-linux-gnu (4:13.2.0-7ubuntu1) ...
+Selecting previously unselected package g++.
+Preparing to unpack .../40-g++_4%3a13.2.0-7ubuntu1_amd64.deb ...
+Unpacking g++ (4:13.2.0-7ubuntu1) ...
+Selecting previously unselected package make.
+Preparing to unpack .../41-make_4.3-4.1build2_amd64.deb ...
+Unpacking make (4.3-4.1build2) ...
+Selecting previously unselected package libdpkg-perl.
+Preparing to unpack .../42-libdpkg-perl_1.22.6ubuntu6.6_all.deb ...
+Unpacking libdpkg-perl (1.22.6ubuntu6.6) ...
+Selecting previously unselected package bzip2.
+Preparing to unpack .../43-bzip2_1.0.8-5.1ubuntu0.1_amd64.deb ...
+Unpacking bzip2 (1.0.8-5.1ubuntu0.1) ...
+Selecting previously unselected package lto-disabled-list.
+Preparing to unpack .../44-lto-disabled-list_47_all.deb ...
+Unpacking lto-disabled-list (47) ...
+Selecting previously unselected package dpkg-dev.
+Preparing to unpack .../45-dpkg-dev_1.22.6ubuntu6.6_all.deb ...
+Unpacking dpkg-dev (1.22.6ubuntu6.6) ...
+Selecting previously unselected package build-essential.
+Preparing to unpack .../46-build-essential_12.10ubuntu1_amd64.deb ...
+Unpacking build-essential (12.10ubuntu1) ...
+Selecting previously unselected package libfakeroot:amd64.
+Preparing to unpack .../47-libfakeroot_1.33-1_amd64.deb ...
+Unpacking libfakeroot:amd64 (1.33-1) ...
+Selecting previously unselected package fakeroot.
+Preparing to unpack .../48-fakeroot_1.33-1_amd64.deb ...
+Unpacking fakeroot (1.33-1) ...
+Selecting previously unselected package fonts-dejavu-mono.
+Preparing to unpack .../49-fonts-dejavu-mono_2.37-8_all.deb ...
+Unpacking fonts-dejavu-mono (2.37-8) ...
+Selecting previously unselected package fonts-dejavu-core.
+Preparing to unpack .../50-fonts-dejavu-core_2.37-8_all.deb ...
+Unpacking fonts-dejavu-core (2.37-8) ...
+Selecting previously unselected package fontconfig-config.
+Preparing to unpack .../51-fontconfig-config_2.15.0-1.1ubuntu2_amd64.deb ...
+Unpacking fontconfig-config (2.15.0-1.1ubuntu2) ...
+Selecting previously unselected package libalgorithm-diff-perl.
+Preparing to unpack .../52-libalgorithm-diff-perl_1.201-1_all.deb ...
+Unpacking libalgorithm-diff-perl (1.201-1) ...
+Selecting previously unselected package libalgorithm-diff-xs-perl:amd64.
+Preparing to unpack .../53-libalgorithm-diff-xs-perl_0.04-8build3_amd64.deb ...
+Unpacking libalgorithm-diff-xs-perl:amd64 (0.04-8build3) ...
+Selecting previously unselected package libalgorithm-merge-perl.
+Preparing to unpack .../54-libalgorithm-merge-perl_0.08-5_all.deb ...
+Unpacking libalgorithm-merge-perl (0.08-5) ...
+Selecting previously unselected package libaom3:amd64.
+Preparing to unpack .../55-libaom3_3.8.2-2ubuntu0.2_amd64.deb ...
+Unpacking libaom3:amd64 (3.8.2-2ubuntu0.2) ...
+Selecting previously unselected package libfontconfig1:amd64.
+Preparing to unpack .../56-libfontconfig1_2.15.0-1.1ubuntu2_amd64.deb ...
+Unpacking libfontconfig1:amd64 (2.15.0-1.1ubuntu2) ...
+Selecting previously unselected package libsharpyuv0:amd64.
+Preparing to unpack .../57-libsharpyuv0_1.3.2-0.4build3_amd64.deb ...
+Unpacking libsharpyuv0:amd64 (1.3.2-0.4build3) ...
+Selecting previously unselected package libheif-plugin-aomdec:amd64.
+Preparing to unpack .../58-libheif-plugin-aomdec_1.17.6-1ubuntu4.9_amd64.deb ...
+Unpacking libheif-plugin-aomdec:amd64 (1.17.6-1ubuntu4.9) ...
+Selecting previously unselected package libheif1:amd64.
+Preparing to unpack .../59-libheif1_1.17.6-1ubuntu4.9_amd64.deb ...
+Unpacking libheif1:amd64 (1.17.6-1ubuntu4.9) ...
+Selecting previously unselected package libjpeg-turbo8:amd64.
+Preparing to unpack .../60-libjpeg-turbo8_2.1.5-2ubuntu2_amd64.deb ...
+Unpacking libjpeg-turbo8:amd64 (2.1.5-2ubuntu2) ...
+Selecting previously unselected package libjpeg8:amd64.
+Preparing to unpack .../61-libjpeg8_8c-2ubuntu11_amd64.deb ...
+Unpacking libjpeg8:amd64 (8c-2ubuntu11) ...
+Selecting previously unselected package libdeflate0:amd64.
+Preparing to unpack .../62-libdeflate0_1.19-1build1.1_amd64.deb ...
+Unpacking libdeflate0:amd64 (1.19-1build1.1) ...
+Selecting previously unselected package libjbig0:amd64.
+Preparing to unpack .../63-libjbig0_2.1-6.1ubuntu2_amd64.deb ...
+Unpacking libjbig0:amd64 (2.1-6.1ubuntu2) ...
+Selecting previously unselected package liblerc4:amd64.
+Preparing to unpack .../64-liblerc4_4.0.0+ds-4ubuntu2_amd64.deb ...
+Unpacking liblerc4:amd64 (4.0.0+ds-4ubuntu2) ...
+Selecting previously unselected package libwebp7:amd64.
+Preparing to unpack .../65-libwebp7_1.3.2-0.4build3_amd64.deb ...
+Unpacking libwebp7:amd64 (1.3.2-0.4build3) ...
+Selecting previously unselected package libtiff6:amd64.
+Preparing to unpack .../66-libtiff6_4.5.1+git230720-4ubuntu2.5_amd64.deb ...
+Unpacking libtiff6:amd64 (4.5.1+git230720-4ubuntu2.5) ...
+Selecting previously unselected package libxpm4:amd64.
+Preparing to unpack .../67-libxpm4_1%3a3.5.17-1ubuntu0.24.04.2_amd64.deb ...
+Unpacking libxpm4:amd64 (1:3.5.17-1ubuntu0.24.04.2) ...
+Selecting previously unselected package libgd3:amd64.
+Preparing to unpack .../68-libgd3_2.3.3-9ubuntu5_amd64.deb ...
+Unpacking libgd3:amd64 (2.3.3-9ubuntu5) ...
+Selecting previously unselected package libc-devtools.
+Preparing to unpack .../69-libc-devtools_2.39-0ubuntu8.12_amd64.deb ...
+Unpacking libc-devtools (2.39-0ubuntu8.12) ...
+Selecting previously unselected package libfile-fcntllock-perl.
+Preparing to unpack .../70-libfile-fcntllock-perl_0.22-4ubuntu5_amd64.deb ...
+Unpacking libfile-fcntllock-perl (0.22-4ubuntu5) ...
+Selecting previously unselected package libheif-plugin-aomenc:amd64.
+Preparing to unpack .../71-libheif-plugin-aomenc_1.17.6-1ubuntu4.9_amd64.deb ...
+Unpacking libheif-plugin-aomenc:amd64 (1.17.6-1ubuntu4.9) ...
+Preparing to unpack .../72-linux-tools-common_6.8.0-151.151_all.deb ...
+Unpacking linux-tools-common (6.8.0-151.151) over (6.8.0-149.149) ...
+Selecting previously unselected package manpages-dev.
+Preparing to unpack .../73-manpages-dev_6.7-2_all.deb ...
+Unpacking manpages-dev (6.7-2) ...
+Setting up libsharpyuv0:amd64 (1.3.2-0.4build3) ...
+Setting up libaom3:amd64 (3.8.2-2ubuntu0.2) ...
+Setting up manpages-dev (6.7-2) ...
+Setting up lto-disabled-list (47) ...
+Setting up liblerc4:amd64 (4.0.0+ds-4ubuntu2) ...
+Setting up libxpm4:amd64 (1:3.5.17-1ubuntu0.24.04.2) ...
+Setting up libfile-fcntllock-perl (0.22-4ubuntu5) ...
+Setting up libalgorithm-diff-perl (1.201-1) ...
+Setting up binutils-common:amd64 (2.42-4ubuntu2.10) ...
+Setting up libdeflate0:amd64 (1.19-1build1.1) ...
+Setting up linux-libc-dev:amd64 (6.8.0-151.151) ...
+Setting up libctf-nobfd0:amd64 (2.42-4ubuntu2.10) ...
+Setting up libgomp1:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Setting up bzip2 (1.0.8-5.1ubuntu0.1) ...
+Setting up locales (2.39-0ubuntu8.12) ...
+Generating locales (this might take a while)...
+  en_US.UTF-8... done
+Generation complete.
+Setting up libjbig0:amd64 (2.1-6.1ubuntu2) ...
+Setting up libsframe1:amd64 (2.42-4ubuntu2.10) ...
+Setting up libfakeroot:amd64 (1.33-1) ...
+Setting up fakeroot (1.33-1) ...
+update-alternatives: using /usr/bin/fakeroot-sysv to provide /usr/bin/fakeroot (fakeroot) in auto mode
+Setting up rpcsvc-proto (1.4.2-0ubuntu7) ...
+Setting up gcc-13-base:amd64 (13.3.0-6ubuntu2~24.04.1) ...
+Setting up make (4.3-4.1build2) ...
+Setting up libquadmath0:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Setting up fonts-dejavu-mono (2.37-8) ...
+Setting up libmpc3:amd64 (1.3.1-1build1.1) ...
+Setting up libatomic1:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Setting up fonts-dejavu-core (2.37-8) ...
+Setting up libjpeg-turbo8:amd64 (2.1.5-2ubuntu2) ...
+Setting up libdpkg-perl (1.22.6ubuntu6.6) ...
+Setting up libwebp7:amd64 (1.3.2-0.4build3) ...
+Setting up libubsan1:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Setting up libhwasan0:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Setting up libcrypt-dev:amd64 (1:4.4.36-4build1) ...
+Setting up libasan8:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Setting up libtsan2:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Setting up libbinutils:amd64 (2.42-4ubuntu2.10) ...
+Setting up libisl23:amd64 (0.26-3build1.1) ...
+Setting up libc-dev-bin (2.39-0ubuntu8.12) ...
+Setting up linux-tools-common (6.8.0-151.151) ...
+Setting up libalgorithm-diff-xs-perl:amd64 (0.04-8build3) ...
+Setting up libcc1-0:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Setting up liblsan0:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Setting up libitm1:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+Setting up libalgorithm-merge-perl (0.08-5) ...
+Setting up libctf0:amd64 (2.42-4ubuntu2.10) ...
+Setting up libjpeg8:amd64 (8c-2ubuntu11) ...
+Setting up cpp-13-x86-64-linux-gnu (13.3.0-6ubuntu2~24.04.1) ...
+Setting up fontconfig-config (2.15.0-1.1ubuntu2) ...
+Setting up libgprofng0:amd64 (2.42-4ubuntu2.10) ...
+Setting up libgcc-13-dev:amd64 (13.3.0-6ubuntu2~24.04.1) ...
+Setting up libtiff6:amd64 (4.5.1+git230720-4ubuntu2.5) ...
+Setting up libc6-dev:amd64 (2.39-0ubuntu8.12) ...
+Setting up libstdc++-13-dev:amd64 (13.3.0-6ubuntu2~24.04.1) ...
+Setting up binutils-x86-64-linux-gnu (2.42-4ubuntu2.10) ...
+Setting up cpp-x86-64-linux-gnu (4:13.2.0-7ubuntu1) ...
+Setting up cpp-13 (13.3.0-6ubuntu2~24.04.1) ...
+Setting up gcc-13-x86-64-linux-gnu (13.3.0-6ubuntu2~24.04.1) ...
+Setting up binutils (2.42-4ubuntu2.10) ...
+Setting up dpkg-dev (1.22.6ubuntu6.6) ...
+Setting up gcc-13 (13.3.0-6ubuntu2~24.04.1) ...
+Setting up cpp (4:13.2.0-7ubuntu1) ...
+Setting up g++-13-x86-64-linux-gnu (13.3.0-6ubuntu2~24.04.1) ...
+Setting up gcc-x86-64-linux-gnu (4:13.2.0-7ubuntu1) ...
+Setting up gcc (4:13.2.0-7ubuntu1) ...
+Setting up g++-x86-64-linux-gnu (4:13.2.0-7ubuntu1) ...
+Setting up g++-13 (13.3.0-6ubuntu2~24.04.1) ...
+Setting up g++ (4:13.2.0-7ubuntu1) ...
+update-alternatives: using /usr/bin/g++ to provide /usr/bin/c++ (c++) in auto mode
+Setting up build-essential (12.10ubuntu1) ...
+Setting up libheif-plugin-aomdec:amd64 (1.17.6-1ubuntu4.9) ...
+Setting up libheif1:amd64 (1.17.6-1ubuntu4.9) ...
+Setting up libheif-plugin-aomenc:amd64 (1.17.6-1ubuntu4.9) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+Processing triggers for sgml-base (1.31) ...
+Setting up libfontconfig1:amd64 (2.15.0-1.1ubuntu2) ...
+Setting up libgd3:amd64 (2.3.3-9ubuntu5) ...
+Setting up libc-devtools (2.39-0ubuntu8.12) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+ systemctl restart chrony.service cron.service google-guest-agent.service google-osconfig-agent.service multipathd.service packagekit.service polkit.service rsyslog.service snapd.service ssh.service systemd-journald.service systemd-networkd.service systemd-resolved.service systemd-udevd.service
+
+Service restarts being deferred:
+ /etc/needrestart/restart.d/dbus.service
+ systemctl restart getty@tty1.service
+ systemctl restart networkd-dispatcher.service
+ systemctl restart serial-getty@ttyS0.service
+ systemctl restart systemd-logind.service
+ systemctl restart unattended-upgrades.service
+
+No containers need to be restarted.
+
+User sessions running outdated binaries:
+ rhverify @ session #4: bash[2084], sshd[2034,2083]
+ rhverify @ user manager service: systemd[1839]
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+[2/6] Installing elan & Lean v4.36.0 in parallel with downloading exports...
+[DL] Downloading challenge.ndjson.zst (47 MB)...
+info: downloading installer
+info: default toolchain set to 'leanprover/lean4:v4.36.0'
+warning: could not canonicalize path: '/home/rhverify/.elan/toolchains'
+warning: could not canonicalize path: '/home/rhverify/.elan/toolchains'
+warning: could not canonicalize path: '/home/rhverify/.elan/toolchains'
+[DL] challenge.ndjson.zst done.
+[DL] Downloading solution.ndjson.zst (7.7 GB)...
+info: downloading https://releases.lean-lang.org/lean4/v4.36.0/lean-4.36.0-linux.tar.zst
+info: installing /home/rhverify/.elan/toolchains/leanprover--lean4---v4.36.0
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+[3/6] Cloning and building leanprover/con-leche (branch: compare)...
+274f01384 Merge task #627: the challenge states the runs' theorems with the binary's functions as holes; the self-compare
+✔ [2/593] Built «con-leche»/nat_hash.o (78ms)
+✔ [3/593] Built «con-leche»/libconleche_native (29ms)
+✔ [4/593] Built ConLeche.Kernel.PtrDecEq (284ms)
+✔ [6/593] Built ConLeche.Kernel.Exclusive (250ms)
+✔ [8/593] Built ConLeche.Kernel.NatHash (226ms)
+✔ [10/593] Built ConLeche.Kernel.Error (304ms)
+✔ [12/593] Built ConLeche.Kernel.NatHash:c.o (98ms)
+✔ [13/593] Built ConLeche.Frontend.Pace (322ms)
+✔ [15/593] Built ConLeche.Kernel.PtrDecEq:c.o (109ms)
+✔ [16/593] Built ConLeche.Kernel.Exclusive:c.o (109ms)
+✔ [17/593] Built ConLecheNative:shared (63ms)
+✔ [18/593] Built ConLeche.Verify.ExceptBind (269ms)
+✔ [20/593] Built ConLeche.Kernel.Error:c.o (148ms)
+✔ [21/593] Built ConLeche.Verify.ExceptBind:c.o (91ms)
+✔ [22/593] Built ConLeche.Frontend.Pace:c.o (221ms)
+✔ [23/593] Built ConLeche.Frontend.Export (303ms)
+✔ [25/593] Built ConLeche.Driver.Schedule.Engine (497ms)
+✔ [27/593] Built ConLeche.Driver.Schedule.Proc (500ms)
+✔ [29/593] Built ConLeche.Frontend.Olean.Progress (354ms)
+✔ [31/593] Built ConLeche.Driver.Stats (637ms)
+✔ [33/593] Built ConLeche.Frontend.Export:c.o (114ms)
+✔ [34/593] Built ConLeche.Kernel.Name (614ms)
+✔ [36/593] Built ConLeche.Frontend.CheckerIO (828ms)
+✔ [38/593] Built ConLeche.Modular.Generic (762ms)
+✔ [40/593] Built ConLeche.Frontend.Olean.Progress:c.o (236ms)
+✔ [41/593] Built ConLeche.Modular.Generic:c.o (91ms)
+✔ [42/593] Built ConLeche.Frontend.Scan.Types (1.0s)
+✔ [44/593] Built ConLeche.Driver.Schedule.Proc:c.o (398ms)
+✔ [45/593] Built ConLeche.Kernel.PropWhen (398ms)
+✔ [47/593] Built ConLeche.Kernel.Name:c.o (351ms)
+✔ [48/593] Built ConLeche.Driver.Stats:c.o (526ms)
+✔ [49/593] Built ConLeche.Driver.Schedule.Engine:c.o (621ms)
+✔ [50/593] Built ConLeche.Kernel.PropWhen:c.o (240ms)
+✔ [51/593] Built ConLeche.Frontend.Olean.Region (895ms)
+✔ [53/593] Built ConLeche.Verify.Frontend.ModelIO (982ms)
+✔ [55/593] Built ConLeche.Frontend.CheckerIO:c.o (1.0s)
+✔ [56/593] Built ConLeche.Frontend.Scan.Types:c.o (1.0s)
+✔ [57/593] Built ConLeche.Verify.Frontend.ModelIO:c.o (236ms)
+✔ [58/593] Built ConLeche.Frontend.Olean.Region:c.o (868ms)
+✔ [59/593] Built ConLeche.Kernel.Expr (2.4s)
+✔ [61/593] Built ConLeche.Cached.ExprNodes (295ms)
+✔ [63/593] Built ConLeche.Kernel.NatOpPinSet (322ms)
+✔ [65/593] Built ConLeche.Kernel.Inductives.FieldTele (313ms)
+✔ [67/593] Built ConLeche.Cached.ExprNodes:c.o (91ms)
+✔ [68/593] Built ConLeche.Kernel.NatOpPinSet:c.o (87ms)
+✔ [69/593] Built ConLeche.Kernel.Inductives.FieldTele:c.o (181ms)
+✔ [70/593] Built ConLeche.Kernel.Env (1.2s)
+✔ [72/593] Built ConLeche.Kernel.Expr:c.o (1.4s)
+✔ [73/593] Built ConLeche.Frontend.ParseResult (291ms)
+✔ [75/593] Built ConLeche.Kernel.Basis.Names (329ms)
+✔ [77/593] Built ConLeche.Frontend.ParseResult:c.o (104ms)
+✔ [78/593] Built ConLeche.PinGen.Dump (1.6s)
+✔ [80/593] Built ConLeche.Driver.Schedule.Worker (568ms)
+✔ [82/593] Built ConLeche.Kernel.Basis.Names:c.o (180ms)
+✔ [83/593] Built ConLeche.Kernel.Basis.Builder (308ms)
+✔ [85/593] Built ConLeche.Kernel.Basis.Builder:c.o (143ms)
+✔ [86/593] Built ConLeche.Kernel.Basis.Eq (326ms)
+✔ [88/593] Built ConLeche.Kernel.Basis.False (286ms)
+✔ [90/593] Built ConLeche.Kernel.StdAxioms (421ms)
+✔ [92/593] Built ConLeche.Kernel.Basis.Nat (433ms)
+✔ [94/593] Built ConLeche.Kernel.Basis.Empty (373ms)
+✔ [96/593] Built ConLeche.Kernel.Basis.Quot (404ms)
+✔ [98/593] Built ConLeche.Kernel.Basis.And (410ms)
+✔ [100/593] Built ConLeche.Kernel.TrustPins (378ms)
+✔ [102/593] Built ConLeche.Kernel.Basis.False:c.o (127ms)
+✔ [103/593] Built ConLeche.Driver.Schedule.Log (595ms)
+✔ [105/593] Built ConLeche.Kernel.Basis.Eq:c.o (166ms)
+✔ [106/593] Built ConLeche.Kernel.Basis.Empty:c.o (121ms)
+✔ [107/593] Built ConLeche.Kernel.TrustPins:c.o (102ms)
+✔ [108/593] Built ConLeche.Kernel.Basis.Quot:c.o (232ms)
+✔ [109/593] Built ConLeche.Kernel.Basis.And:c.o (229ms)
+✔ [110/593] Built ConLeche.Kernel.Env:c.o (1.3s)
+✔ [111/593] Built ConLeche.Kernel.StdAxioms:c.o (318ms)
+✔ [112/593] Built ConLeche.Kernel.Basis.Nat:c.o (225ms)
+✔ [113/593] Built ConLeche.Driver.Schedule.Worker:c.o (785ms)
+✔ [114/593] Built ConLeche.Frontend.Olean.Spec (1.5s)
+✔ [116/593] Built ConLeche.Driver.Schedule.Log:c.o (631ms)
+✔ [117/593] Built ConLeche.Frontend.Olean.Header (407ms)
+✔ [119/593] Built ConLeche.Kernel.Canon (2.2s)
+✔ [121/593] Built ConLeche.Frontend.Olean.Header:c.o (302ms)
+✔ [122/593] Built ConLeche.Frontend.Olean.Fast (1.4s)
+✔ [124/593] Built ConLeche.PinGen.Dump:c.o (2.6s)
+✔ [125/593] Built ConLeche.Kernel.Canon:c.o (1.2s)
+✔ [126/593] Built ConLeche.Frontend.Olean.Sparse (918ms)
+✔ [128/593] Built ConLeche.Kernel.Level (5.1s)
+✔ [130/593] Built ConLeche.Frontend.Olean.Reads (449ms)
+✔ [132/593] Built ConLeche.Kernel.Basis (409ms)
+✔ [134/593] Built ConLeche.Frontend.Olean.View (559ms)
+✔ [136/593] Built ConLeche.Kernel.Basis:c.o (500ms)
+✔ [137/593] Built ConLeche.Kernel.Level:c.o (977ms)
+✔ [138/593] Built ConLeche.Verify.Level (1.1s)
+✔ [140/593] Built ConLeche.Frontend.Olean.Reads:c.o (789ms)
+✔ [141/593] Built ConLeche.Frontend.Olean.View:c.o (430ms)
+✔ [142/593] Built ConLeche.Frontend.Olean.Lazy (868ms)
+✔ [144/593] Built ConLeche.Verify.Level:c.o (731ms)
+✔ [145/593] Built ConLeche.Frontend.Olean.Merge (450ms)
+✔ [147/593] Built ConLeche.Frontend.Olean.Spec:c.o (4.7s)
+✔ [148/593] Built ConLeche.Frontend.Olean.Sparse:c.o (2.3s)
+✔ [149/593] Built ConLeche.Frontend.Olean.Module (685ms)
+✔ [151/593] Built ConLeche.Kernel.ExprOps (2.5s)
+✔ [153/593] Built ConLeche.Frontend.Olean.Merge:c.o (377ms)
+✔ [154/593] Built ConLeche.Verify.Inductives.NestedRead (297ms)
+✔ [156/593] Built ConLeche.Kernel.Inductives.IotaEq (406ms)
+✔ [158/593] Built ConLeche.Verify.InstList (352ms)
+✔ [160/593] Built ConLeche.Verify.Inductives.NestedRead:c.o (92ms)
+✔ [161/593] Built ConLeche.Kernel.PropRead (478ms)
+✔ [163/593] Built ConLeche.Verify.InstList:c.o (109ms)
+✔ [164/593] Built ConLeche.Frontend.Olean.Files (820ms)
+✔ [166/593] Built ConLeche.Kernel.PropRead:c.o (383ms)
+✔ [167/593] Built ConLeche.Kernel.Inductives.IotaEq:c.o (486ms)
+✔ [168/593] Built ConLeche.Frontend.Olean.Module:c.o (1.0s)
+✔ [169/593] Built ConLeche.Frontend.Olean.Snapshot (336ms)
+✔ [171/593] Built ConLeche.Frontend.Olean.Closure (399ms)
+✔ [173/593] Built ConLeche.Frontend.Olean.Snapshot:c.o (92ms)
+✔ [174/593] Built ConLeche.Kernel.CoreDefs (923ms)
+✔ [176/593] Built ConLeche.Verify.Shift (1.4s)
+✔ [178/593] Built ConLeche.Driver.CmpReq (291ms)
+✔ [180/593] Built ConLeche.Frontend.Olean.Closure:c.o (287ms)
+✔ [181/593] Built ConLeche.Driver.CmpReq:c.o (98ms)
+✔ [182/593] Built ConLeche.Frontend.Olean.Emit (1.9s)
+✔ [184/593] Built ConLeche.Frontend.Olean.Lazy:c.o (2.4s)
+✔ [185/593] Built ConLeche.Frontend.Olean.Files:c.o (860ms)
+✔ [186/593] Built ConLeche.Frontend.Olean.Levels (615ms)
+✔ [188/593] Built ConLeche.Verify.Cached.Erase (328ms)
+✔ [190/593] Built ConLeche.Verify.Shift:c.o (463ms)
+✔ [191/593] Built ConLeche.Verify.Cached.Erase:c.o (134ms)
+✔ [192/593] Built ConLeche.Kernel.ExprOps:c.o (1.0s)
+✔ [193/593] Built ConLeche.Verify.AbstractRange (706ms)
+✔ [195/593] Built ConLeche.Verify.AbstractRange:c.o (116ms)
+✔ [196/593] Built ConLeche.Frontend.Olean.Levels:c.o (630ms)
+✔ [197/593] Built ConLeche.Frontend.Olean.Index (926ms)
+✔ [199/593] Built ConLeche.Frontend.Scan.Fast (12s)
+✔ [201/593] Built ConLeche.Frontend.Olean.Emit:c.o (1.4s)
+✔ [202/593] Built ConLeche.Verify.PropRead (1.7s)
+✔ [204/593] Built ConLeche.Kernel.Core (1.8s)
+✔ [206/593] Built ConLeche.Kernel.CoreDefs:c.o (1.9s)
+✔ [207/593] Built ConLeche.Verify.PropRead:c.o (433ms)
+✔ [208/593] Built ConLeche.Kernel.TrustAxioms (425ms)
+✔ [210/593] Built ConLeche.Kernel.Inductives.StructParts (379ms)
+✔ [212/593] Built ConLeche.Verify.StrLitExpr (406ms)
+✔ [214/593] Built ConLeche.Verify.StrLitExpr:c.o (153ms)
+✔ [215/593] Built ConLeche.Frontend.Olean.Index:c.o (1.1s)
+✔ [216/593] Built ConLeche.Kernel.Inductives.StructParts:c.o (240ms)
+✔ [217/593] Built ConLeche.Frontend.NatOpGround (738ms)
+✔ [219/593] Built ConLeche.Kernel.TrustAxioms:c.o (334ms)
+✔ [220/593] Built ConLeche.Kernel.Inductives.SumParts (448ms)
+✔ [222/593] Built ConLeche.Kernel.TypeChecker (864ms)
+✔ [224/593] Built ConLeche.Kernel.FEnv (912ms)
+✔ [226/593] Built ConLeche.Frontend.Prepare (381ms)
+✔ [228/593] Built ConLeche.Verify.EnvWF (1.2s)
+✔ [230/593] Built ConLeche.Kernel.Inductives.SumParts:c.o (255ms)
+✔ [231/593] Built ConLeche.Frontend.Prepare:c.o (197ms)
+✔ [232/593] Built ConLeche.Frontend.NatOpGround:c.o (764ms)
+✔ [233/593] Built ConLeche.Verify.EnvWF:c.o (331ms)
+✔ [234/593] Built ConLeche.Kernel.CoreIO (774ms)
+✔ [236/593] Built ConLeche.Kernel.FEnv:c.o (767ms)
+✔ [237/593] Built ConLeche.Verify.Subst (3.7s)
+✔ [239/593] Built ConLeche.Verify.InstLevels (492ms)
+✔ [241/593] Built ConLeche.Verify.Subst:c.o (478ms)
+✔ [242/593] Built ConLeche.Verify.Knot (845ms)
+✔ [244/593] Built ConLeche.Verify.InstLevels:c.o (130ms)
+✔ [245/593] Built ConLeche.Verify.Knot:c.o (304ms)
+✔ [246/593] Built ConLeche.Verify.Abstract (848ms)
+✔ [248/593] Built ConLeche.Verify.Abstract:c.o (185ms)
+✔ [249/593] Built ConLeche.Frontend.Scan.Naive (3.0s)
+✔ [251/593] Built ConLeche.Verify.Leaves (500ms)
+✔ [253/593] Built ConLeche.Kernel.Core:c.o (3.9s)
+✔ [254/593] Built ConLeche.Verify.Leaves:c.o (91ms)
+✔ [255/593] Built ConLeche.Frontend.Olean.Fast:c.o (11s)
+✔ [256/593] Built ConLeche.Verify.InstSpine (581ms)
+✔ [258/593] Built ConLeche.Frontend.Scan.Equiv.Kit (677ms)
+✔ [260/593] Built ConLeche.Verify.InstSpine:c.o (206ms)
+✔ [261/593] Built ConLeche.Frontend.Scan.Equiv.Kit:c.o (266ms)
+✔ [262/593] Built ConLeche.Kernel.TypeChecker:c.o (3.9s)
+✔ [263/593] Built ConLeche.Verify.IotaReduct (565ms)
+✔ [265/593] Built ConLeche.Verify.IotaReduct:c.o (90ms)
+✔ [266/593] Built ConLeche.Kernel.CoreIO:c.o (3.0s)
+✔ [267/593] Built ConLeche.Frontend.Scan.Equiv.Scalars (1.8s)
+✔ [269/593] Built ConLeche.Frontend.Scan.Equiv.Scalars:c.o (183ms)
+✔ [270/593] Built ConLeche.Frontend.Scan.Fast:c.o (8.1s)
+✔ [271/593] Built ConLeche.Frontend.Scan.Naive:c.o (4.4s)
+✔ [272/593] Built ConLeche.Cached.ExprOpsC (11s)
+✔ [274/593] Built ConLeche.Cached.StateC (1.3s)
+✔ [276/593] Built ConLeche.Cached.StateC:c.o (2.2s)
+✔ [277/593] Built ConLeche.Verify.Cached.OpsC (4.1s)
+✔ [279/593] Built ConLeche.Verify.Cached.OpsC:c.o (102ms)
+✔ [280/593] Built ConLeche.Frontend.Scan.Equiv.Keys (10s)
+✔ [282/593] Built ConLeche.Frontend.Scan.Equiv.Keys:c.o (689ms)
+✔ [283/593] Built ConLeche.Kernel.NatOpPins (26s)
+✔ [285/593] Built ConLeche.Kernel.CheckerBase (382ms)
+✔ [287/593] Built ConLeche.Verify.PairM (15s)
+✔ [289/593] Built ConLeche.Kernel.Inductives.StructInstall (324ms)
+✔ [291/593] Built ConLeche.Kernel.CheckerBase:c.o (384ms)
+✔ [292/593] Built ConLeche.Kernel.Inductives.StructInstall:c.o (190ms)
+✔ [293/593] Built ConLeche.Kernel.Inductives.SumInstall (386ms)
+✔ [295/593] Built ConLeche.Verify.Mono (513ms)
+✔ [297/593] Built ConLeche.Verify.Mono:c.o (84ms)
+✔ [298/593] Built ConLeche.Kernel.Inductives.SumInstall:c.o (412ms)
+✔ [299/593] Built ConLeche.Kernel.Inductives.Positivity (1.2s)
+✔ [301/593] Built ConLeche.Kernel.Inductives.BlockShape (719ms)
+✔ [303/593] Built ConLeche.Kernel.Inductives.BlockRec (298ms)
+✔ [305/593] Built ConLeche.Kernel.Inductives.BlockRec:c.o (124ms)
+✔ [306/593] Built ConLeche.Kernel.Inductives.ClassRead (480ms)
+✔ [308/593] Built ConLeche.Verify.PairM:c.o (2.4s)
+✔ [309/593] Built ConLeche.Kernel.Inductives.RecCheck (795ms)
+✔ [311/593] Built ConLeche.Verify.Inductives.BlockShapeInv (889ms)
+✔ [313/593] Built ConLeche.Kernel.Inductives.BlockInstall (690ms)
+✔ [315/593] Built ConLeche.Kernel.Inductives.ClassRead:c.o (494ms)
+✔ [316/593] Built ConLeche.Verify.Inductives.BlockShapeInv:c.o (297ms)
+✔ [317/593] Built ConLeche.Kernel.Inductives.BlockShape:c.o (1.4s)
+✔ [318/593] Built ConLeche.Kernel.Install (511ms)
+✔ [320/593] Built ConLeche.Kernel.Inductives.Positivity:c.o (2.3s)
+✔ [321/593] Built ConLeche.Kernel.Checker (773ms)
+✔ [323/593] Built ConLeche.Kernel.Inductives.BlockInstall:c.o (802ms)
+✔ [324/593] Built ConLeche.Cached.Needs (456ms)
+✔ [326/593] Built ConLeche.Kernel.Install:c.o (401ms)
+✔ [327/593] Built ConLeche.Kernel.Inductives.IotaRead (480ms)
+✔ [329/593] Built ConLeche.Kernel.Inductives.RecCheck:c.o (1.3s)
+✔ [330/593] Built ConLeche.Cached.Needs:c.o (285ms)
+✔ [331/593] Built ConLeche.Kernel.DeclCheck (585ms)
+✔ [333/593] Built ConLeche.Kernel.Checker:c.o (806ms)
+✔ [334/593] Built ConLeche.Kernel.Inductives.IotaRead:c.o (605ms)
+✔ [335/593] Built ConLeche.Verify.EnvBound (351ms)
+✔ [337/593] Built ConLeche.Kernel.Inductives.StreamRecs (509ms)
+✔ [339/593] Built ConLeche.Verify.EnvBound:c.o (126ms)
+✔ [340/593] Built ConLeche.Kernel.DeclCheck:c.o (806ms)
+✔ [341/593] Built ConLeche.Kernel.Inductives.GenRec (904ms)
+✔ [343/593] Built ConLeche.Verify.Extend.Inversions (1.4s)
+✔ [345/593] Built ConLeche.Verify.Extend.Inversions:c.o (105ms)
+✔ [346/593] Built ConLeche.Kernel.Inductives.StreamRecs:c.o (671ms)
+✔ [347/593] Built ConLeche.Kernel.Inductives.BlockTail (486ms)
+✔ [349/593] Built ConLeche.Verify.CheckerF (1.1s)
+✔ [351/593] Built ConLeche.Kernel.Inductives.BlockTail:c.o (329ms)
+✔ [352/593] Built ConLeche.Kernel.CheckDecl (395ms)
+✔ [354/593] Built ConLeche.Verify.Cached.IndWalksC (946ms)
+✔ [356/593] Built ConLeche.Verify.InferLemmas (5.4s)
+✔ [358/593] Built ConLeche.Kernel.CheckDecl:c.o (294ms)
+✔ [359/593] Built ConLeche.Verify.Cached.IndWalksC:c.o (345ms)
+✔ [360/593] Built ConLeche.Verify.CheckerF:c.o (754ms)
+✔ [361/593] Built ConLeche.Verify.InferIOLemmas (624ms)
+✔ [363/593] Built ConLeche.Verify.InferLemmas:c.o (599ms)
+✔ [364/593] Built ConLeche.Kernel.Inductives.GenRec:c.o (1.7s)
+✔ [365/593] Built ConLeche.Verify.InferIOLemmas:c.o (141ms)
+✔ [366/593] Built ConLeche.Verify.InferLeaves (1.6s)
+✔ [368/593] Built ConLeche.Verify.InferLeaves:c.o (141ms)
+✔ [369/593] Built ConLeche.Verify.InferIOLeaves (498ms)
+✔ [371/593] Built ConLeche.Verify.InferIOLeaves:c.o (111ms)
+✔ [372/593] Built ConLeche.Cached.ExprOpsC:c.o (16s)
+✔ [373/593] Built ConLeche.Verify.Deep (5.7s)
+✔ [375/593] Built ConLeche.Verify.Deep:c.o (760ms)
+✔ [376/593] Built ConLeche.Frontend.Scan.Equiv.Objects (19s)
+✔ [378/593] Built ConLeche.Frontend.Scan.Equiv.Objects:c.o (3.9s)
+✔ [379/593] Built ConLeche.Verify.Fueled (8.7s)
+✔ [381/593] Built ConLeche.Verify.Fueled:c.o (1.6s)
+✔ [382/593] Built ConLeche.Kernel.NatOpPins:c.o (44s)
+✔ [383/593] Built ConLeche.Frontend.Scan.Equiv (40s)
+✔ [385/593] Built ConLeche.Frontend.ExportC (1.3s)
+✔ [387/593] Built ConLeche.Frontend.Prelude (390ms)
+✔ [389/593] Built ConLeche.Frontend.Prelude:c.o (114ms)
+✔ [390/593] Built ConLeche.Frontend.Olean.Records (797ms)
+✔ [392/593] Built ConLeche.Frontend.Stream (820ms)
+✔ [394/593] Built ConLeche.Frontend.Olean.Group (400ms)
+✔ [396/593] Built ConLeche.Verify.Frontend.StateEquiv (629ms)
+✔ [398/593] Built ConLeche.Frontend.Olean.Present (342ms)
+✔ [400/593] Built ConLeche.Frontend.Olean.Group:c.o (439ms)
+✔ [401/593] Built ConLeche.Frontend.Rounds (884ms)
+✔ [403/593] Built ConLeche.Frontend.Olean (251ms)
+✔ [405/593] Built ConLeche.Verify.Frontend.StateEquiv:c.o (320ms)
+✔ [406/593] Built ConLeche.Frontend.Olean:c.o (92ms)
+✔ [407/593] Built ConLeche.Frontend.Olean.Present:c.o (498ms)
+✔ [408/593] Built ConLeche.Frontend.Stream:c.o (1.3s)
+✔ [409/593] Built ConLeche.Frontend.Rounds:c.o (459ms)
+✔ [410/593] Built ConLeche.Driver.Tables (403ms)
+✔ [412/593] Built ConLeche.Frontend.Olean.Records:c.o (1.4s)
+✔ [413/593] Built ConLeche.Verify.Frontend.Dense (683ms)
+✔ [415/593] Built ConLeche.Driver.Tables:c.o (401ms)
+✔ [416/593] Built ConLeche.Verify.Frontend.Good (1.5s)
+✔ [418/593] Built ConLeche.Verify.Frontend.Dense:c.o (1.4s)
+✔ [419/593] Built ConLeche.Verify.Frontend.Good:c.o (643ms)
+✔ [420/593] Built ConLeche.Frontend.ExportC:c.o (4.6s)
+✔ [421/593] Built ConLeche.Frontend.Scan.Equiv:c.o (7.5s)
+✔ [422/593] Built ConLeche.Verify.Frontend.Local (9.3s)
+✔ [424/593] Built ConLeche.Verify.Frontend.Lines (759ms)
+✔ [426/593] Built ConLeche.Frontend.RoundsWork (7.8s)
+✔ [428/593] Built ConLeche.Verify.Frontend.Chunks (749ms)
+✔ [430/593] Built ConLeche.Verify.Frontend.Chunks:c.o (176ms)
+✔ [431/593] Built ConLeche.Verify.Frontend.StreamModel (424ms)
+✔ [433/593] Built ConLeche.Verify.Frontend.StreamModel:c.o (171ms)
+✔ [434/593] Built ConLeche.Verify.Frontend.Local:c.o (2.2s)
+✔ [435/593] Built ConLeche.Verify.Frontend.Lines:c.o (1.5s)
+✔ [436/593] Built ConLeche.Verify.Frontend.RoundsWork (3.7s)
+✔ [438/593] Built ConLeche.Verify.Frontend.RoundsWork:c.o (577ms)
+✔ [439/593] Built ConLeche.Verify.Frontend.Rounds (4.4s)
+✔ [441/593] Built ConLeche.Verify.Frontend.Rounds:c.o (360ms)
+✔ [442/593] Built ConLeche.Driver.OwnerParse (1.5s)
+✔ [444/593] Built ConLeche.Driver.StreamParse (580ms)
+✔ [446/593] Built ConLeche.Driver.StreamParse:c.o (317ms)
+✔ [447/593] Built ConLeche.Driver.OwnerParse:c.o (1.5s)
+✔ [448/593] Built ConLeche.Frontend.RoundsWork:c.o (35s)
+✔ [449/593] Built ConLeche.Verify.BridgeDecl (109s)
+✔ [451/593] Built ConLeche.Verify.BridgeWfImp (795ms)
+✔ [453/593] Built ConLeche.Verify.BridgeWfImp:c.o (143ms)
+✔ [454/593] Built ConLeche.Verify.BridgeDecl:c.o (1.2s)
+✔ [455/593] Built ConLeche.Verify.Inductives.DirectInv (914ms)
+✔ [457/593] Built ConLeche.Verify.Inductives.DirectInv:c.o (193ms)
+✔ [458/593] Built ConLeche.Cached.CoreC (168s)
+✔ [460/593] Built ConLeche.Cached.IndPass (339ms)
+✔ [462/593] Built ConLeche.Cached.IndPass:c.o (177ms)
+✔ [463/593] Built ConLeche.Cached.IndTail (561ms)
+✔ [465/593] Built ConLeche.Cached.IndPositivity (1.2s)
+✔ [467/593] Built ConLeche.Cached.IndTail:c.o (621ms)
+✔ [468/593] Built ConLeche.Verify.Cached.KnotCongr (1.4s)
+✔ [470/593] Built ConLeche.Cached.IndRec (806ms)
+✔ [472/593] Built ConLeche.Cached.IndBlock (651ms)
+✔ [474/593] Built ConLeche.Cached.CheckerC (442ms)
+✔ [476/593] Built ConLeche.Verify.Cached.KnotCongr:c.o (1.4s)
+✔ [477/593] Built ConLeche.Cached.IotaReadC (389ms)
+✔ [479/593] Built ConLeche.Cached.IndPositivity:c.o (2.5s)
+✔ [480/593] Built ConLeche.Verify.Cached.BlockOverlay (645ms)
+✔ [482/593] Built ConLeche.Cached.CheckerC:c.o (719ms)
+✔ [483/593] Built ConLeche.Cached.IndRec:c.o (1.9s)
+✔ [484/593] Built ConLeche.Cached.IotaReadC:c.o (393ms)
+✔ [485/593] Built ConLeche.Verify.Cached.BlockOverlay:c.o (192ms)
+✔ [486/593] Built ConLeche.Cached.ParsedC (607ms)
+✔ [488/593] Built ConLeche.Verify.Cached.PinOverlay (325ms)
+✔ [490/593] Built ConLeche.Cached.IndBlock:c.o (1.4s)
+✔ [491/593] Built ConLeche.Verify.Cached.PinOverlay:c.o (167ms)
+✔ [492/593] Built ConLeche.Cached.Justify (621ms)
+✔ [494/593] Built ConLeche.Driver.Schedule.Status (684ms)
+✔ [496/593] Built ConLeche.Cached.ParsedC:c.o (873ms)
+✔ [497/593] Built ConLeche.Cached.Decls (378ms)
+✔ [499/593] Built ConLeche.Cached.StreamIndex (390ms)
+✔ [501/593] Built ConLeche.Cached.Justify:c.o (568ms)
+✔ [502/593] Built ConLeche.Cached.Decls:c.o (150ms)
+✔ [503/593] Built ConLeche.Verify.Cached.Justify (335ms)
+✔ [505/593] Built ConLeche.Cached.StreamIndex:c.o (250ms)
+✔ [506/593] Built ConLeche.Driver.Schedule.Status:c.o (646ms)
+✔ [507/593] Built ConLeche.Modular (455ms)
+✔ [509/593] Built ConLeche.Verify.Cached.Justify:c.o (118ms)
+✔ [510/593] Built ConLeche.Modular:c.o (157ms)
+✔ [511/593] Built ConLeche.Driver.CheckPool (664ms)
+✔ [513/593] Built ConLeche.Verify.Cached.GuardsC (1.9s)
+✔ [515/593] Built ConLeche.Driver.CheckPool:c.o (406ms)
+✔ [516/593] Built ConLeche.Verify.Cached.GuardsC:c.o (341ms)
+✔ [517/593] Built ConLeche.Verify.Cached.WalkersC (582ms)
+✔ [519/593] Built ConLeche.Verify.Cached.PinsC (571ms)
+✔ [521/593] Built ConLeche.Verify.Cached.PinsC:c.o (141ms)
+✔ [522/593] Built ConLeche.Verify.Cached.WalkersC:c.o (286ms)
+✔ [523/593] Built ConLeche.Verify.Cached.DeclNames (371ms)
+✔ [525/593] Built ConLeche.Verify.Cached.DeclNames:c.o (131ms)
+✔ [526/593] Built ConLeche.Driver.Schedule.Run (2.6s)
+✔ [528/593] Built ConLeche.Verify.Cached.IndRecC (950ms)
+✔ [530/593] Built ConLeche.Verify.Cached.IndPositivityC (1.2s)
+✔ [532/593] Built ConLeche.Cached.CoreC:c.o (7.8s)
+✔ [533/593] Built ConLeche.Verify.Cached.IndRecC:c.o (608ms)
+✔ [534/593] Built ConLeche.Verify.Cached.IndTailC (688ms)
+✔ [536/593] Built ConLeche.Verify.Cached.IndPositivityC:c.o (632ms)
+✔ [537/593] Built ConLeche.Verify.Cached.IndTailC:c.o (352ms)
+✔ [538/593] Built ConLeche.Verify.Cached.IndBlockC (924ms)
+✔ [540/593] Built ConLeche.Driver.Reach (1.9s)
+✔ [542/593] Built ConLeche.Verify.Cached.IndBlockC:c.o (451ms)
+✔ [543/593] Built ConLeche.Verify.Cached.ViewCongr (1.9s)
+✔ [545/593] Built ConLeche.Verify.Cached.ViewCongr:c.o (1.1s)
+✔ [546/593] Built ConLeche.Driver.Reach:c.o (3.3s)
+✔ [547/593] Built ConLeche.Driver.Schedule.Run:c.o (12s)
+✔ [548/593] Built ConLeche.Verify.Cached.DeclPushes (25s)
+✔ [550/593] Built ConLeche.Verify.Cached.DeclPushes:c.o (312ms)
+✔ [551/593] Built ConLeche.Verify.Cached.PushChain (1.2s)
+✔ [553/593] Built ConLeche.Verify.Cached.PushChain:c.o (220ms)
+✔ [554/593] Built ConLeche.Verify.Cached.StreamIndex (754ms)
+✔ [556/593] Built ConLeche.Verify.Cached.StreamIndex:c.o (189ms)
+✔ [557/593] Built ConLeche.Driver.Run (363ms)
+✔ [559/593] Built ConLeche.Driver.Run:c.o (284ms)
+✔ [560/593] Built ConLeche.Driver.CheckMain (1.2s)
+✔ [562/593] Built ConLeche.Driver.Compare (533ms)
+✔ [564/593] Built ConLeche.Driver.Graph (732ms)
+✔ [566/593] Built ConLeche.Driver.CheckMain:c.o (689ms)
+✔ [567/593] Built ConLeche.Driver.CompareJson (412ms)
+✔ [569/593] Built ConLeche.Driver.Compare:c.o (698ms)
+✔ [570/593] Built ConLeche.Driver.Worker (784ms)
+✔ [572/593] Built ConLeche.Driver.CompareJson:c.o (351ms)
+✔ [573/593] Built ConLeche.Driver.CompareModule (339ms)
+✔ [575/593] Built ConLeche.Driver.Graph:c.o (978ms)
+✔ [576/593] Built ConLeche.Driver.CompareModule:c.o (180ms)
+✔ [577/593] Built ConLeche.Driver.Schedule (372ms)
+✔ [579/593] Built ConLeche.Driver.Modular (436ms)
+✔ [581/593] Built ConLeche.Driver.Schedule:c.o (286ms)
+✔ [582/593] Built ConLeche.Driver.Dispatch (404ms)
+✔ [584/593] Built ConLeche.Driver.Modular:c.o (386ms)
+✔ [585/593] Built ConLeche.Driver.Worker:c.o (1.3s)
+✔ [586/593] Built ConLeche.Driver.Dispatch:c.o (316ms)
+✔ [587/593] Built ConLeche.Driver.Cli (751ms)
+✔ [589/593] Built ConLeche.Driver.Cli:c.o (1.3s)
+✔ [590/593] Built Main (2.0s)
+✔ [592/593] Built Main:c.o (8.1s)
+✔ [593/593] Built «con-leche»:exe (540ms)
+Build completed successfully (593 jobs).
+[4/6] Waiting for downloads to finish...
+[DL] solution.ndjson.zst done.
+-rw-rw-r-- 1 rhverify rhverify  45M Nov 21 04:10 challenge.ndjson.zst
+-rw-rw-r-- 1 rhverify rhverify 7.2G Nov 21 04:29 solution.ndjson.zst
+[5/6] Verifying compressed SHA-256 and decompressing...
+solution.ndjson.zst: OK
+challenge.ndjson.zst: 350862311 bytes 
+solution.ndjson.zst : 61570595788 bytes 
+Verifying unpacked SHA-256 against MIT & leanprover-community CI hashes...
+challenge.ndjson: OK
+solution.ndjson: OK
+[6/6] Running independent kernel con-leche --compare (all 1,468,418 declarations)...
+con-leche: reading /tmp/rh_verify/challenge.ndjson
+con-leche: reading /tmp/rh_verify/solution.ndjson
+con-leche: checking: 1468418 declarations on 32 workers t=123.1s
+con-leche: check 73421 (5%) t=127.1s busy=31/32
+con-leche: check 146842 (10%) t=137.9s busy=30/32
+con-leche: check 220263 (15%) t=159.1s busy=31/32
+con-leche: check 293684 (20%) t=192.9s busy=31/32, oldest theorem Formalism.IrreducibleCountingLemmas.GaloisIrreducibility.PrimeCountingLemmas.factorial_ladder_one_forty_one._proof_1_1 (#226690) 32.138s
+con-leche: check 367105 (25%) t=229.0s busy=31/32
+con-leche: check 440526 (30%) t=258.3s busy=31/32
+con-leche: check 513947 (35%) t=314.8s busy=31/32, oldest theorem GlobalTheory.ArcOfPoint.exists_arcIn_of_unif (#497151) 11.264s
+con-leche: check 587368 (40%) t=358.4s busy=31/32
+con-leche: check 660789 (45%) t=407.0s busy=31/32
+con-leche: check 734209 (50%) t=434.8s busy=31/32
+con-leche: check 807630 (55%) t=475.9s busy=31/32
+con-leche: check 881051 (60%) t=536.4s busy=30/32, oldest theorem GlobalTheory.HeightCounting.SideCopy.LamCopy.lam_copy (#829554) 45.657s
+con-leche: check 954472 (65%) t=574.5s busy=31/32
+con-leche: check 1027893 (70%) t=605.3s busy=31/32
+con-leche: check 1101314 (75%) t=638.5s busy=31/32
+con-leche: check 1174735 (80%) t=676.6s busy=31/32
+con-leche: check 1248156 (85%) t=735.4s busy=30/32
+con-leche: check 1321577 (90%) t=769.1s busy=31/32
+con-leche: check 1394998 (95%) t=802.4s busy=31/32
+con-leche: check 1468418 (100%) t=844.7s busy=0/32
+con-leche: check done: 1468418 declarations t=845.1s (check 721.9s)
+con-leche: done: parse 123.1s, check 721.9s, 32 workers t=845.1s
+con-leche: stats: phases: parse 123.1s (index 4.4s), check 721.9s
+con-leche: stats: check pool: 721.864s wall, 32 workers, 1468418 records, busy 23073.700s (99.8%); tail 0.545s after the last start, 32 busy then, 2.339s worker-time in it (13.4%)
+con-leche: stats: slowest checks: 69.471s theorem GlobalTheory.HeightCounting.SideCopy.LamCopy.lam_copy (#829554); 68.000s theorem GlobalTheory.HeightCounting.SideCopy.sigSpan_copy (#829660); 55.893s theorem PI.PC.loop_run._proof_1_1 (#571290); 35.186s theorem Formalism.IrreducibleCountingLemmas.GaloisIrreducibility.PrimeCountingLemmas.factorial_ladder_one_forty_one._proof_1_1 (#226690); 33.081s theorem GlobalTheory.Poinc.TestAtPt.exists_uTest_isBC (#1209894)
+con-leche: stats: peak RSS 44.57 GiB
+con-leche: checking: 51692 declarations on 32 workers t=850.9s
+con-leche: check 2585 (5%) t=851.0s busy=31/32
+con-leche: check 5170 (10%) t=851.0s busy=31/32
+con-leche: check 7754 (15%) t=851.1s busy=31/32
+con-leche: check 10339 (20%) t=851.2s busy=30/32
+con-leche: check 12923 (25%) t=851.2s busy=31/32
+con-leche: check 15508 (30%) t=851.3s busy=31/32
+con-leche: check 18093 (35%) t=851.3s busy=30/32
+con-leche: check 20677 (40%) t=851.4s busy=31/32
+con-leche: check 23262 (45%) t=851.5s busy=31/32
+con-leche: check 25846 (50%) t=851.6s busy=31/32
+con-leche: check 28431 (55%) t=851.7s busy=31/32
+con-leche: check 31016 (60%) t=851.7s busy=31/32
+con-leche: check 33600 (65%) t=851.8s busy=31/32
+con-leche: check 36185 (70%) t=852.0s busy=31/32
+con-leche: check 38769 (75%) t=852.1s busy=31/32
+con-leche: check 41354 (80%) t=852.3s busy=31/32
+con-leche: check 43939 (85%) t=852.4s busy=31/32
+con-leche: check 46523 (90%) t=852.5s busy=30/32
+con-leche: check 49108 (95%) t=852.7s busy=31/32
+con-leche: check 51692 (100%) t=853.0s busy=0/32
+con-leche: check done: 51692 declarations t=853.0s (check 2.0s)
+con-leche: done: parse 850.9s, check 2.0s, 32 workers t=853.0s
+con-leche: stats: phases: parse 850.9s (index 1.6s), check 2.0s
+con-leche: stats: check pool: 2.082s wall, 32 workers, 51692 records, busy 62.451s (93.7%); tail 0.128s after the last start, 32 busy then, 0.611s worker-time in it (14.8%)
+con-leche: stats: slowest checks: 0.120s axiom LFunction_eq_zero_re_of_isPrimitive (#51687); 0.115s axiom riemannZeta_eq_zero_re (#51218); 0.111s axiom riemannHypothesis (#51215); 0.105s axiom LFunction_ne_zero_of_half_lt_re (#51581); 0.103s theorem Lean.Grind.Ring.OfSemiring.mul_helper (#22850)
+con-leche: stats: peak RSS 44.57 GiB
+con-leche: accepted 51692 declarations, 5 axioms justified by the solution /tmp/rh_verify/solution.ndjson (1468418 declarations accepted) (--verified)
+con-leche: theorem riemannHypothesis justified by the solution
+con-leche: theorem riemannZeta_eq_zero_re justified by the solution
+con-leche: theorem LFunction_ne_zero_of_half_lt_re justified by the solution
+con-leche: theorem LFunction_eq_zero_re justified by the solution
+con-leche: theorem LFunction_eq_zero_re_of_isPrimitive justified by the solution
+	Command being timed: "/tmp/rh_verify/con-leche/.lake/build/bin/con-leche --jobs=32 --progress=5% --compare /tmp/rh_verify/challenge.ndjson /tmp/rh_verify/solution.ndjson"
+	User time (seconds): 24062.28
+	System time (seconds): 295.34
+	Percent of CPU this job got: 2846%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 14:15.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 46744288
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 43905426
+	Voluntary context switches: 219603
+	Involuntary context switches: 71218
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+============================================================
+[SUCCESS] 2026-11-21 04:48:45 UTC
+============================================================

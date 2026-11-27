@@ -5,7 +5,6 @@
 > **作者与维护者**：Ye Yu（`yeyu.space`，using Gemini in antigravity，基于 [`LICENSE`](./LICENSE) MIT 协议开源）
 
 > **个人项目声明（Personal-Project Disclosure）**：Ye Yu 目前就职于 Google；但本自然语言证明与形式化对照仓库系作者使用个人账号、通过公开版本的 Gemini 4 系列模型生成与整理（Ye Yu is currently an employee of Google; however, this exposition and correspondence repository was generated using a personal account on public versions of the Gemini 4 family.）。本项目在个人身份下于 Antigravity 独立完成，不代表 Google 的立场、工作成果或官方背书，亦未使用任何 Google 内部非公开资源。
-> **上传进度说明**：本提交为 GitHub 仓库打底 README；已完成双语整编与首轮互审的 `amsart` 排版 PDF、Markdown/LaTeX 源码及校验材料正在进行第 2 轮最终双重交叉审校，完成后将在下一提交中完整发布。
 
 ---
 
@@ -19,7 +18,7 @@
 
 | 语言版本 | Markdown 源码 | `amsart` 排版 PDF（A4） | LaTeX 源码 | 当前页数与体积 |
 |---|---|---|---|---|
-| **简体中文** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 38 页 / 617,754 字节 |
+| **简体中文** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 38 页 / 617,747 字节 |
 | **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 43 页 / 411,986 字节 |
 
 ### 第二部分：Lean 4 形式化对照、`src/Lib` 十六大领域索引与验证记录
@@ -76,7 +75,7 @@
 ```
 
 1. **解析归约（第 1–2 节）**：**命题 1.3** 利用完备 $L$-函数与 $\zeta$ 函数的函数方程，将临界带零点问题归约为右半平面非零（$\operatorname{Re}(s) > 1/2$ 时 $L(s, \chi) \neq 0$）；**定理 2.3** 借助 Mellin/Laplace 极点表示（**定理 2.1**）、二次扭转零点分离与单侧 Landau 引理（**引理 2.2**）及幂级数 Taylor 系数 Tauber 估计（**定理 2.5**），进一步归约为加权素数幂余项的单侧上界 $R_{q_0}(y) \le y^{\beta-1}$。
-2. **容许数据与扭转格高度（第 3 节）**：在虚二次域 $K = \mathbb{Q}(\sqrt{-d})$ 的分圆 CM 扩张 $E = K(\zeta_{q_1})$ 上，**定理 3.1** 构造满足 Behrend 无三项等差稀疏性及类群/Siegel–Walfisz 素数条件（$M, N$）的容许数据 $D$；**定理 3.4** 在目标代数自守形式空间 $V_Y$（$d_T = \dim_{\mathbb{C}} V_Y$）上建立扭转格 Adeilic 乘积公式 $0 \le c + 2\delta + n'(b_{\mathrm{short}} + b_{\mathrm{denom}}) + b_{\mathrm{volume}}$。
+2. **容许数据与扭转格高度（第 3 节）**：在虚二次域 $K = \mathbb{Q}(\sqrt{-d})$ 的分圆 CM 扩张 $E = K(\zeta_{q_1})$ 上，**定理 3.1** 构造满足 Behrend 无三项等差稀疏性及类群/Siegel–Walfisz 素数条件（$M, N$）的容许数据 $D$；**定理 3.4** 在目标代数自守形式空间 $V_Y$（$d_T = \dim_{\mathbb{C}} V_Y$）上建立扭转格阿代尔乘积公式 $0 \le c + 2\delta + n'(b_{\mathrm{short}} + b_{\mathrm{denom}}) + b_{\mathrm{volume}}$。
 3. **三大核心算术定理（第 4–7 节）**：
    - **定理 A（第 5 节 · 上界与整性）**：经正规化 Poincaré 映射 $\mathcal{P}_s$ 映射后仍保持短界且处处整的源形式 $V_X^{\mathrm{int}} \subset V_X^{\mathrm{ram}}$ 张成整个 $V_X^{\mathrm{ram}}$，并满足规范指标上界 $\mathrm{ind}(y) \le |S|\dim(V_X^{\mathrm{ram}})\cdot 2\mathcal{E}$。证明依托 CM 形式群导数整除性、迭代跷跷板恒等式、Stepanov–Schur–Pieri 初等因子消去与阿基米德尺寸对消。
    - **定理 B（第 6 节 · 谱覆盖）**：存在少数平移集合 $S \subset \mathfrak{G}$（$|S|\dim(V_X^{\mathrm{ram}}) \le 5 d_T \log(1+2b^2)$）覆盖 $V_Y$ 至少 $(1 - 4/b^2)d_T$ 维子空间。证明依托 Petersson 展开、大谱隙离散系列 Laplace 核、Kloosterman/Poisson 整体大筛法与 Wolsey 亚模贪心覆盖。

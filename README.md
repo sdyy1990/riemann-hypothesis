@@ -5,7 +5,6 @@
 > **Author & Maintainer**: Ye Yu (`yeyu.space`), using Gemini in antigravity ([`LICENSE`](./LICENSE), MIT)
 
 > **Personal-Project Disclosure**: Ye Yu is currently an employee of Google; however, this exposition and correspondence repository was generated using a personal account on public versions of the Gemini 4 family. Prepared independently in a personal capacity (using Antigravity), it does not represent the views, work, or official endorsement of Google, and uses no proprietary internal resources.
-> **Upload Status**: Initial README foundation commit — the audited Part 1 & Part 2 `amsart` PDFs, Markdown/LaTeX sources, and verification artifacts are completing final Round-2 dual verification and will be uploaded in the next commit.
 
 ---
 
@@ -20,7 +19,7 @@ Part 1 is written strictly in standard mathematical prose with **zero Lean 4 ide
 | Language | Markdown Source | Typeset PDF (`amsart`, A4) | LaTeX Source | Current Size |
 |---|---|---|---|---|
 | **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 43 pages / 411,986 bytes |
-| **Simplified Chinese** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 38 pages / 617,754 bytes |
+| **Simplified Chinese** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 38 pages / 617,747 bytes |
 
 ### Part 2 — Lean 4 Correspondence, `src/Lib` Index & Verification Companion
 
@@ -80,7 +79,7 @@ Part 1 establishes **Theorem 1.1** (GRH for all Dirichlet $L$-functions) and **T
 3. **The Three Core Arithmetic Pillars (§§4–7)**:
    - **Theorem A (§5 — Upper Bound & Integrality)**: Short, everywhere-integral ramified source forms $V_X^{\mathrm{int}} \subset V_X^{\mathrm{ram}}$ span $V_X^{\mathrm{ram}}$ under normalized Poincaré maps $\mathcal{P}_s$, with small canonical index $\mathrm{ind}(y) \le |S|\dim(V_X^{\mathrm{ram}})\cdot 2\mathcal{E}$, proved via CM formal-group derivative divisibility, the iterated seesaw identity, Stepanov–Schur–Pieri elementary divisors, and Archimedean size cancellation.
    - **Theorem B (§6 — Spectral Coverage)**: Few translates $S \subset \mathfrak{G}$ ($|S|\dim(V_X^{\mathrm{ram}}) \le 5 d_T \log(1+2b^2)$) cover at least $(1 - 4/b^2)d_T$ dimensions of $V_Y$, proved via Petersson unfolding, large-gap discrete series Laplace bounds, Kloosterman/Poisson global large sieve, and Wolsey submodular greedy covering.
-   - **Theorem C (§7 — Lower Bound)**: Any linearly independent tuple $y$ of length $n \ge (1 - 4/b^2)d_T$ satisfies $d_T(\mathcal{M} - 3\mathcal{L}) \le c + 2\delta$, proved via chain-determinant factorization (**Theorem 7.1**), single-step comparison operators $U_\vartheta$ eliminating pseudo-lifts (**Theorem 7.2**), Galois trace splitting (**Proposition 7.3**), the Amitsur–Fitting–Ribet/Taylor–Wiles denominator bridge (**Theorem 7.4**), and anticyclotomic Selmer descent using Kisin modules (**Theorem 7.5**).
+   - **Theorem C (§7 — Lower Bound)**: Any linearly independent tuple $y$ of length $n \ge (1 - 4/b^2)d_T$ satisfies $d_T(\mathcal{M} - 3\mathcal{L}) \le c + 2\delta$, proved via chain-determinant factorization (**Theorem 7.1**), single-step comparison operators $U_\vartheta$ eliminating false lifts (**Theorem 7.2**), Galois trace splitting (**Proposition 7.3**), the Amitsur–Fitting–Ribet/Taylor–Wiles denominator bridge (**Theorem 7.4**), and anticyclotomic Selmer descent using Kisin modules (**Theorem 7.5**).
 4. **Master Inequality Cancellation & Closure (§4.3)**: Combining **Theorems A, B, C** causes the dominant height term $d_T\mathcal{M}$ to cancel identically, yielding **Theorem 4.2** ($m \cdot \mathrm{rem} \le f a \log^5 b$), which implies the power-saving one-sided bound $R_{q_0}(y) \le y^{-1/2 + \varepsilon}$ (**Theorem 4.3**) and closes **Theorems 1.1 & 1.2**.
 
 ---
