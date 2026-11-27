@@ -1,0 +1,145 @@
+# 广义黎曼猜想（GRH）与黎曼猜想：自然语言证明与 Lean 4 对照参考
+
+> **Language / 语言**：[English](./README.md) | [简体中文](./README.zh-CN.md)  
+> **发布版本**：`sdyy1990/riemann-hypothesis` **v1.0**（紧凑双部分 `amsart` 公开版）  
+> **作者与维护者**：Ye Yu（`yeyu.space`，using Gemini in antigravity，基于 [`LICENSE`](./LICENSE) MIT 协议开源）
+
+> **个人项目声明（Personal-Project Disclosure）**：Ye Yu 目前就职于 Google；但本自然语言证明与形式化对照仓库系作者使用个人账号、通过公开版本的 Gemini 4 系列模型生成与整理（Ye Yu is currently an employee of Google; however, this exposition and correspondence repository was generated using a personal account on public versions of the Gemini 4 family.）。本项目在个人身份下于 Antigravity 独立完成，不代表 Google 的立场、工作成果或官方背书，亦未使用任何 Google 内部非公开资源。
+> **上传进度说明**：本提交为 GitHub 仓库打底 README；已完成双语整编与首轮互审的 `amsart` 排版 PDF、Markdown/LaTeX 源码及校验材料正在进行第 2 轮最终双重交叉审校，完成后将在下一提交中完整发布。
+
+---
+
+## 一、仓库结构（双部分 · 三份独立 `amsart` PDF）
+
+本仓库为 **黎曼猜想（RH）** 与 **全体 Dirichlet $L$-函数广义黎曼猜想（GRH）** 的 Lean 4 形式化证明提供结构清晰、自包含的**双部分**数学整理与对照手册，全部 PDF 均采用黑白 `amsart` 学术期刊风格并由 Tectonic + 原生 TikZ 编译生成。
+
+### 第一部分：自包含纯数学自然语言证明（第 1–7 节 + 参考文献）
+
+第一部分严格使用标准数学自然语言撰写，**不含任何 Lean 4 标识符、文件路径或证明策略术语**，端到端完整覆盖主要定理（第 1 节）、解析归约（第 2 节）、分圆 CM 域容许数据与扭转格高度理论（第 3 节）、主不等式闭合（第 4 节）以及三大核心算术定理 A、B、C 的完整证明（第 5–7 节）与 47 篇参考文献：
+
+| 语言版本 | Markdown 源码 | `amsart` 排版 PDF（A4） | LaTeX 源码 | 当前页数与体积 |
+|---|---|---|---|---|
+| **简体中文** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 38 页 / 617,754 字节 |
+| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 43 页 / 411,986 字节 |
+
+### 第二部分：Lean 4 形式化对照、`src/Lib` 十六大领域索引与验证记录
+
+第二部分（英文技术手册）将第一部分的全部符号、定理与证明步骤逐项映射至精简可读版 Lean 4 仓库 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)（共 803 个 `.lean` 文件、299,902 行有效代码）：
+
+| 文档 | Markdown 源码 | `amsart` 排版 PDF（A4） | LaTeX 源码 | 当前页数与体积 |
+|---|---|---|---|---|
+| **英文技术对照手册** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 56 页 / 323,828 字节 |
+
+第二部分核心内容包括：
+- **第 1 节 · 全局数学符号—Lean 4 对照词典**：将第一部分每个符号、参数、空间、算子与分析预算精确映射至 `src/` 中的 Lean 标识符与定义文件。
+- **第 2 节 · 定理、命题与模块逐一对应**：完整覆盖 `src/Statements.lean`、`src/Main.lean` 以及 `src/New/` 全部 **306** 个文件（合计 **308** 个文件 / **122,410** 行有效代码）。
+- **第 3 节 · 背景基础库总览（`src/Lib`）**：系统梳理十六大数学基础领域（**495** 个文件 / **177,492** 行有效代码，含零公理配置模块 `Lib/Speed`）。
+- **第 4 节 · 可信计算基（TCB）与内核校验**：说明极小三文件定理边界（`src/Statements.lean`、`src/Main.lean`、`src/New/Main.lean`）及独立 `con-leche` 内核重放记录。
+- **第 5 节 · 三层署名、致谢与个人项目声明**。
+
+### 配套可复现构建与审计文件
+
+| 文件 | 用途说明 |
+|---|---|
+| [`AUDIT_NOTES.md`](./AUDIT_NOTES.md) | 双独立对抗式审稿记录（外部审稿会话 `35a915d1-1720-472e-a259-ef7f61db1547` 与内部 `gemini-4-neon-xhigh` 审校员）及首轮闭环修复核验清单 |
+| [`latex/build_amsart.py`](./latex/build_amsart.py) | 统一 Markdown 转 `amsart` LaTeX/PDF 编译器（支持 `zh`、`en`、`corr`、`all`） |
+| [`run_option_a.sh`](./run_option_a.sh) | Option A 云端独立内核重放复现脚本（`con-leche --compare`） |
+| [`option_a_verify.log`](./option_a_verify.log) | 2026-11-21 Option A 云端实测校验日志（已脱敏，不含内部项目 ID 或主机名） |
+| [`analyze_dag.py`](./analyze_dag.py) | 面向原版 175,187 模块源码压缩包的流式依赖图（DAG）分析脚本 |
+| [`LICENSE`](./LICENSE) | MIT 开源协议（附第三方上游资料版权与许可说明） |
+
+---
+
+## 二、三大支柱证明架构概览
+
+第一部分通过四个衔接阶段证成 **定理 1.1**（全体 Dirichlet $L$-函数的 GRH）与 **定理 1.2**（Riemann $\zeta$ 函数的经典 RH）：
+
+```text
+  解析归约（第 1–2 节）                  CM 域与扭转格高度（第 3 节）
+  命题 1.3 + 定理 2.1–2.5                容许数据（定理 3.1）+ 乘积公式（定理 3.4）
+            │                                          │
+            │                ┌─────────────────────────┼─────────────────────────┐
+            │                ▼                         ▼                         ▼
+            │        定理 A（第 5 节）         定理 B（第 6 节）         定理 C（第 7 节）
+            │     短整分歧形式张成与           少数平移充分覆盖          整形式长基下界
+            │       规范指标上界             （整体大筛法 + 贪心）    （U_ϑ, Ribet/TW, Selmer）
+            │                └─────────────────────────┼─────────────────────────┘
+            │                                          ▼
+            │                            定理 4.2：主不等式 (*)
+            │                             m · rem ≤ f a log^5 b
+            │                           （主高度项 d_T M 恒等对消）
+            │                                          │
+            └────────────────────────► 定理 4.3：R_q0(y) ≤ y^(-1/2 + ε)
+                                                       │
+                                                       ▼
+                                      定理 1.1 与 1.2（Dirichlet GRH 与 RH）
+```
+
+1. **解析归约（第 1–2 节）**：**命题 1.3** 利用完备 $L$-函数与 $\zeta$ 函数的函数方程，将临界带零点问题归约为右半平面非零（$\operatorname{Re}(s) > 1/2$ 时 $L(s, \chi) \neq 0$）；**定理 2.3** 借助 Mellin/Laplace 极点表示（**定理 2.1**）、二次扭转零点分离与单侧 Landau 引理（**引理 2.2**）及幂级数 Taylor 系数 Tauber 估计（**定理 2.5**），进一步归约为加权素数幂余项的单侧上界 $R_{q_0}(y) \le y^{\beta-1}$。
+2. **容许数据与扭转格高度（第 3 节）**：在虚二次域 $K = \mathbb{Q}(\sqrt{-d})$ 的分圆 CM 扩张 $E = K(\zeta_{q_1})$ 上，**定理 3.1** 构造满足 Behrend 无三项等差稀疏性及类群/Siegel–Walfisz 素数条件（$M, N$）的容许数据 $D$；**定理 3.4** 在目标代数自守形式空间 $V_Y$（$d_T = \dim_{\mathbb{C}} V_Y$）上建立扭转格 Adeilic 乘积公式 $0 \le c + 2\delta + n'(b_{\mathrm{short}} + b_{\mathrm{denom}}) + b_{\mathrm{volume}}$。
+3. **三大核心算术定理（第 4–7 节）**：
+   - **定理 A（第 5 节 · 上界与整性）**：经正规化 Poincaré 映射 $\mathcal{P}_s$ 映射后仍保持短界且处处整的源形式 $V_X^{\mathrm{int}} \subset V_X^{\mathrm{ram}}$ 张成整个 $V_X^{\mathrm{ram}}$，并满足规范指标上界 $\mathrm{ind}(y) \le |S|\dim(V_X^{\mathrm{ram}})\cdot 2\mathcal{E}$。证明依托 CM 形式群导数整除性、迭代跷跷板恒等式、Stepanov–Schur–Pieri 初等因子消去与阿基米德尺寸对消。
+   - **定理 B（第 6 节 · 谱覆盖）**：存在少数平移集合 $S \subset \mathfrak{G}$（$|S|\dim(V_X^{\mathrm{ram}}) \le 5 d_T \log(1+2b^2)$）覆盖 $V_Y$ 至少 $(1 - 4/b^2)d_T$ 维子空间。证明依托 Petersson 展开、大谱隙离散系列 Laplace 核、Kloosterman/Poisson 整体大筛法与 Wolsey 亚模贪心覆盖。
+   - **定理 C（第 7 节 · 下界）**：任意长度 $n \ge (1 - 4/b^2)d_T$ 的线性无关整形式元组满足 $d_T(\mathcal{M} - 3\mathcal{L}) \le c + 2\delta$。证明结合链行列式乘法分解（**定理 7.1**）、消去伪提升的单步比较算子 $U_\vartheta$（**定理 7.2**）、伽罗瓦迹分裂（**命题 7.3**）、Amitsur–Fitting–Ribet / Taylor–Wiles 分母桥梁（**定理 7.4**）以及借助 Kisin 模建立的反分圆 Selmer 降与正则扭转族存在性（**定理 7.5**）。
+4. **主不等式对消与闭合（第 4.3 节）**：联立 **定理 A、B、C** 使主高度项 $d_T\mathcal{M}$ 在不等式两端恒等对消，导出主不等式 $(*)$ $m \cdot \mathrm{rem} \le f a \log^5 b$（**定理 4.2**），进而证成单侧余项幂次界 $R_{q_0}(y) \le y^{-1/2+\varepsilon}$（**定理 4.3**），最终闭合 **定理 1.1** 与 **定理 1.2**。
+
+---
+
+## 三、上游形式化与社区文献对照
+
+| 项目 / 文献 | 定位与覆盖范围 | 规模与特点 |
+|---|---|---|
+| **Levent Alpöge 与 Claude**（[alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)） | 2026-11-20 原始 Lean 4 形式化证明（RH 与 Dirichlet GRH） | **175,187** 个 `.lean` 文件，**17,374,215** 行零注释代码，**1,468,418** 条导出声明（`Lean v4.33.1`） |
+| **[`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)** | 2026-11-25 精简可读重构版 | **803** 个 `.lean` 文件、**299,902** 行有效代码（`src/Lib` 495 文件 / 177,492 行；`src/New`+`Main`+`Statements` 308 文件 / 122,410 行） |
+| **Robin Zhang / ConjectureLabs**（[Hexagon Math `2611.00809`](https://hexagonmath.org/pdf/2611.00809v2)） | 形式化证明导读与文献溯源预印本 | AI 辅助撰写的数学导读，梳理形式化结构与经典数论文献脉络 |
+| **Kaiwen Jin**（[`yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis`](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis)） | 自然语言证明整编与 `amsart` 排版先例 | 本仓库采用同等纯黑白 `amsart` 期刊排版风格 |
+| **本仓库（`sdyy1990/riemann-hypothesis`）** | 自包含双语证明 + 完整 `lsernau/grh-lean` 对照体系 | 严格区分纯数学正文（第一部分：中/英）与 Lean 4 标识符、`src/Lib` 十六大领域索引及内核校验日志（第二部分） |
+
+社区独立校验与拆解生态还包括 Andrew Sutherland 维护的 [MIT 实时校验追踪页](https://math.mit.edu/~drew/grh/)、[`Deicyde/riemann-hypothesis`](https://github.com/Deicyde/riemann-hypothesis)（`comparator`/`nanoda`）与 [`tamnd/riemann`](https://github.com/tamnd/riemann)。
+
+---
+
+## 四、Option A 独立内核校验摘要
+
+我们依据 [`run_option_a.sh`](./run_option_a.sh) 对 2026-11-20 全量导出产物执行了独立 **Option A** 内核重放，脱敏完整日志留存于 [`option_a_verify.log`](./option_a_verify.log)（已去除任何内部项目 ID 与内部主机名）：
+
+- **执行时间与环境**：`2026-11-21 04:09:51`–`04:48:45 UTC`，`rh-verify-a`（已脱敏 GCE 主机），32 核 CPU / 251 GiB RAM，Lean `v4.36.0`，`leanprover/con-leche`（`compare` 分支，commit `274f01384`，593 个构建作业）。
+- **哈希完整性校验**：校验压缩包 `solution.ndjson.zst`（7.2 GiB）及解压后 `challenge.ndjson`（`350,862,311` 字节）与 `solution.ndjson`（`61,570,595,788` 字节）的 SHA-256 哈希，均与 MIT 及 `leanprover-community` CI 哈希一致（`OK`）。
+- **内核声明比对（`con-leche --jobs=32 --progress=5% --compare`）**：
+  - **墙上耗时**：**`14:15.58`**（`con-leche` 内部计时 `853.0s`：解析 `123.1s` + 校验 `solution.ndjson` 全部 **1,468,418** 条声明 `721.9s` + 校验 `challenge.ndjson` **51,692** 条声明 `2.0s`）。
+  - **峰值内存（RSS）**：**44.57 GiB**（`46,744,288` KB）。
+  - **校验结果**：退出码 `0`（`--verified`），全部 5 条顶层公理均由解文件证成：`riemannHypothesis`、`riemannZeta_eq_zero_re`、`LFunction_ne_zero_of_half_lt_re`、`LFunction_eq_zero_re`、`LFunction_eq_zero_re_of_isPrimitive`。
+
+> **算力提示**：由于 `con-leche --compare` 峰值内存约 45–50 GiB（而从零编译 175,187 个模块需要数百 GiB 内存），普通个人电脑更适合本地编译 `Statements.lean` / `Challenge.lean` 或参阅 [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) 第 4 节；完整内核重放可在 64 GiB 及以上内存的云实例上运行 [`run_option_a.sh`](./run_option_a.sh) 复现。
+
+---
+
+## 五、可复现 `amsart` 编译命令
+
+三份 PDF 均由 [`latex/build_amsart.py`](./latex/build_amsart.py) 调用 **Tectonic**（XeTeX 引擎）确定性编译生成，满足零报错、零缺字、零溢框（`Overfull \hbox`）及零 badness-10000 稀疏行警告。
+
+### 环境依赖
+- Python 3.10+
+- [Tectonic](https://tectonic-typesetting.github.io/)（中文排版需系统具备 `Songti SC` 与 `Hiragino Sans GB` 字体）
+
+### 编译命令
+
+```bash
+# 一次编译全部三份 PDF（GRH_Proof_ZH.pdf、GRH_Proof_EN.pdf、GRH_Lean4_Correspondence.pdf）
+# 并自动复制到仓库根目录：
+python3 latex/build_amsart.py --target all --copy-root
+
+# 或按需单独编译：
+python3 latex/build_amsart.py --target zh --copy-root
+python3 latex/build_amsart.py --target en --copy-root
+python3 latex/build_amsart.py --target corr --copy-root
+```
+
+---
+
+## 六、三层署名、致谢与个人项目声明
+
+- **第一层 · 原作数学形式化归属**：**Levent Alpöge** 与 **Claude**（2026-11-20 发布的 RH 与 Dirichlet GRH 完整 Lean 4 形式化证明；[alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)）。
+- **第二层 · 精简可读源码与社区校验生态**：[`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)（2026-11-25 人类可读重构版）、**Andrew Sutherland**（[math.mit.edu/~drew/grh/](https://math.mit.edu/~drew/grh/)）、[`Deicyde/riemann-hypothesis`](https://github.com/Deicyde/riemann-hypothesis)（`comparator`/`nanoda`）、`con-leche`、**Robin Zhang / ConjectureLabs**（[Hexagon Math `2611.00809`](https://hexagonmath.org/pdf/2611.00809v2)）、**Kaiwen Jin**（[`yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis`](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis)）及 [`tamnd/riemann`](https://github.com/tamnd/riemann)。
+- **第三层 · 自然语言证明整编、双语转译、排版与对照手册**：**Ye Yu**（`yeyu.space`，using Gemini in antigravity），依据 [`LICENSE`](./LICENSE) 采用 MIT 协议开源。
+- **个人项目声明**：Ye Yu 目前就职于 Google；但本自然语言证明与形式化对照仓库系作者使用个人账号、通过公开版本的 Gemini 4 系列模型生成与整理（Ye Yu is currently an employee of Google; however, this exposition and correspondence repository was generated using a personal account on public versions of the Gemini 4 family.）。本项目在个人身份下于 Antigravity 独立完成，不代表 Google 的立场、工作成果或官方背书，亦未使用任何 Google 内部非公开资源。

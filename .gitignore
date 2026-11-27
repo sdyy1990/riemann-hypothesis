@@ -1,0 +1,46 @@
+# Large upstream archive (~239 MB; exceeds GitHub's 100 MB single-file hard limit)
+lean.tar.gz
+
+# Transient parallel assembly & LaTeX build workspaces
+shards/
+shards*/
+supplements/shards*/
+latex/compile*.log
+latex/preview*/
+
+# macOS / editor artifacts
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Python bytecode / caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Third-party source / PDF / reference exclusions (clean public edition)
+remark.pdf
+papers/
+grh_src/
+
+# Transitional monolithic/supplement drafts & legacy build files (superseded by 2-part amsart release)
+GRH_精简自然语言证明_方案1.md
+GRH_精简自然语言证明_方案1.pdf
+GRH_Concise_Natural_Language_Proof.md
+GRH_Concise_Natural_Language_Proof.pdf
+supplements/
+scratch_part1_*.md
+latex/md_to_tex*.py
+latex/GRH_精简自然语言证明_方案1.*
+latex/GRH_Concise_Natural_Language_Proof.*
+latex/*.log
+latex/*.aux
+latex/*.toc
+latex/*.out
+latex/*.xdv
+latex/*.fls
+latex/*.fdb_latexmk
+latex/*.pdf
+latex/*.png
