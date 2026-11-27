@@ -1,0 +1,1105 @@
+=== PACKAGE A START: 2026-11-27 21:07:40 UTC ===
+Host: grh-verify-a (redacted GCE host) | CPUs: 32 | MemTotal: 131989284 kB
+[apt-get install git curl zstd time build-essential output omitted]
+info: downloading installer
+Cloning into '$HOME/grh-lean'...
+=== Toolchain Version ===
+leanprover/lean4:v4.35.0
+info: downloading https://releases.lean-lang.org/lean4/v4.35.0/lean-4.35.0-linux.tar.zst
+info: installing $HOME/.elan/toolchains/leanprover--lean4---v4.35.0
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+=== Step 1: lake exe cache get ===
+info: mathlib: materializing new dependency
+info: mathlib: fetching revision '56a005855ea17e0b0958f73ec801ae140b0a1679' from https://github.com/leanprover-community/mathlib4
+info: mathlib: checking out revision '56a005855ea17e0b0958f73ec801ae140b0a1679'
+info: plausible: materializing new dependency
+info: plausible: fetching revision 'dfa4f38190d07c37e315953e08b90fe2d95b3c24' from https://github.com/leanprover-community/plausible
+info: plausible: checking out revision 'dfa4f38190d07c37e315953e08b90fe2d95b3c24'
+info: LeanSearchClient: materializing new dependency
+info: LeanSearchClient: fetching revision 'd6b4c7be5be75ec4917c873ac50c756dc1436372' from https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision 'd6b4c7be5be75ec4917c873ac50c756dc1436372'
+info: importGraph: materializing new dependency
+info: importGraph: fetching revision 'a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93' from https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision 'a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93'
+info: proofwidgets: materializing new dependency
+info: proofwidgets: fetching revision 'df72b022e558978a1c50264cfc4d7fec86fa8e04' from https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision 'df72b022e558978a1c50264cfc4d7fec86fa8e04'
+info: aesop: materializing new dependency
+info: aesop: fetching revision '4a174c490d8707121c4a9290800489f105d85e07' from https://github.com/leanprover-community/aesop
+info: aesop: checking out revision '4a174c490d8707121c4a9290800489f105d85e07'
+info: Qq: materializing new dependency
+info: Qq: fetching revision 'dce0ad79c486cb1fb504af04f953c3466b0c6db8' from https://github.com/leanprover-community/quote4
+info: Qq: checking out revision 'dce0ad79c486cb1fb504af04f953c3466b0c6db8'
+info: batteries: materializing new dependency
+info: batteries: fetching revision '66e469188fe07963e5cf666c7d4433f45b8131c5' from https://github.com/leanprover-community/batteries
+info: batteries: checking out revision '66e469188fe07963e5cf666c7d4433f45b8131c5'
+info: Cli: materializing new dependency
+info: Cli: fetching revision 'c24fe6078c630e89b489bffe59b3e20ac30d12c8' from https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision 'c24fe6078c630e89b489bffe59b3e20ac30d12c8'
+✔ [4/42] Built Cache.Cli (311ms)
+✔ [5/42] Built Cache.Lean (383ms)
+✔ [6/42] Built Cache.Cli:c.o (139ms)
+✔ [7/42] Built Cache.Env (311ms)
+✔ [8/42] Built Cache.Lean:c.o (169ms)
+✔ [9/42] Built Cache.Env:c.o (178ms)
+✔ [10/42] Built Cache.Infra (343ms)
+✔ [11/42] Built Batteries.Tactic.OpenPrivate (864ms)
+✔ [12/42] Built Cache.Infra:c.o (187ms)
+✔ [13/42] Built Cache.Location (419ms)
+✔ [14/42] Built Cache.Location:c.o (251ms)
+✔ [15/42] Built Batteries.Tactic.OpenPrivate:c.o (1.1s)
+✔ [16/42] Built Cache.IO (1.3s)
+✔ [17/42] Built Cache.Hashing (604ms)
+✔ [18/42] Built Cache.Hashing:c.o (596ms)
+✔ [19/42] Built Cache.IO:c.o (1.7s)
+✔ [20/42] Built Cache.Requests (1.7s)
+✔ [21/42] Built Cache.Marker (382ms)
+✔ [22/42] Built Cache.Marker:c.o (156ms)
+✔ [23/42] Built Cache.Upload.Curl (404ms)
+✔ [24/42] Built Cache.Upload.Rclone (460ms)
+✔ [25/42] Built Cache.Query (474ms)
+✔ [26/42] Built Cache.Upload.Curl:c.o (212ms)
+✔ [27/42] Built Cache.Upload.Rclone:c.o (278ms)
+✔ [28/42] Built Cache.Query:c.o (291ms)
+✔ [29/42] Built Cache.Upload.Azure (378ms)
+✔ [30/42] Built Cache.Upload.S3 (483ms)
+✔ [31/42] Built Cache.Warning (481ms)
+✔ [32/42] Built Cache.Upload.Azure:c.o (168ms)
+✔ [33/42] Built Cache.Upload.S3:c.o (306ms)
+✔ [34/42] Built Cache.Upload.Defs (413ms)
+✔ [35/42] Built Cache.Warning:c.o (335ms)
+✔ [36/42] Built Cache.Upload.Defs:c.o (175ms)
+✔ [37/42] Built Cache.Upload (352ms)
+✔ [38/42] Built Cache.Upload:c.o (125ms)
+✔ [39/42] Built Cache.Requests:c.o (2.8s)
+✔ [40/42] Built Cache.Main (949ms)
+✔ [41/42] Built Cache.Main:c.o (1.1s)
+✔ [42/42] Built cache:exe (676ms)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Attempting to download 9031 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+
+Downloaded: 1 file(s) [attempted 1/9031 = 0%, 164 KB/s]
+Downloaded: 38 file(s) [attempted 38/9031 = 0%, 250 KB/s]
+Downloaded: 192 file(s) [attempted 192/9031 = 2%, 574 KB/s]
+Downloaded: 297 file(s) [attempted 297/9031 = 3%, 1764 KB/s]
+Downloaded: 458 file(s) [attempted 458/9031 = 5%, 814 KB/s]
+Downloaded: 616 file(s) [attempted 616/9031 = 6%, 2410 KB/s]
+Downloaded: 770 file(s) [attempted 770/9031 = 8%, 4955 KB/s]
+Downloaded: 927 file(s) [attempted 927/9031 = 10%, 1578 KB/s]
+Downloaded: 1047 file(s) [attempted 1047/9031 = 11%, 2210 KB/s]
+Downloaded: 1162 file(s) [attempted 1162/9031 = 12%, 791 KB/s]
+Downloaded: 1282 file(s) [attempted 1282/9031 = 14%, 241 KB/s]
+Downloaded: 1389 file(s) [attempted 1389/9031 = 15%, 1139 KB/s]
+Downloaded: 1514 file(s) [attempted 1514/9031 = 16%, 710 KB/s]
+Downloaded: 1648 file(s) [attempted 1648/9031 = 18%, 2161 KB/s]
+Downloaded: 1782 file(s) [attempted 1782/9031 = 19%, 263 KB/s]
+Downloaded: 1942 file(s) [attempted 1942/9031 = 21%, 917 KB/s]
+Downloaded: 2038 file(s) [attempted 2038/9031 = 22%, 708 KB/s]
+Downloaded: 2153 file(s) [attempted 2153/9031 = 23%, 331 KB/s]
+Downloaded: 2280 file(s) [attempted 2280/9031 = 25%, 315 KB/s]
+Downloaded: 2388 file(s) [attempted 2388/9031 = 26%, 406 KB/s]
+Downloaded: 2500 file(s) [attempted 2500/9031 = 27%, 2846 KB/s]
+Downloaded: 2631 file(s) [attempted 2631/9031 = 29%, 898 KB/s]
+Downloaded: 2768 file(s) [attempted 2768/9031 = 30%, 1726 KB/s]
+Downloaded: 2899 file(s) [attempted 2899/9031 = 32%, 1517 KB/s]
+Downloaded: 3034 file(s) [attempted 3034/9031 = 33%, 497 KB/s]
+Downloaded: 3168 file(s) [attempted 3168/9031 = 35%, 409 KB/s]
+Downloaded: 3299 file(s) [attempted 3299/9031 = 36%, 2029 KB/s]
+Downloaded: 3441 file(s) [attempted 3441/9031 = 38%, 740 KB/s]
+Downloaded: 3565 file(s) [attempted 3565/9031 = 39%, 2108 KB/s]
+Downloaded: 3690 file(s) [attempted 3690/9031 = 40%, 989 KB/s]
+Downloaded: 3766 file(s) [attempted 3766/9031 = 41%, 346 KB/s]
+Downloaded: 3912 file(s) [attempted 3912/9031 = 43%, 5704 KB/s]
+Downloaded: 4027 file(s) [attempted 4027/9031 = 44%, 184 KB/s]
+Downloaded: 4142 file(s) [attempted 4142/9031 = 45%, 559 KB/s]
+Downloaded: 4226 file(s) [attempted 4226/9031 = 46%, 83 KB/s]
+Downloaded: 4357 file(s) [attempted 4357/9031 = 48%, 1494 KB/s]
+Downloaded: 4513 file(s) [attempted 4513/9031 = 49%, 310 KB/s]
+Downloaded: 4647 file(s) [attempted 4647/9031 = 51%, 2107 KB/s]
+Downloaded: 4783 file(s) [attempted 4783/9031 = 52%, 920 KB/s]
+Downloaded: 4903 file(s) [attempted 4903/9031 = 54%, 1842 KB/s]
+Downloaded: 4977 file(s) [attempted 4977/9031 = 55%, 161 KB/s]
+Downloaded: 5083 file(s) [attempted 5083/9031 = 56%, 379 KB/s]
+Downloaded: 5214 file(s) [attempted 5214/9031 = 57%, 504 KB/s]
+Downloaded: 5363 file(s) [attempted 5363/9031 = 59%, 1267 KB/s]
+Downloaded: 5456 file(s) [attempted 5456/9031 = 60%, 1604 KB/s]
+Downloaded: 5540 file(s) [attempted 5540/9031 = 61%, 347 KB/s]
+Downloaded: 5648 file(s) [attempted 5648/9031 = 62%, 1830 KB/s]
+Downloaded: 5779 file(s) [attempted 5779/9031 = 63%, 721 KB/s]
+Downloaded: 5896 file(s) [attempted 5896/9031 = 65%, 963 KB/s]
+Downloaded: 5992 file(s) [attempted 5992/9031 = 66%, 678 KB/s]
+Downloaded: 6109 file(s) [attempted 6109/9031 = 67%, 2175 KB/s]
+Downloaded: 6232 file(s) [attempted 6232/9031 = 69%, 2466 KB/s]
+Downloaded: 6308 file(s) [attempted 6308/9031 = 69%, 357 KB/s]
+Downloaded: 6385 file(s) [attempted 6385/9031 = 70%, 723 KB/s]
+Downloaded: 6516 file(s) [attempted 6516/9031 = 72%, 143 KB/s]
+Downloaded: 6600 file(s) [attempted 6600/9031 = 73%, 340 KB/s]
+Downloaded: 6684 file(s) [attempted 6684/9031 = 74%, 1321 KB/s]
+Downloaded: 6794 file(s) [attempted 6794/9031 = 75%, 72 KB/s]
+Downloaded: 6926 file(s) [attempted 6926/9031 = 76%, 1301 KB/s]
+Downloaded: 7038 file(s) [attempted 7038/9031 = 77%, 266 KB/s]
+Downloaded: 7194 file(s) [attempted 7194/9031 = 79%, 1035 KB/s]
+Downloaded: 7318 file(s) [attempted 7318/9031 = 81%, 713 KB/s]
+Downloaded: 7440 file(s) [attempted 7440/9031 = 82%, 1479 KB/s]
+Downloaded: 7536 file(s) [attempted 7536/9031 = 83%, 2080 KB/s]
+Downloaded: 7622 file(s) [attempted 7622/9031 = 84%, 761 KB/s]
+Downloaded: 7730 file(s) [attempted 7730/9031 = 85%, 141 KB/s]
+Downloaded: 7847 file(s) [attempted 7847/9031 = 86%, 4264 KB/s]
+Downloaded: 7952 file(s) [attempted 7952/9031 = 88%, 308 KB/s]
+Downloaded: 8067 file(s) [attempted 8067/9031 = 89%, 946 KB/s]
+Downloaded: 8189 file(s) [attempted 8189/9031 = 90%, 1873 KB/s]
+Downloaded: 8335 file(s) [attempted 8335/9031 = 92%, 154 KB/s]
+Downloaded: 8481 file(s) [attempted 8481/9031 = 93%, 299 KB/s]
+Downloaded: 8623 file(s) [attempted 8623/9031 = 95%, 2716 KB/s]
+Downloaded: 8771 file(s) [attempted 8771/9031 = 97%, 4720 KB/s]
+Downloaded: 8857 file(s) [attempted 8857/9031 = 98%, 770 KB/s]
+Downloaded: 8936 file(s) [attempted 8936/9031 = 98%, 173 KB/s]
+Downloaded: 9031 file(s) [attempted 9031/9031 = 100%, 173 KB/s]
+Still decompressing downloaded files...
+Decompressed 9031 file(s)
+Already decompressed 9031 file(s)
+	Command being timed: "lake exe cache get"
+	User time (seconds): 98.32
+	System time (seconds): 109.91
+	Percent of CPU this job got: 337%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:01.64
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1021432
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 478
+	Minor (reclaiming a frame) page faults: 5050883
+	Voluntary context switches: 2635171
+	Involuntary context switches: 785
+	Swaps: 0
+	File system inputs: 23632
+	File system outputs: 15082552
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== Step 2: lake build (all 803 files: Lib, New, Main) ===
+⚠ [9047/9852] Built Statements (4.8s)
+warning: src/Statements.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9048/9852] Built Lib.Speed (4.0s)
+warning: src/Lib/Speed.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [9049/9852] Built Lib.Base (4.1s)
+✔ [9050/9852] Built Lib.General.Topology (7.5s)
+✔ [9051/9852] Built Lib.General.Algebra.AbsIntegrallyClosed (7.5s)
+✔ [9052/9852] Built Lib.General.Groups.IndexOfProduct (7.8s)
+✔ [9053/9852] Built Lib.General.Measure.IdempotentKernel (8.0s)
+✔ [9054/9852] Built Lib.General.Analysis.GaussianIntegral (8.8s)
+✔ [9055/9852] Built Lib.General.Measure.FibreMeasure (8.8s)
+✔ [9056/9852] Built Lib.Analytic.ZeroSymmetry (9.1s)
+✔ [9057/9852] Built Lib.General.Analysis.FiniteFourier (9.3s)
+✔ [9058/9852] Built New.Determinant.AuxiliaryForms.GridPaths (9.3s)
+✔ [9059/9852] Built Lib.ClassField.Places.GaloisDefs (10s)
+✔ [9060/9852] Built Lib.General.LinearAlgebra.TensorChains (11s)
+✔ [9061/9852] Built Lib.Adelic.Hecke.Basic (12s)
+✔ [9062/9852] Built New.UpperBound.ElementaryDivisors.PieriCone (13s)
+✔ [9063/9852] Built Lib.General.Combinatorics (14s)
+✔ [9064/9852] Built Lib.Adelic.TraceFormula.LineDeterminant (14s)
+✔ [9065/9852] Built Lib.General.Groups.CongruenceSubgroups (16s)
+✔ [9066/9852] Built Lib.Analytic.PolyaVinogradov (8.3s)
+✔ [9067/9852] Built Lib.General.Measure.HaarNormalisation (6.7s)
+✔ [9068/9852] Built Lib.GLn.SchurModule.Basic (20s)
+✔ [9069/9852] Built Lib.Adelic.TraceFormula.LevelAlgebra (7.8s)
+✔ [9070/9852] Built Lib.Weil.DualPair.Kronecker (7.6s)
+✔ [9071/9852] Built Lib.Cyclotomic.Voronoi (14s)
+✔ [9072/9852] Built Lib.General.Groups.BesselGroups (8.0s)
+✔ [9073/9852] Built Lib.General.LinearAlgebra.HermitianMatrices (11s)
+✔ [9074/9852] Built Lib.Analytic.DirichletTheta (12s)
+✔ [9075/9852] Built Lib.Adelic.QuotientMeasure.Basic (22s)
+✔ [9076/9852] Built Lib.General.Algebra.AdicCompletion (32s)
+✔ [9077/9852] Built Lib.ClassField.GaloisCohomology.ContinuousCocycles (22s)
+✔ [9078/9852] Built Lib.Adelic.TraceFormula.LineCount (10s)
+✔ [9079/9852] Built New.UpperBound.ElementaryDivisors.TwistingData (17s)
+✔ [9080/9852] Built Lib.Adelic.QuotientMeasure.MovingTheQuotient (12s)
+✔ [9081/9852] Built Lib.General.Measure.IntegralOperators (12s)
+✔ [9082/9852] Built Lib.General.Algebra.SeriesCongruences (11s)
+✔ [9083/9852] Built Lib.Adelic.QuotientMeasure.UnfoldingInStages (14s)
+✔ [9084/9852] Built Lib.General.Analysis.FourierTransforms (14s)
+✔ [9085/9852] Built Lib.ClassField.Places.ProfiniteGalois (12s)
+✔ [9086/9852] Built Lib.General.Groups.ProfiniteCharacters (12s)
+✔ [9087/9852] Built New.UpperBound.ElementaryDivisors.InvariantAverage (23s)
+✔ [9088/9852] Built Lib.General.Analysis.HolomorphicIntegrals (28s)
+✔ [9089/9852] Built Lib.Adelic.QuotientMeasure.IwasawaUnfolding (17s)
+✔ [9090/9852] Built Lib.General.Geometry.LineBundles (48s)
+✔ [9091/9852] Built Lib.DiscreteSeries.Haar.CayleyChart (22s)
+✔ [9092/9852] Built Lib.General.Algebra.CartanMap (18s)
+✔ [9093/9852] Built Lib.Adelic.Adeles.Basic (52s)
+✔ [9094/9852] Built Lib.Adelic.Hecke.ClassSums (23s)
+✔ [9095/9852] Built Lib.General.LinearAlgebra.Eigenvalues (38s)
+✔ [9096/9852] Built New.Spanning.MainTerm.SieveSystem (12s)
+✔ [9097/9852] Built Lib.General.LinearAlgebra.IntegralLattices (34s)
+✔ [9098/9852] Built Lib.ClassField.GaloisCohomology.ShapiroCorestriction (13s)
+✔ [9099/9852] Built Lib.General.Analysis.PackingAndSobolev (18s)
+✔ [9100/9852] Built Lib.ClassField.Places.DecompositionCyclotomic (15s)
+✔ [9101/9852] Built Lib.General.NumberTheory.FrobeniusOrbits (8.7s)
+✔ [9102/9852] Built Lib.DiscreteSeries.FlenstedJensen.Defs (11s)
+✔ [9103/9852] Built Lib.PadicHodge.PeriodRings.AxTheorem (19s)
+✔ [9104/9852] Built Lib.Adelic.Adeles.AdditiveCharacter (14s)
+✔ [9105/9852] Built Lib.General.Algebra.ResidueSums (7.1s)
+✔ [9106/9852] Built Lib.General.Geometry.ProjectiveSpace (19s)
+✔ [9107/9852] Built Lib.ClassField.Places.ValuationSubrings (16s)
+✔ [9108/9852] Built Lib.Weil.Construction.HeisenbergModel (22s)
+✔ [9109/9852] Built New.UpperBound.ElementaryDivisors.RootLemma (27s)
+✔ [9110/9852] Built Lib.Shimura.AbelianScheme.Basic (21s)
+✔ [9111/9852] Built Lib.DiscreteSeries.Haar.GramCoordinates (21s)
+✔ [9112/9852] Built Lib.General.LinearAlgebra.MinorProducts (11s)
+✔ [9113/9852] Built Lib.General.Measure.HaarModulus (16s)
+✔ [9114/9852] Built Lib.SiegelWeil.Tower.PrincipalIdeles (9.3s)
+ℹ [9115/9852] Built Lib.General.NumberTheory.EmbeddingsAndDifferent (9.9s)
+info: src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean:249:8: Try these:
+  [apply] [grind .] for pattern: [@star (RingHom #3 `[ℂ] _ `[Complex.instSemiring.toNonAssocSemiring]) _ #0]
+  [apply] [grind
+    =>] for pattern: [IsTotallyComplex #3 #2, @star (RingHom _ `[ℂ] _ `[Complex.instSemiring.toNonAssocSemiring]) _ #0]
+✔ [9116/9852] Built Lib.GLn.SchurModule.MinorBasis (57s)
+✔ [9117/9852] Built Lib.DiscreteSeries.Rigidity.RepresentationsAndCasimirs (17s)
+✔ [9118/9852] Built New.Congruences.FirstOrder.RibetMethod (24s)
+✔ [9119/9852] Built Lib.General.Geometry.DenseComplexPoints (12s)
+✔ [9120/9852] Built Lib.General.LinearAlgebra.GramDeterminant (8.8s)
+✔ [9121/9852] Built Lib.DiscreteSeries.Haar.GramPolar (11s)
+✔ [9122/9852] Built Lib.ClassField.GaloisCohomology.TateIndexFormula (23s)
+✔ [9123/9852] Built New.UpperBound.ElementaryDivisors.FrobeniusFactors (15s)
+✔ [9124/9852] Built Lib.Adelic.Unitary.Defs (20s)
+✔ [9125/9852] Built Lib.Cohomology.Etale.Basic (80s)
+✔ [9126/9852] Built Lib.Weil.Construction.WeilOperators (19s)
+✔ [9127/9852] Built Lib.GaloisRep.BaseChange.Defs (7.4s)
+✔ [9128/9852] Built Lib.ClassField.Places.LocalFields (25s)
+✔ [9129/9852] Built Lib.General.NumberTheory.ImaginaryQuadraticField (19s)
+✔ [9130/9852] Built Lib.PadicHodge.PeriodRings.Ainf (31s)
+✔ [9131/9852] Built Lib.Shimura.ComplexTheta.AppellHumbertData (30s)
+✔ [9132/9852] Built New.Spanning.SecondMoment.PositiveType (11s)
+✔ [9133/9852] Built Lib.GLn.SchurModule.SchurMatrix (21s)
+✔ [9134/9852] Built Lib.Shimura.AbelianScheme.Pairings (14s)
+✔ [9135/9852] Built Lib.General.LinearAlgebra.MatrixPolynomials (9.7s)
+✔ [9136/9852] Built Lib.Analytic.EntireLFunction (9.3s)
+✔ [9137/9852] Built New.Derivatives.Divisibility.NullFrames (18s)
+✔ [9138/9852] Built Lib.General.Algebra.MultivariatePolynomials (18s)
+✔ [9139/9852] Built Lib.GLn.SchurModule.TensorModel (11s)
+✔ [9140/9852] Built Lib.General.LinearAlgebra.MatricesNearIdentity (16s)
+✔ [9141/9852] Built Lib.General.Groups.CharacterTheory (28s)
+✔ [9142/9852] Built Lib.General.LinearAlgebra.IdempotentRadical (13s)
+✔ [9143/9852] Built Lib.Adelic.Adeles.StrongApproximation (31s)
+✔ [9144/9852] Built Lib.ClassField.Places.DecompositionCompletion (25s)
+✔ [9145/9852] Built Lib.Analytic.Landau (16s)
+✔ [9146/9852] Built New.Reduction.Zeros.PrimeError (16s)
+✔ [9147/9852] Built Lib.Analytic.PrimeNumberTheorem.Tauberian (18s)
+✔ [9148/9852] Built New.Appendix.DiscreteSeries.SteepParameters (12s)
+✔ [9149/9852] Built Lib.GaloisRep.Hilbert90.TameActions (22s)
+✔ [9150/9852] Built Lib.General.Algebra.LongExactSequences (39s)
+✔ [9151/9852] Built New.Reduction.Data.FieldsAndPlaces (33s)
+✔ [9152/9852] Built Lib.General.Geometry.GeometricPoints (42s)
+✔ [9153/9852] Built Lib.Analytic.QuadraticTwist (26s)
+✔ [9154/9852] Built Lib.Shimura.ComplexTheta.DimensionFormula (34s)
+✔ [9155/9852] Built Lib.Analytic.PrimeNumberTheorem.LFunctionGrowth (26s)
+✔ [9156/9852] Built Lib.PadicComparison.Descent.TestCategory (36s)
+✔ [9157/9852] Built New.UpperBound.ElementaryDivisors.Depth (25s)
+✔ [9158/9852] Built Lib.ClassField.Places.Ideles (17s)
+✔ [9159/9852] Built Lib.ClassField.GaloisCohomology.KummerCyclicClasses (44s)
+✔ [9160/9852] Built New.Appendix.DiscreteSeries.MinorSecondOrder (25s)
+✔ [9161/9852] Built New.Reduction.Zeros.Criterion (8.0s)
+✔ [9162/9852] Built Lib.Weil.Fock.Basic (52s)
+✔ [9163/9852] Built Lib.Analytic.PrimeNumberTheorem.ZeroFreeRegion (11s)
+✔ [9164/9852] Built New.Derivatives.Field.PrimeDecomposition (16s)
+✔ [9165/9852] Built Lib.Shimura.Uniformisation.AdelicFrames (29s)
+✔ [9166/9852] Built Lib.ClassField.HeckeL.EulerProduct (16s)
+✔ [9167/9852] Built Lib.Shimura.GoodReduction.TorsionSizes (22s)
+✔ [9168/9852] Built Lib.Adelic.Adeles.IdeleModulus (17s)
+✔ [9169/9852] Built New.Reduction.Zeros.PrimeNumberTheorem (11s)
+ℹ [9170/9852] Built Lib.GLn.SchurModule.WeylKernel (44s)
+info: src/Lib/GLn/SchurModule/WeylKernel.lean:283:2: Try these:
+  [apply] [grind
+    =] for pattern: [@DFunLike.coe (Finsupp (Prod #5 `[ℕ]) `[ℕ] `[Nat.instMulZeroClass.toZero]) (Prod _ `[ℕ]) _ _ (@diagramWeight _ #4 #2 #3) (@Prod.mk _ `[ℕ] #1 #0)]
+  [apply] [grind
+    =_] for pattern: [@HAdd.hAdd `[ℕ] `[ℕ] `[ℕ] `[instHAdd] _ (@DFunLike.coe (Finsupp (Prod #5 `[ℕ]) `[ℕ] `[Nat.instMulZeroClass.toZero]) (Prod _ `[ℕ]) _ _ (@diagramWeight _ #4 #2 #3) (@Prod.mk _ `[ℕ] #1 (#0 + 1)))]
+✔ [9171/9852] Built Lib.Cohomology.ProperBaseChange.LineCharts (22s)
+✔ [9172/9852] Built Lib.CM.Sigma.Basic (23s)
+✔ [9173/9852] Built Lib.GaloisRep.Hilbert90.UnitaryGroups (29s)
+✔ [9174/9852] Built Lib.PadicHodge.PeriodRings.CrystallineRings (59s)
+✔ [9175/9852] Built Lib.Analytic.Primes (14s)
+✔ [9176/9852] Built New.Spanning.MainTerm.Frequencies (10s)
+✔ [9177/9852] Built Lib.General.NumberTheory.CMFields (9.3s)
+✔ [9178/9852] Built Lib.General.Analysis.MeanValueAndTaylor (11s)
+✔ [9179/9852] Built Lib.ClassField.LocalDuality.KummerFiniteness (28s)
+✔ [9180/9852] Built Lib.General.Algebra.IntegralPowerSeries (12s)
+✔ [9181/9852] Built Lib.General.NumberTheory.SUnitsAndClassNumber (14s)
+✔ [9182/9852] Built Lib.CM.KroneckerLimit (14s)
+✔ [9183/9852] Built Lib.ClassField.HeckeL.IdelicThetaSum (16s)
+✔ [9184/9852] Built Lib.Shimura.ThetaModuli.FlatClosure (42s)
+✔ [9185/9852] Built Lib.Weil.Fock.WeightedNorms (32s)
+✔ [9186/9852] Built Lib.Shimura.ThetaGroup (72s)
+✔ [9187/9852] Built Lib.Shimura.ThetaNormality.NormalGeneration (21s)
+✔ [9188/9852] Built Lib.Cohomology.ProperBaseChange.SubringSplitting (22s)
+✔ [9189/9852] Built Lib.Adelic.Witt.WittTheorem (23s)
+✔ [9190/9852] Built Lib.PadicHodge.PeriodRings.DeRhamPeriods (26s)
+✔ [9191/9852] Built Lib.CM.Sigma.ThetaSections (15s)
+✔ [9192/9852] Built Lib.LocalGL.Green.HallAlgebra (73s)
+✔ [9193/9852] Built Lib.Adelic.Witt.SmoothWitt (9.0s)
+✔ [9194/9852] Built Lib.ClassField.HeckeL.ContinuationAtOne (18s)
+✔ [9195/9852] Built Lib.ClassField.Local.InvariantMap (22s)
+✔ [9196/9852] Built Lib.General.LinearAlgebra.HermiteForm (12s)
+✔ [9197/9852] Built Lib.General.Geometry.SerreTheorem (17s)
+✔ [9198/9852] Built New.Appendix.DiscreteSeries.Positions (13s)
+✔ [9199/9852] Built Lib.GLn.SchurModule.GramMatrix (15s)
+✔ [9200/9852] Built Lib.DiscreteSeries.Theta.FockDualPair (53s)
+✔ [9201/9852] Built Lib.DiscreteSeries.Haar.TotalMass (17s)
+✔ [9202/9852] Built Lib.CM.Integrality.Doubling (14s)
+✔ [9203/9852] Built Lib.Cohomology.Etale.BijectiveComparisons (75s)
+✔ [9204/9852] Built Lib.General.Measure.QuadricDisintegration (28s)
+✔ [9205/9852] Built Lib.General.LinearAlgebra.MatrixNormBounds (14s)
+✔ [9206/9852] Built Lib.Adelic.Unitary.ComponentsAndBlockSums (30s)
+✔ [9207/9852] Built Lib.DiscreteSeries.Theta.BlockRule (17s)
+✔ [9208/9852] Built Lib.GLn.SchurModule.LeadingRows (18s)
+✔ [9209/9852] Built Lib.Weil.MixedModel.FockSections (39s)
+✔ [9210/9852] Built Lib.ClassField.HeckeCharacter.Basic (58s)
+✔ [9211/9852] Built Lib.LocalGL.Shintani.CosetRootChoice (27s)
+✔ [9212/9852] Built New.UpperBound.ElementaryDivisors.Edges (25s)
+✔ [9213/9852] Built Lib.General.LinearAlgebra.PartnerAlgebra (13s)
+✔ [9214/9852] Built Lib.Shimura.ThetaModuli.PELThetaTori (48s)
+✔ [9215/9852] Built New.UpperBound.Objects.InsertBlock (12s)
+✔ [9216/9852] Built Lib.DiscreteSeries.Haar.GramFibre (28s)
+✔ [9217/9852] Built Lib.General.Algebra.FittingIdealsAndLengths (34s)
+✔ [9218/9852] Built Lib.CM.GoodReduction (42s)
+✔ [9219/9852] Built Lib.PadicHodge.Kisin.Charts (45s)
+✔ [9220/9852] Built Lib.Weil.Fock.PolynomialVectors (32s)
+✔ [9221/9852] Built Lib.GLn.Branching.NormBound (16s)
+✔ [9222/9852] Built Lib.Adelic.Unitary.GramMatrix (8.9s)
+✔ [9223/9852] Built Lib.Cohomology.Etale.DenseSubfunctors (28s)
+✔ [9224/9852] Built New.UpperBound.ElementaryDivisors.AveragingMap (15s)
+✔ [9225/9852] Built Lib.PadicHodge.Crystalline.Basic (51s)
+✔ [9226/9852] Built Lib.Adelic.Unitary.CongruenceLevels (25s)
+✔ [9227/9852] Built Lib.CM.FiniteLattices (10s)
+✔ [9228/9852] Built Lib.ClassField.LocalDuality.DualityInequality (47s)
+✔ [9229/9852] Built Lib.LocalGL.Green.CuspidalFunctions (49s)
+✔ [9230/9852] Built Lib.DiscreteSeries.Theta.FockJointHarmonics (44s)
+✔ [9231/9852] Built Lib.General.Algebra.SharpMinors (13s)
+✔ [9232/9852] Built Lib.CM.Integrality.TorsionValues (13s)
+✔ [9233/9852] Built New.Reduction.Lattices.Colength (13s)
+✔ [9234/9852] Built Lib.General.Algebra.BlockFittingBound (13s)
+✔ [9235/9852] Built Lib.LocalGL.Iwahori.ParahoricStructure (50s)
+✔ [9236/9852] Built Lib.Weil.Construction.WeilData (11s)
+✔ [9237/9852] Built Lib.General.NumberTheory.CoefficientRings (18s)
+ℹ [9238/9852] Built Lib.CM.ConjugateCurve (19s)
+info: src/Lib/CM/ConjugateCurve.lean:338:8: Try these:
+  [apply] [grind
+    =] for pattern: [@DFunLike.coe (AlgEquiv (@Subtype `[ℂ] _) `[ℂ] `[ℂ] _ `[Complex.instSemiring] `[Complex.instSemiring] _ _) `[ℂ] `[fun
+      x ↦
+    ℂ] _ #1 #2]
+  [apply] [grind
+    =>] for pattern: [@Membership.mem `[ℂ] `[Subring ℂ] `[SetLike.instMembership] (quadInt #3) #2, @DFunLike.coe (AlgEquiv (@Subtype `[ℂ] _) `[ℂ] `[ℂ] _ `[Complex.instSemiring] `[Complex.instSemiring] _ _) `[ℂ] `[fun
+      x ↦
+    ℂ] _ #1 #2]
+✔ [9239/9852] Built Lib.ClassField.Places.TameInertia (14s)
+✔ [9240/9852] Built Lib.PadicHodge.Kisin.Bicommutant (30s)
+✔ [9241/9852] Built Lib.Adelic.Unitary.WeakApproximation (27s)
+✔ [9242/9852] Built Lib.DiscreteSeries.Bruhat.FloorGroups (79s)
+✔ [9243/9852] Built New.UpperBound.ElementaryDivisors.DefectCount (20s)
+✔ [9244/9852] Built Lib.General.Geometry.EtaleCharts (27s)
+✔ [9245/9852] Built Lib.LocalGL.Green.TauFunctions (22s)
+✔ [9246/9852] Built Lib.LocalGL.Shintani.CosetDescent (23s)
+✔ [9247/9852] Built Lib.Cohomology.Hodge.CupProduct (58s)
+✔ [9248/9852] Built Lib.Adelic.Adeles.LocalFactors (19s)
+✔ [9249/9852] Built Lib.Weil.Unramified.HeckeGL (20s)
+✔ [9250/9852] Built Lib.DiscreteSeries.FlenstedJensen.RightDerivatives (67s)
+✔ [9251/9852] Built Lib.PadicHodge.TateSen (18s)
+✔ [9252/9852] Built Lib.GLn.Branching.IntegralMap (37s)
+✔ [9253/9852] Built Lib.GaloisRep.Pseudocharacter.SemisimpleRepresentations (23s)
+✔ [9254/9852] Built Lib.General.Algebra.CohomologyBaseChange (65s)
+⚠ [9255/9852] Built Lib.DiscreteSeries.Bruhat.QuadricBlocks (10s)
+warning: src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean: imports `Mathlib.Probability.Kernel.Composition.MeasureCompProd` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [9256/9852] Built Lib.Shimura.ThetaNormality.RiemannRelation (47s)
+✔ [9257/9852] Built Lib.Adelic.Unitary.RationalPoints (15s)
+✔ [9258/9852] Built Lib.DiscreteSeries.Holomorphic.MaximalCompactMinors (10s)
+✔ [9259/9852] Built New.Spanning.Frames.Lengths (19s)
+✔ [9260/9852] Built Lib.Adelic.TraceFormula.TestFunction (15s)
+✔ [9261/9852] Built Lib.CM.FormalGroup.IntegralParameter (40s)
+✔ [9262/9852] Built New.Congruences.FirstOrder.OnePrime (18s)
+✔ [9263/9852] Built Lib.Weil.TameGaussSum (19s)
+✔ [9264/9852] Built Lib.PadicHodge.Crystalline.HodgeTateForms (17s)
+✔ [9265/9852] Built Lib.Weil.Unramified.SplitHecke (24s)
+✔ [9266/9852] Built Lib.General.LinearAlgebra.PolarDecomposition (14s)
+✔ [9267/9852] Built New.UpperBound.ElementaryDivisors.ElementaryDivisorTheorem (32s)
+✔ [9268/9852] Built Lib.Weil.Construction.FiniteMultiplier (31s)
+✔ [9269/9852] Built Lib.Weil.Fock.OscillatorPair (30s)
+✔ [9270/9852] Built Lib.ClassField.Local.ArtinMap (47s)
+✔ [9271/9852] Built Lib.Adelic.TraceFormula.FibreIntegral (18s)
+✔ [9272/9852] Built New.Spanning.Frames.TwoGauges (18s)
+✔ [9273/9852] Built Lib.General.Algebra.SeriesBounds (17s)
+✔ [9274/9852] Built Lib.Cohomology.Etale.RelativeChains (34s)
+✔ [9275/9852] Built Lib.CM.Integrality.IntegralSections (18s)
+✔ [9276/9852] Built Lib.Shimura.HeckeTower.HeckeData (35s)
+✔ [9277/9852] Built Lib.Cohomology.Etale.FilteredLimits (70s)
+✔ [9278/9852] Built Lib.Cohomology.LerayHirsch (41s)
+✔ [9279/9852] Built Lib.PadicComparison.Completion (35s)
+✔ [9280/9852] Built Lib.Cohomology.Hodge.Site (41s)
+✔ [9281/9852] Built Lib.Adelic.Reduction.FirstMinimumShortBases (31s)
+✔ [9282/9852] Built Lib.DiscreteSeries.Bruhat.FloorMeasures (47s)
+✔ [9283/9852] Built Lib.ClassField.Global.ArtinMap (11s)
+✔ [9284/9852] Built Lib.CM.Integrality.IsogenyIntegrality (10s)
+✔ [9285/9852] Built Lib.Adelic.Reduction.MinkowskiTheorems (19s)
+⚠ [9286/9852] Built Lib.SiegelWeil.NeighbourLattices (16s)
+warning: src/Lib/SiegelWeil/NeighbourLattices.lean: imports `Mathlib.LinearAlgebra.Projectivization.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [9287/9852] Built Lib.Adelic.TraceFormula.OffPlace (12s)
+✔ [9288/9852] Built Lib.ClassField.HeckeCharacter.AlgebraicValues (15s)
+✔ [9289/9852] Built Lib.Weil.Construction.FiniteCocycle (20s)
+✔ [9290/9852] Built Lib.Adelic.TraceFormula.Stretch (11s)
+✔ [9291/9852] Built Lib.Weil.MixedModel.SchwartzBruhat (23s)
+✔ [9292/9852] Built Lib.DiscreteSeries.Holomorphic.HighestVectorExtension (28s)
+✔ [9293/9852] Built Lib.Adelic.TraceFormula.CoprimeFactors (21s)
+✔ [9294/9852] Built Lib.Adelic.TraceFormula.IsotropicStabiliser (13s)
+✔ [9295/9852] Built Lib.Adelic.TraceFormula.LineStabiliser (23s)
+⚠ [9296/9852] Built Lib.DiscreteSeries.Bruhat.FourierKernels (17s)
+warning: src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean: imports `Mathlib.Probability.Kernel.Composition.IntegralCompProd` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [9297/9852] Built Lib.DiscreteSeries.Bruhat.BigCell (19s)
+✔ [9298/9852] Built Lib.PadicHodge.Kisin.KummerChartExistence (47s)
+✔ [9299/9852] Built Lib.PadicHodge.Crystalline.HodgeTateJumps (50s)
+✔ [9300/9852] Built Lib.DiscreteSeries.CuspKernel (30s)
+✔ [9301/9852] Built Lib.PadicComparison.Descent.TestCovers (33s)
+✔ [9302/9852] Built Lib.CM.ChowlaSelberg (28s)
+✔ [9303/9852] Built Lib.Cohomology.Etale.EllAdicCohomology (34s)
+✔ [9304/9852] Built Lib.Adelic.TraceFormula.LevelCut (16s)
+✔ [9305/9852] Built Lib.Cohomology.ProperBaseChange.PlaceSpace (37s)
+✔ [9306/9852] Built New.Spanning.Frames.Levels (33s)
+✔ [9307/9852] Built Lib.PadicComparison.HodgeTate.ExtCocycles (36s)
+✔ [9308/9852] Built Lib.DiscreteSeries.FlenstedJensen.FlagDensities (24s)
+✔ [9309/9852] Built Lib.General.NumberTheory.LatticeCovolumes (36s)
+✔ [9310/9852] Built Lib.Adelic.Reduction.FiniteVolume (38s)
+✔ [9311/9852] Built Lib.ClassField.Global.AlbertBrauerHasseNoether (39s)
+✔ [9312/9852] Built Lib.General.Algebra.PerfectAlgebras (13s)
+✔ [9313/9852] Built Lib.General.Geometry.PointsOfProperSchemes (9.5s)
+✔ [9314/9852] Built Lib.PadicHodge.Crystalline.FixedRatios (18s)
+✔ [9315/9852] Built Lib.PadicHodge.ArtinSchreierSequence (18s)
+✔ [9316/9852] Built New.Spanning.Frames.Correlations (17s)
+✔ [9317/9852] Built Lib.GaloisRep.Main.SelmerModules (11s)
+✔ [9318/9852] Built Lib.Adelic.Reduction.DefiniteClassSums (15s)
+✔ [9319/9852] Built Lib.DiscreteSeries.Bessel.Basic (58s)
+✔ [9320/9852] Built Lib.DiscreteSeries.FlenstedJensen.CasimirEigenfunction (22s)
+✔ [9321/9852] Built Lib.Shimura.AbelianScheme.IsogenyFlatness (15s)
+✔ [9322/9852] Built Lib.ClassField.Global.ArtinReciprocity (19s)
+✔ [9323/9852] Built Lib.GaloisRep.Main.DivisibleSelmerModules (13s)
+✔ [9324/9852] Built Lib.GaloisRep.BaseChange.CommutingHeckeFamilies (78s)
+✔ [9325/9852] Built Lib.Cohomology.PointClass.NoetherNormalization (33s)
+✔ [9326/9852] Built Lib.ClassField.Global.NormTheorems (17s)
+✔ [9327/9852] Built New.Spanning.Frames.QuadricVolumes (28s)
+✔ [9328/9852] Built Lib.Shimura.AbelianScheme.TangentCoordinates (37s)
+✔ [9329/9852] Built Lib.DiscreteSeries.Theta.CasimirComparison (25s)
+✔ [9330/9852] Built New.Appendix.DiscreteSeries.OneMinor (25s)
+✔ [9331/9852] Built Lib.Cyclotomic.Stickelberger (32s)
+✔ [9332/9852] Built Lib.Adelic.AutomorphicForms.Basic (30s)
+✔ [9333/9852] Built Lib.SiegelWeil.Mass (31s)
+✔ [9334/9852] Built Lib.Weil.Construction.AdelicRepresentation (79s)
+✔ [9335/9852] Built Lib.DiscreteSeries.Bessel.SchurBound (29s)
+✔ [9336/9852] Built Lib.DiscreteSeries.FlenstedJensen.PsiKTypes (29s)
+✔ [9337/9852] Built Lib.PadicComparison.HodgeTate.GenericFibre (58s)
+✔ [9338/9852] Built New.Spanning.Bessel.Basic (33s)
+✔ [9339/9852] Built Lib.ClassField.Global.Chebotarev (13s)
+✔ [9340/9852] Built Lib.PadicHodge.Crystalline.Regularity (51s)
+✔ [9341/9852] Built Lib.Cohomology.Etale.ProperFunctors (56s)
+✔ [9342/9852] Built Lib.ClassField.Global.CMSplittingCharacters (23s)
+✔ [9343/9852] Built Lib.GaloisRep.Main.Defs (10s)
+✔ [9344/9852] Built New.Spanning.Frames.QuadricPlancherel (21s)
+✔ [9345/9852] Built Lib.PadicHodge.BlochKato (57s)
+✔ [9346/9852] Built Lib.DiscreteSeries.Rigidity.HighestVectorsAndFiltration (91s)
+✔ [9347/9852] Built Lib.ClassField.Global.ExistenceTheorem (27s)
+✔ [9348/9852] Built Lib.GaloisRep.BaseChange.StepMatchingPairs (35s)
+✔ [9349/9852] Built Lib.Adelic.Adeles.SemilocalProducts (18s)
+✔ [9350/9852] Built Lib.SiegelWeil.OneVector.FinitePlaceDensity (22s)
+✔ [9351/9852] Built Lib.DiscreteSeries.Bessel.UnipotentHaarMeasure (52s)
+✔ [9352/9852] Built Lib.GLn.SchurModule.SchurOrthogonality (25s)
+✔ [9353/9852] Built Lib.Shimura.Uniformisation.HolomorphicFamilies (39s)
+✔ [9354/9852] Built Lib.Adelic.TraceFormula.ChangingSigns (19s)
+✔ [9355/9852] Built New.Derivatives.Field.WeilData (19s)
+✔ [9356/9852] Built Lib.SiegelWeil.OneVector.ResidueClasses (12s)
+✔ [9357/9852] Built New.Spanning.Unfolding.Setup (31s)
+✔ [9358/9852] Built Lib.ClassField.GaloisCohomology.TameSelmerCocycles (22s)
+✔ [9359/9852] Built New.Congruences.Selmer.AuxiliaryPrimes (20s)
+✔ [9360/9852] Built Lib.PadicComparison.Descent.AlmostDescent (83s)
+✔ [9361/9852] Built Lib.GaloisRep.Main.LocalConditions (30s)
+✔ [9362/9852] Built Lib.Adelic.Landherr (31s)
+✔ [9363/9852] Built Lib.GLn.SchurModule.Polarisation (22s)
+✔ [9364/9852] Built New.Spanning.Frames.Depth (36s)
+✔ [9365/9852] Built Lib.ClassField.GreenbergWiles.SelmerLevels (36s)
+✔ [9366/9852] Built New.Spanning.Bessel.Orthonormality (33s)
+✔ [9367/9852] Built Lib.Weil.Construction.VacuumProjections (56s)
+✔ [9368/9852] Built New.Spanning.RemainingTerms.Box (20s)
+✔ [9369/9852] Built Lib.DiscreteSeries.Bessel.FrameFibre (36s)
+✔ [9370/9852] Built Lib.Shimura.Transfer.MarkedPairs (23s)
+✔ [9371/9852] Built Lib.Shimura.ThetaModuli.ThetaFamilyRigidity (66s)
+✔ [9372/9852] Built New.Spanning.Bessel.GramSection (57s)
+✔ [9373/9852] Built New.Appendix.DiscreteSeries.StationaryPosition (30s)
+✔ [9374/9852] Built Lib.GaloisRep.KillingPolynomials (52s)
+✔ [9375/9852] Built Lib.GaloisRep.BaseChange.GlobalRoot (49s)
+✔ [9376/9852] Built Lib.Shimura.Uniformisation.LieExponential (35s)
+✔ [9377/9852] Built Lib.Shimura.Uniformisation.AppellHumbert (37s)
+✔ [9378/9852] Built Lib.General.Geometry.SmoothnessCriterion (39s)
+✔ [9379/9852] Built Lib.SiegelWeil.OneVector.ClassGaussSums (36s)
+ℹ [9380/9852] Built Lib.LocalGL.Iwahori.QuadraticRelation (39s)
+info: src/Lib/LocalGL/Iwahori/QuadraticRelation.lean:56:2: Try this:
+  [apply] [grind
+    =] for pattern: [@Membership.mem (Units _ _) (Subgroup (Units _ _) _) _ (@blockParahoric #5 #4 #3 #2 #1) #0]
+✔ [9381/9852] Built New.Spanning.SecondMoment.FewTranslates (43s)
+✔ [9382/9852] Built New.Spanning.RemainingTerms.SiegelLemma (34s)
+✔ [9383/9852] Built Lib.Cohomology.TorsionTheories (132s)
+✔ [9384/9852] Built Lib.General.Geometry.GaloisCovers (48s)
+✔ [9385/9852] Built Lib.PadicHodge.Kisin.PeriodMatrixBasis (74s)
+✔ [9386/9852] Built Lib.ClassField.Grunwald (66s)
+✔ [9387/9852] Built Lib.DiscreteSeries.Character.WeylCharacterFormula (63s)
+✔ [9388/9852] Built Lib.DiscreteSeries.Bruhat.ComplexPlace (68s)
+✔ [9389/9852] Built Lib.SiegelWeil.OneVector.SemilocalDensityBounds (18s)
+✔ [9390/9852] Built New.Congruences.Selmer.SelmerData (42s)
+✔ [9391/9852] Built Lib.Cohomology.Hodge.DepthVanishing (50s)
+✔ [9392/9852] Built Lib.Shimura.TraceFormula.DefiniteTrace (39s)
+✔ [9393/9852] Built New.Spanning.RemainingTerms.Discriminants (24s)
+✔ [9394/9852] Built Lib.General.NumberTheory.PadicLimitsValuation (22s)
+✔ [9395/9852] Built Lib.ClassField.LocalDuality.CrystallineDuality (89s)
+✔ [9396/9852] Built Lib.SiegelWeil.OneVector.StandardQuadrics (19s)
+✔ [9397/9852] Built Lib.LocalGL.Iwahori.HeckeDegrees (42s)
+✔ [9398/9852] Built Lib.ClassField.GreenbergWiles.SplitPrimeReciprocity (63s)
+✔ [9399/9852] Built Lib.Cyclotomic.Kolyvagin.DerivativeCocycles (63s)
+✔ [9400/9852] Built Lib.Weil.Construction.ProductsAndTransport (64s)
+✔ [9401/9852] Built Lib.Shimura.GoodReduction.GaussSums (94s)
+✔ [9402/9852] Built New.Congruences.Selmer.OneSystem (28s)
+⚠ [9403/9852] Built Lib.DiscreteSeries.Bruhat.SphereFibres (38s)
+warning: src/Lib/DiscreteSeries/Bruhat/SphereFibres.lean: imports `Mathlib.Probability.Kernel.WithDensity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [9404/9852] Built Lib.DiscreteSeries.Bruhat.FloorFibre (39s)
+✔ [9405/9852] Built Lib.DiscreteSeries.Character.OpenOrbitIntegral (41s)
+✔ [9406/9852] Built New.Congruences.FirstOrder.EvenClasses (27s)
+✔ [9407/9852] Built New.Spanning.Unfolding.BesselLevelStructure (87s)
+✔ [9408/9852] Built New.Spanning.Bessel.MeanValue (40s)
+✔ [9409/9852] Built Lib.GaloisRep.Main.QuadraticStep (53s)
+✔ [9410/9852] Built New.Reduction.Lattices.Heights (20s)
+✔ [9411/9852] Built Lib.General.NumberTheory.LargeResidueField (19s)
+✔ [9412/9852] Built New.Spanning.Frames.Densities (85s)
+✔ [9413/9852] Built Lib.PadicHodge.Kisin.PeriodMatrixFrame (58s)
+✔ [9414/9852] Built Lib.CM.FormalGroup.PrimeNotation (19s)
+✔ [9415/9852] Built Lib.Weil.MixedModel.IsotropicSplitting (144s)
+✔ [9416/9852] Built New.Derivatives.Divisibility.NormalForm (39s)
+✔ [9417/9852] Built Lib.Shimura.ArcExtension (111s)
+✔ [9418/9852] Built Lib.Shimura.HeckeTower.Model (76s)
+✔ [9419/9852] Built Lib.PadicHodge.Kisin.KummerChartDeRham (62s)
+✔ [9420/9852] Built Lib.LocalGL.Green.LabelCharacters (69s)
+✔ [9421/9852] Built Lib.General.NumberTheory.GaussValuation (32s)
+✔ [9422/9852] Built Lib.GaloisRep.Pseudocharacter.Pseudorepresentations (44s)
+✔ [9423/9852] Built Lib.CM.Integrality.LogTheta (54s)
+✔ [9424/9852] Built Lib.PadicComparison.ToricTower (120s)
+✔ [9425/9852] Built Lib.Cohomology.Hodge.Kunneth (73s)
+✔ [9426/9852] Built Lib.CM.FormalGroup.InseparableDegree (30s)
+✔ [9427/9852] Built Lib.PadicHodge.RadiusLemma (93s)
+✔ [9428/9852] Built New.Spanning.Unfolding.Terms (36s)
+✔ [9429/9852] Built Lib.LocalGL.Iwahori.SphericalExponents (49s)
+✔ [9430/9852] Built Lib.ClassField.GreenbergWiles.SelmerRelations (50s)
+✔ [9431/9852] Built Lib.DiscreteSeries.FlenstedJensen.SquareIntegrability (168s)
+✔ [9432/9852] Built New.Congruences.Selmer.Untied (51s)
+✔ [9433/9852] Built New.Reduction.Lattices.TwistedLattice (45s)
+✔ [9434/9852] Built Lib.Cyclotomic.Kolyvagin.ReciprocityComponentBounds (58s)
+✔ [9435/9852] Built Lib.LocalGL.SphericalChainLemma (63s)
+✔ [9436/9852] Built Lib.Adelic.Witt.IwasawaDecomposition (48s)
+✔ [9437/9852] Built Lib.General.NumberTheory.CoefficientInclusion (17s)
+✔ [9438/9852] Built Lib.Shimura.TraceFormula.MarkedDefiniteSums (39s)
+✔ [9439/9852] Built New.Spanning.MainTerm.GlobalSieve (56s)
+✔ [9440/9852] Built Lib.Adelic.TraceFormula.CuspidalType (25s)
+✔ [9441/9852] Built Lib.Shimura.Uniformisation.BallModel (138s)
+✔ [9442/9852] Built Lib.Shimura.GoodReduction.MultiplicativeNorm (66s)
+✔ [9443/9852] Built Lib.Shimura.TraceFormula.TestFunction (47s)
+✔ [9444/9852] Built New.Congruences.Selmer.RootsOfUnity (22s)
+✔ [9445/9852] Built Lib.Weil.MixedModel.RealTheta (55s)
+✔ [9446/9852] Built New.Spanning.Frames.StandardLevel (61s)
+✔ [9447/9852] Built Lib.PadicHodge.Characters (98s)
+✔ [9448/9852] Built Lib.Weil.MixedModel.NamedData (70s)
+✔ [9449/9852] Built New.Spanning.Bessel.SobolevBound (63s)
+✔ [9450/9852] Built Lib.PadicComparison.Primitive.PeriodCoefficients (125s)
+✔ [9451/9852] Built Lib.CM.FormalGroup.FormalParameter (25s)
+✔ [9452/9852] Built New.Spanning.Unfolding.Link (26s)
+✔ [9453/9852] Built Lib.Shimura.IntegralModel.PELDataExistence (65s)
+✔ [9454/9852] Built Lib.Shimura.Transfer.Lefschetz (53s)
+✔ [9455/9852] Built New.Appendix.DiscreteSeries.GaussianShape (20s)
+✔ [9456/9852] Built Lib.ClassField.GreenbergWiles.CocycleCounts (84s)
+✔ [9457/9852] Built Lib.DiscreteSeries.Holomorphic.ModelFunction (26s)
+✔ [9458/9852] Built New.Spanning.RemainingTerms.OrbitSize (36s)
+✔ [9459/9852] Built New.Spanning.Frames.FiberMeasures (26s)
+✔ [9460/9852] Built New.Spanning.Frames.RealPlaceGauge (92s)
+✔ [9461/9852] Built New.Spanning.Frames.BesselVector (31s)
+✔ [9462/9852] Built New.Derivatives.FormalGroup.FrobeniusCongruence (26s)
+✔ [9463/9852] Built New.Spanning.Frames.OneFrame (89s)
+✔ [9464/9852] Built New.Appendix.DiscreteSeries.Localization (44s)
+✔ [9465/9852] Built Lib.PadicComparison.Crystalline.DividedPowerEnvelope (59s)
+✔ [9466/9852] Built New.Spanning.RemainingTerms.BorderedDeterminant (27s)
+✔ [9467/9852] Built Lib.Weil.DualPair.Defs (39s)
+✔ [9468/9852] Built Lib.Cyclotomic.OddSha (48s)
+✔ [9469/9852] Built Lib.ClassField.GreenbergWiles.Relations (30s)
+✔ [9470/9852] Built Lib.Cohomology.ProjectiveLine.ChernClass (167s)
+✔ [9471/9852] Built Lib.Cohomology.PointClass.ProjectiveSpace (42s)
+✔ [9472/9852] Built New.Spanning.RemainingTerms.Data (14s)
+✔ [9473/9852] Built New.Spanning.MainTerm.KloostermanSum (22s)
+✔ [9474/9852] Built Lib.PadicHodge.Limit.CrystallineLimit (71s)
+✔ [9475/9852] Built Lib.PadicComparison.Primitive.Periods (51s)
+✔ [9476/9852] Built Lib.DiscreteSeries.Rigidity.KernelFixes (63s)
+✔ [9477/9852] Built Lib.Weil.MixedModel.ZeroTerm (57s)
+✔ [9478/9852] Built New.Derivatives.FormalGroup.Exponent (28s)
+✔ [9479/9852] Built New.Spanning.Frames.FiniteDepth (27s)
+⚠ [9480/9852] Built Lib.General.LinearAlgebra.BlockEmbeddings (23s)
+warning: src/Lib/General/LinearAlgebra/BlockEmbeddings.lean: imports `Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [9481/9852] Built Lib.Shimura.CongruenceRelation.KernelReduction (108s)
+✔ [9482/9852] Built New.Spanning.Frames.TopCorrelation (35s)
+✔ [9483/9852] Built Lib.LocalGL.Shintani.LiftingGreenCharacters (94s)
+✔ [9484/9852] Built New.Spanning.RemainingTerms.OrthogonalLifts (30s)
+✔ [9485/9852] Built Lib.Weil.Construction.ThetaJets (29s)
+✔ [9486/9852] Built New.Spanning.Bessel.OpenCellBound (65s)
+✔ [9487/9852] Built Lib.Weil.DualPair.ShortIsotropicVectors (38s)
+✔ [9488/9852] Built Lib.ClassField.GreenbergWiles.RelationsModL (35s)
+✔ [9489/9852] Built New.Spanning.Unfolding.ReducedPoints (43s)
+✔ [9490/9852] Built Lib.PadicHodge.Kisin.Modules (112s)
+✔ [9491/9852] Built Lib.Cohomology.Hodge.GrothendieckSymbol (188s)
+✔ [9492/9852] Built New.Congruences.Selmer.Count (42s)
+✔ [9493/9852] Built New.Spanning.Frames.Gains (57s)
+✔ [9494/9852] Built New.Appendix.DiscreteSeries.Periods (33s)
+✔ [9495/9852] Built Lib.Adelic.AutomorphicForms.RealConvolution (41s)
+✔ [9496/9852] Built New.Derivatives.FormalGroup.Resolution (28s)
+✔ [9497/9852] Built New.Spanning.Frames.TopFloor (39s)
+✔ [9498/9852] Built Lib.Adelic.AutomorphicForms.SmoothAlgebraicForms (35s)
+✔ [9499/9852] Built Lib.Weil.Construction.ThetaDictionary (35s)
+✔ [9500/9852] Built Lib.Cohomology.ProjectiveLine.PerfectLine (104s)
+✔ [9501/9852] Built Lib.Weil.MixedModel.ThetaInvariance (50s)
+✔ [9502/9852] Built Lib.ClassField.HeckeCharacter.SplitTameCharacters (72s)
+✔ [9503/9852] Built New.Spanning.RemainingTerms.FrameCount (34s)
+✔ [9504/9852] Built New.Spanning.MainTerm.FillingLevel (116s)
+✔ [9505/9852] Built Lib.Cohomology.Hodge.DiagonalClass (31s)
+✔ [9506/9852] Built New.Spanning.Unfolding.Packing (37s)
+✔ [9507/9852] Built New.Spanning.RemainingTerms.LinkLattice (38s)
+✔ [9508/9852] Built New.Spanning.Frames.Shells (30s)
+✔ [9509/9852] Built Lib.PadicHodge.Limit.TraceLimit (69s)
+✔ [9510/9852] Built Lib.Shimura.Deformation.TangentCount (59s)
+✔ [9511/9852] Built New.Congruences.Selmer.Mirror (37s)
+✔ [9512/9852] Built Lib.Weil.Construction.FourierInversion (19s)
+✔ [9513/9852] Built Lib.Adelic.AutomorphicForms.UnipotentRadical (31s)
+✔ [9514/9852] Built Lib.Shimura.Uniformisation.TorusModel (132s)
+✔ [9515/9852] Built Lib.Adelic.TraceFormula.KernelBound (31s)
+✔ [9516/9852] Built Lib.GLn.SchurModule.SchurNorm (25s)
+✔ [9517/9852] Built New.Spanning.RemainingTerms.OneRealPlace (94s)
+✔ [9518/9852] Built Lib.Weil.Periods.Grading (77s)
+✔ [9519/9852] Built New.Spanning.Bessel.OpenCellPairing (63s)
+✔ [9520/9852] Built Lib.LocalGL.Iwahori.SortedExponents (71s)
+✔ [9521/9852] Built New.Appendix.DiscreteSeries.PositionGroup (45s)
+✔ [9522/9852] Built New.Spanning.RemainingTerms.ColumnLattice (33s)
+✔ [9523/9852] Built Lib.ClassField.Avatar.HeckeBaseChange (37s)
+✔ [9524/9852] Built New.Congruences.FirstOrder.KummerMaps (76s)
+✔ [9525/9852] Built Lib.ClassField.HeckeCharacter.SplittingCharacters (48s)
+✔ [9526/9852] Built Lib.PadicHodge.Kisin.FrameTheorem (80s)
+✔ [9527/9852] Built New.Spanning.Frames.FiniteShells (45s)
+✔ [9528/9852] Built Lib.Weil.Construction.CanonicalTheta (56s)
+✔ [9529/9852] Built New.Congruences.Selmer.Descent (42s)
+✔ [9530/9852] Built New.Spanning.RemainingTerms.FrameParts (54s)
+✔ [9531/9852] Built Lib.Adelic.AutomorphicForms.AutomorphicAsAlgebraic (39s)
+✔ [9532/9852] Built Lib.Shimura.Uniformisation.ModelExists (41s)
+✔ [9533/9852] Built Lib.Weil.Periods.PointLattice (24s)
+✔ [9534/9852] Built Lib.PadicComparison.Crystalline.ComparisonMap (141s)
+✔ [9535/9852] Built New.Spanning.Frames.RealShells (58s)
+✔ [9536/9852] Built Lib.Adelic.AutomorphicForms.HeckeEigenforms (39s)
+✔ [9537/9852] Built New.Spanning.Bessel.Average (35s)
+✔ [9538/9852] Built Lib.SiegelWeil.SingularForms.CentreCoefficients (65s)
+✔ [9539/9852] Built Lib.Cohomology.ProperBaseChange.Theorem (136s)
+✔ [9540/9852] Built Lib.Weil.Periods.LatticeBounds (17s)
+✔ [9541/9852] Built Lib.GaloisRep.Main.CuspidalTypes (68s)
+✔ [9542/9852] Built New.Spanning.RemainingTerms.FramesOverLattice (26s)
+✔ [9543/9852] Built Lib.Weil.Periods.StringPowers (25s)
+✔ [9544/9852] Built Lib.Weil.Periods.GradedLattice (25s)
+✔ [9545/9852] Built Lib.Shimura.Transfer.WeightOccurs (68s)
+✔ [9546/9852] Built Lib.Weil.Periods.Equivariant (31s)
+✔ [9547/9852] Built Lib.Adelic.AutomorphicForms.BlockPeriods (31s)
+✔ [9548/9852] Built New.Spanning.Unfolding.CutoffIntegral (83s)
+✔ [9549/9852] Built Lib.Cohomology.Hodge.FixedPointFormula (83s)
+✔ [9550/9852] Built Lib.Adelic.AutomorphicForms.Cuspidality (76s)
+✔ [9551/9852] Built Lib.DiscreteSeries.Theta.LocalCorrespondence (149s)
+✔ [9552/9852] Built Lib.Weil.DualPair.WeilAction (67s)
+✔ [9553/9852] Built Lib.Shimura.IntegralModel.UniversalFamily (82s)
+✔ [9554/9852] Built New.Spanning.Bessel.LargeFunction (40s)
+✔ [9555/9852] Built Lib.GaloisRep.LocalGlobal.LocalFormTypes (42s)
+✔ [9556/9852] Built Lib.DiscreteSeries.Character.MultiplicityOrbitalIntegral (167s)
+✔ [9557/9852] Built Lib.GaloisRep.BaseChange.CongruenceLevelMatching (49s)
+✔ [9558/9852] Built Lib.GLn.Dual (94s)
+✔ [9559/9852] Built Lib.Adelic.TraceFormula.Convergence (24s)
+✔ [9560/9852] Built New.Spanning.Frames.RealBandLimits (61s)
+✔ [9561/9852] Built Lib.Adelic.AutomorphicForms.PAdicGauge (62s)
+✔ [9562/9852] Built New.UpperBound.Objects.LiftLawsModuloN (129s)
+✔ [9563/9852] Built New.Congruences.Lifting.ExponentLattices (80s)
+✔ [9564/9852] Built Lib.PadicComparison.HodgeTate.Map (241s)
+✔ [9565/9852] Built Lib.Adelic.TraceFormula.ReduciblePolynomials (17s)
+✔ [9566/9852] Built New.Spanning.Bessel.CutTailBound (28s)
+✔ [9567/9852] Built Lib.Weil.DualPair.ThetaLiftConvergence (43s)
+✔ [9568/9852] Built Lib.GaloisRep.BaseChange.TwistedTraceIdentity (71s)
+✔ [9569/9852] Built New.Spanning.Bessel.SchurBound (30s)
+✔ [9570/9852] Built Lib.Cohomology.ProjectiveLine.TiltedLineFormula (68s)
+✔ [9571/9852] Built Lib.PadicComparison.Duality.LineIntegration (205s)
+✔ [9572/9852] Built Lib.Weil.DualPair.FiniteAction (45s)
+✔ [9573/9852] Built Lib.Shimura.ThetaModuli.FamilyFromPoints (127s)
+✔ [9574/9852] Built Lib.DiscreteSeries.Character.FormalDegree (34s)
+✔ [9575/9852] Built Lib.Weil.DualPair.MixedModel (52s)
+✔ [9576/9852] Built New.Spanning.Unfolding.AmplitudeSums (58s)
+✔ [9577/9852] Built Lib.Weil.CompactLift.ThetaKernelDefs (53s)
+✔ [9578/9852] Built Lib.Weil.DualPair.GaloisLaw (23s)
+✔ [9579/9852] Built Lib.GaloisRep.Main.AttachedRepresentations (27s)
+✔ [9580/9852] Built Lib.Shimura.CongruenceRelation.HeckeNeighbours (71s)
+✔ [9581/9852] Built Lib.Weil.DualPair.KernelDecay (34s)
+✔ [9582/9852] Built Lib.Adelic.TraceFormula.OrbitalUnfolding (37s)
+✔ [9583/9852] Built Lib.Weil.DualPair.KernelLaws (34s)
+✔ [9584/9852] Built New.Derivatives.Vacuum.TightFrames (45s)
+✔ [9585/9852] Built New.Spanning.RemainingTerms.SchurTest (26s)
+✔ [9586/9852] Built Lib.Shimura.Deformation.TangentBound (162s)
+✔ [9587/9852] Built Lib.Cohomology.ProjectiveLine.ConstantLineFormula (36s)
+✔ [9588/9852] Built New.Congruences.Lifting.HodgeExpansion (44s)
+✔ [9589/9852] Built Lib.Shimura.IntegralModel.BallImmersion (76s)
+✔ [9590/9852] Built Lib.Weil.MixedModel.AdaptedSplitting (31s)
+✔ [9591/9852] Built Lib.GaloisRep.WeightCongruence (49s)
+✔ [9592/9852] Built New.UpperBound.Seesaw.AdmissibleCombinations (50s)
+✔ [9593/9852] Built Lib.GaloisRep.BaseChange.PrimeDegreeTransfer (43s)
+✔ [9594/9852] Built New.Congruences.Selmer.StickelbergerSystems (15s)
+✔ [9595/9852] Built Lib.Weil.Periods.BesselIntegral (91s)
+✔ [9596/9852] Built Lib.Adelic.TraceFormula.TraceComparison (25s)
+✔ [9597/9852] Built Lib.PadicComparison.Duality.GoodPairs (59s)
+✔ [9598/9852] Built Lib.ClassField.HeckeCharacter.TameModulus (26s)
+✔ [9599/9852] Built New.UpperBound.Seesaw.StandardLines (25s)
+✔ [9600/9852] Built Lib.General.Algebra.LevelModulus (31s)
+✔ [9601/9852] Built Lib.Shimura.ThetaModuli.UniversalFamily (31s)
+✔ [9602/9852] Built New.Congruences.Selmer.StickelbergerLine (27s)
+✔ [9603/9852] Built Lib.Weil.Periods.RealAndFinitePoints (24s)
+✔ [9604/9852] Built New.Derivatives.Vacuum.IntegralVacuum (37s)
+✔ [9605/9852] Built New.Spanning.Unfolding.Climbing (65s)
+✔ [9606/9852] Built Lib.Weil.DualPair.ThetaIntegrals (42s)
+✔ [9607/9852] Built Lib.Adelic.TraceFormula.CuspidalComparison (17s)
+✔ [9608/9852] Built New.UpperBound.Seesaw.IntegralAsCosetSum (32s)
+✔ [9609/9852] Built New.UpperBound.Seesaw.Sandwich (18s)
+✔ [9610/9852] Built New.Derivatives.Vacuum.Scale (11s)
+✔ [9611/9852] Built New.Spanning.RemainingTerms.SchurOrbit (49s)
+⚠ [9612/9852] Built Lib.SiegelWeil.UnramifiedSeries.VacuumCoefficients (24s)
+warning: src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean: imports `Mathlib.LinearAlgebra.Projectivization.Cardinality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [9613/9852] Built Lib.GaloisRep.BaseChange.IwahoriEigenforms (45s)
+✔ [9614/9852] Built Lib.Weil.DualPair.HolomorphicData (26s)
+✔ [9615/9852] Built New.Derivatives.FormalGroup.ThetaProducts (54s)
+✔ [9616/9852] Built Lib.Weil.Periods.ConstantTerm (42s)
+✔ [9617/9852] Built New.Derivatives.Vacuum.JetIntegrality (17s)
+✔ [9618/9852] Built Lib.Cohomology.SmoothBaseChange (34s)
+✔ [9619/9852] Built New.UpperBound.Seesaw.GluedLevel (20s)
+✔ [9620/9852] Built Lib.Weil.Lift (97s)
+✔ [9621/9852] Built Lib.Shimura.IntegralModel.TowerExistence (59s)
+✔ [9622/9852] Built New.Reduction.Data.AdmissibleData (24s)
+✔ [9623/9852] Built New.Spanning.Unfolding.ReducedGroups (23s)
+✔ [9624/9852] Built New.Spanning.Unfolding.TermStructure (25s)
+✔ [9625/9852] Built New.Congruences.Lifting.CupProductBound (63s)
+✔ [9626/9852] Built New.Spanning.RemainingTerms.LatticesOfCorank (26s)
+⚠ [9627/9852] Built Lib.SiegelWeil.UnramifiedSeries.RallisSeries (15s)
+warning: src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean: imports `Mathlib.LinearAlgebra.Projectivization.Cardinality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [9628/9852] Built New.Congruences.Selmer.Line (31s)
+✔ [9629/9852] Built Lib.Weil.DualPair.Flip (72s)
+✔ [9630/9852] Built Lib.SiegelWeil.Tower.LineTerms (69s)
+✔ [9631/9852] Built Lib.PadicComparison.HodgeTate.GaloisWeight (114s)
+✔ [9632/9852] Built New.Derivatives.Sharpness.OneCurve (20s)
+✔ [9633/9852] Built New.Spanning.MainTerm.GlobalToLocal (104s)
+✔ [9634/9852] Built New.Spanning.RemainingTerms.Denominators (14s)
+✔ [9635/9852] Built Lib.SiegelWeil.SingularForms.UnimodularCoefficients (79s)
+✔ [9636/9852] Built New.Spanning.RemainingTerms.LinkVectors (21s)
+✔ [9637/9852] Built New.Congruences.Selmer.GeneralTheorem (22s)
+✔ [9638/9852] Built New.Derivatives.Divisibility.Count (35s)
+✔ [9639/9852] Built Lib.Shimura.CongruenceRelation.EichlerShimura (30s)
+✔ [9640/9852] Built Lib.GaloisRep.BaseChange.ShintaniLift (82s)
+✔ [9641/9852] Built Lib.DiscreteSeries.Holomorphic.PeaksAwayFromCusp (38s)
+✔ [9642/9852] Built Lib.Weil.CompactLift.DefiniteThetaLift (30s)
+✔ [9643/9852] Built New.Reduction.Data.Magnitudes (31s)
+✔ [9644/9852] Built Lib.Cohomology.PointClass.ProjectiveNonvanishing (129s)
+✔ [9645/9852] Built Lib.Weil.Unramified.HeckeTransfer (34s)
+✔ [9646/9852] Built Lib.Weil.Seesaw (38s)
+✔ [9647/9852] Built New.Derivatives.Sharpness.LeastValuation (24s)
+✔ [9648/9852] Built New.Spanning.RemainingTerms.Size (35s)
+✔ [9649/9852] Built Lib.Weil.Periods.Unfolding (46s)
+✔ [9650/9852] Built New.Reduction.Data.Existence (40s)
+✔ [9651/9852] Built New.Congruences.LocalLoss.Basic (43s)
+✔ [9652/9852] Built Lib.Weil.MixedModel.Slices (33s)
+✔ [9653/9852] Built New.Congruences.Lifting.TameCharts (41s)
+✔ [9654/9852] Built New.Spanning.Frames.FixedLines (67s)
+✔ [9655/9852] Built New.Derivatives.Field.ChosenPlaces (15s)
+✔ [9656/9852] Built Lib.Weil.DualPair.TwoEdges (39s)
+✔ [9657/9852] Built Lib.Cohomology.PointClass.LinearIndependence (21s)
+✔ [9658/9852] Built Lib.PadicComparison.Primitive.ComparisonTheorem (60s)
+✔ [9659/9852] Built New.Reduction.Data.LevelAndTwists (13s)
+✔ [9660/9852] Built New.Derivatives.Sharpness.Couplings (23s)
+✔ [9661/9852] Built Lib.SiegelWeil.Tower.RealConeIntegral (17s)
+✔ [9662/9852] Built Lib.Weil.Periods.DescentVanishing (41s)
+✔ [9663/9852] Built New.Derivatives.Vacuum.ShortVectors (15s)
+✔ [9664/9852] Built Lib.SiegelWeil.Tower.ConstantTerm (44s)
+✔ [9665/9852] Built Lib.SiegelWeil.Formula.LagrangianZeroTerms (35s)
+✔ [9666/9852] Built New.Reduction.Data.Sizes (8.6s)
+✔ [9667/9852] Built New.Spanning.RemainingTerms.Cut (45s)
+✔ [9668/9852] Built Lib.SiegelWeil.Tower.LineGaussSums (26s)
+✔ [9669/9852] Built New.UpperBound.Objects.LabelsAndIndexTypes (10s)
+✔ [9670/9852] Built New.UpperBound.Objects.Weights (14s)
+✔ [9671/9852] Built New.UpperBound.Objects.AuxiliaryPair (41s)
+✔ [9672/9852] Built New.Congruences.FirstOrder.FittingBlock (38s)
+✔ [9673/9852] Built New.Reduction.PrimeSums (14s)
+✔ [9674/9852] Built Lib.SiegelWeil.Tower.FiniteTateIntegral (24s)
+✔ [9675/9852] Built Lib.Weil.MixedModel.TargetZeroTerm (26s)
+✔ [9676/9852] Built New.Spanning.MainTerm.BadTypes (17s)
+✔ [9677/9852] Built Lib.SiegelWeil.Tower.TestVector (27s)
+✔ [9678/9852] Built Lib.Cohomology.WoodsHole (37s)
+✔ [9679/9852] Built New.UpperBound.Kernels.JetConjugatesAndBounds (28s)
+✔ [9680/9852] Built New.Determinant.Exchange.MatchingPartners (21s)
+✔ [9681/9852] Built New.Derivatives.Vacuum.StandardDataProducts (31s)
+✔ [9682/9852] Built New.Determinant.Norms.VectorKernel (20s)
+✔ [9683/9852] Built New.UpperBound.Objects.LiftChains (27s)
+✔ [9684/9852] Built New.OneLift.TestedForms (24s)
+✔ [9685/9852] Built New.Determinant.AuxiliaryForms.RegularParameters (8.7s)
+✔ [9686/9852] Built New.Determinant.Exchange.NegativeIndices (39s)
+✔ [9687/9852] Built New.Derivatives.Vacuum.Divisibility (12s)
+✔ [9688/9852] Built New.Determinant.Chain.SquareLaw (15s)
+✔ [9689/9852] Built New.Spanning.RemainingTerms.Gain (41s)
+✔ [9690/9852] Built New.OneLift.ComparisonOperator.OneExchange (19s)
+✔ [9691/9852] Built Lib.SiegelWeil.Formula.WeilRange (43s)
+✔ [9692/9852] Built New.UpperBound.Objects.Parameters (42s)
+✔ [9693/9852] Built New.Congruences.FirstOrder.TateTwistCocycles (32s)
+✔ [9694/9852] Built New.Congruences.Lifting.SidePoints (112s)
+✔ [9695/9852] Built New.Determinant.Exchange.EquivariantDifference (23s)
+✔ [9696/9852] Built Lib.SiegelWeil.Tower.LargeSideConstantTerm (29s)
+✔ [9697/9852] Built New.Spanning.RemainingTerms.Count (10s)
+✔ [9698/9852] Built New.Determinant.Exchange.StableSpacesStandardData (33s)
+✔ [9699/9852] Built New.UpperBound.Kernels.ThetaLiftGauge (26s)
+✔ [9700/9852] Built Lib.SiegelWeil.Formula.StrongApproximation (65s)
+✔ [9701/9852] Built New.OneLift.FalseLifts.BottomOfTower (59s)
+✔ [9702/9852] Built New.Congruences.Lifting.SafeMoves (21s)
+✔ [9703/9852] Built Lib.SiegelWeil.Tower.FunctionalEquation (21s)
+✔ [9704/9852] Built New.Congruences.Lifting.LongGap (23s)
+✔ [9705/9852] Built New.Determinant.Exchange.ConeImage (22s)
+✔ [9706/9852] Built New.OneLift.HeckeValues.CharacterLift (43s)
+✔ [9707/9852] Built Lib.SiegelWeil.RallisInner.Doubling (28s)
+✔ [9708/9852] Built Lib.SiegelWeil.OneVector.SiegelClassSum (28s)
+✔ [9709/9852] Built New.Spanning.RemainingTerms.Sum (24s)
+✔ [9710/9852] Built New.OneLift.ComparisonOperator.GluedLattices (36s)
+✔ [9711/9852] Built Lib.PadicComparison.HodgeTate.PeriodMap (91s)
+✔ [9712/9852] Built New.Congruences.FirstOrder.RibetMatrices (68s)
+✔ [9713/9852] Built New.Congruences.Lifting.DeepPoints (22s)
+✔ [9714/9852] Built New.Congruences.Lifting.CutExponentBounds (23s)
+✔ [9715/9852] Built New.OneLift.FalseLifts.HyperbolicPlaneStep (17s)
+✔ [9716/9852] Built Lib.SiegelWeil.RallisInner.SharpData (27s)
+✔ [9717/9852] Built New.OneLift.ComparisonOperator.GluedForms (22s)
+✔ [9718/9852] Built New.Spanning.MainTerm.SiegelTopBound (35s)
+✔ [9719/9852] Built New.Congruences.FirstOrder.RibetLemma (31s)
+✔ [9720/9852] Built Lib.GaloisRep.Main.ThetaLift (15s)
+✔ [9721/9852] Built New.Spanning.Unfolding.SquareExpansion (37s)
+✔ [9722/9852] Built New.Determinant.Exchange.LargeTriple (49s)
+✔ [9723/9852] Built New.UpperBound.Objects.Columns (85s)
+✔ [9724/9852] Built New.OneLift.FalseLifts.PeriodsOfFalseLifts (22s)
+✔ [9725/9852] Built New.Spanning.MainTerm.FiniteSieveSystem (16s)
+✔ [9726/9852] Built Lib.SiegelWeil.Reproduction (26s)
+✔ [9727/9852] Built New.Determinant.Exchange.RemovingPlanes (19s)
+✔ [9728/9852] Built New.Determinant.Exchange.RealVectors (24s)
+✔ [9729/9852] Built New.UpperBound.Size.ShortColumns (25s)
+✔ [9730/9852] Built New.Determinant.Exchange.VanishingDescends (7.8s)
+✔ [9731/9852] Built New.Spanning.MainTerm.EnergyEstimate (18s)
+✔ [9732/9852] Built Lib.PadicComparison.CrystallineFrobenius (64s)
+✔ [9733/9852] Built New.Determinant.AuxiliaryForms.DeepLevelPoincarePeriod (29s)
+✔ [9734/9852] Built New.Congruences.Lifting.FewLowJumps (58s)
+✔ [9735/9852] Built New.UpperBound.Size.ClassCount (7.3s)
+✔ [9736/9852] Built New.Derivatives.Sharpness.NearPairs (8.0s)
+✔ [9737/9852] Built New.UpperBound.Objects.Rows (36s)
+✔ [9738/9852] Built New.Spanning.Unfolding.MomentBounds (10s)
+✔ [9739/9852] Built New.UpperBound.Size.Estimates (15s)
+✔ [9740/9852] Built New.Determinant.Exchange.TheoremForPartners (23s)
+✔ [9741/9852] Built New.Derivatives.Sharpness.Cases (16s)
+✔ [9742/9852] Built New.UpperBound.Divisibility.JetExponent (19s)
+✔ [9743/9852] Built New.Congruences.Lifting.CupOrthogonalityBounds (23s)
+✔ [9744/9852] Built New.UpperBound.Objects.RowChain (20s)
+✔ [9745/9852] Built New.OneLift.ComparisonOperator.ExchangeData (29s)
+✔ [9746/9852] Built New.Spanning.Unfolding.PoincareSeries (34s)
+✔ [9747/9852] Built New.Determinant.Chain.TriangleNorms (14s)
+✔ [9748/9852] Built New.UpperBound.Divisibility.MarkedPrimes (17s)
+✔ [9749/9852] Built New.Derivatives.Sharpness.BoundAttained (20s)
+✔ [9750/9852] Built New.Spanning.Multiplicities.HeckeEigensystems (35s)
+✔ [9751/9852] Built New.Spanning.Bessel.FillingData (41s)
+✔ [9752/9852] Built New.Spanning.Unfolding.Moments (48s)
+✔ [9753/9852] Built New.Spanning.Unfolding.FrameMass (13s)
+✔ [9754/9852] Built New.Congruences.LocalLoss.CrystallineCocycles (35s)
+✔ [9755/9852] Built New.OneLift.ComparisonOperator.DeterminantProducts (28s)
+✔ [9756/9852] Built New.OneLift.ComparisonOperator.ThetaKernelEstimates (30s)
+✔ [9757/9852] Built New.UpperBound.Objects.CharactersAtLevel (24s)
+✔ [9758/9852] Built New.UpperBound.Divisibility.HeckeEdges (27s)
+✔ [9759/9852] Built New.Determinant.Exchange.OneSquare (48s)
+✔ [9760/9852] Built New.UpperBound.Divisibility.ChainValuation (31s)
+✔ [9761/9852] Built New.Congruences.LocalLoss.TateDualBound (11s)
+✔ [9762/9852] Built New.UpperBound.Divisibility.SetupAtLevel (36s)
+✔ [9763/9852] Built New.UpperBound.Divisibility.MarkOperator (10s)
+✔ [9764/9852] Built New.UpperBound.Kernels.DefiniteKernelSize (15s)
+✔ [9765/9852] Built New.Congruences.LocalLoss.CrystallineDefect (19s)
+✔ [9766/9852] Built New.UpperBound.Seesaw.EdgePairEvaluation (77s)
+✔ [9767/9852] Built New.Determinant.Exchange.ExplicitMatching (23s)
+✔ [9768/9852] Built Lib.Shimura.Eigenspace (90s)
+✔ [9769/9852] Built New.Spanning.Unfolding.BesselFormula (50s)
+✔ [9770/9852] Built New.OneLift.HeckeValues.PeriodAtOne (10s)
+✔ [9771/9852] Built New.Determinant.Norms.AdjointThetaLift (51s)
+✔ [9772/9852] Built New.UpperBound.Divisibility.ColengthAtLevel (18s)
+✔ [9773/9852] Built New.UpperBound.Seesaw.LevelIdeles (14s)
+✔ [9774/9852] Built New.UpperBound.Objects.PoincareMap (15s)
+✔ [9775/9852] Built New.UpperBound.Seesaw.Frequency (18s)
+✔ [9776/9852] Built New.UpperBound.Seesaw.NeighbourLattice (20s)
+✔ [9777/9852] Built New.UpperBound.Divisibility.ChainDatumExpansion (32s)
+✔ [9778/9852] Built New.UpperBound.Divisibility.ValuationAtNonSplitPrimes (36s)
+✔ [9779/9852] Built New.OneLift.ComparisonOperator.LineCoordinates (45s)
+✔ [9780/9852] Built New.OneLift.HeckeValues.CharacterLiftNorm (19s)
+✔ [9781/9852] Built Lib.GaloisRep.Main.SeedRepresentation (25s)
+✔ [9782/9852] Built New.UpperBound.Seesaw.NeighbourVacuum (11s)
+✔ [9783/9852] Built New.Determinant.Twist.FitTwists (7.4s)
+✔ [9784/9852] Built New.Spanning.Multiplicities.EqualMultiplicities (31s)
+✔ [9785/9852] Built New.OneLift.HeckeValues.CentralAction (12s)
+✔ [9786/9852] Built New.Spanning.Unfolding.FillingAdmissible (45s)
+✔ [9787/9852] Built Lib.GaloisRep.Main.SplitCase (14s)
+✔ [9788/9852] Built New.OneLift.HeckeValues.TwistedRatio (10s)
+✔ [9789/9852] Built New.Determinant.AuxiliaryForms.PathData (14s)
+✔ [9790/9852] Built New.UpperBound.Seesaw.AdmissibleEvaluation (20s)
+✔ [9791/9852] Built New.UpperBound.Seesaw.UnfoldingStages (38s)
+✔ [9792/9852] Built New.Determinant.Chain.Moduli (13s)
+✔ [9793/9852] Built New.UpperBound.Size.ArchimedeanSize (16s)
+✔ [9794/9852] Built Lib.GaloisRep.Main.OddRank (18s)
+✔ [9795/9852] Built New.OneLift.ComparisonOperator.FirstFactors (30s)
+✔ [9796/9852] Built New.Determinant.Chain.TriangleLifts (15s)
+✔ [9797/9852] Built New.UpperBound.Seesaw.Cut (11s)
+✔ [9798/9852] Built New.UpperBound.Seesaw.GoodDatum (18s)
+✔ [9799/9852] Built New.Spanning.Unfolding.SeriesPeriod (30s)
+✔ [9800/9852] Built New.UpperBound.Divisibility.ValuationAtLevel (56s)
+✔ [9801/9852] Built New.Determinant.AuxiliaryForms.DeepLevelVanishing (27s)
+✔ [9802/9852] Built Lib.ClassField.Avatar.LocalGlobalCompatibility (16s)
+✔ [9803/9852] Built New.Determinant.AuxiliaryForms.Turns (24s)
+✔ [9804/9852] Built New.Determinant.Chain.ChainNorms (27s)
+✔ [9805/9852] Built New.OneLift.HeckeValues.AlgebraicPartIntegrality (29s)
+✔ [9806/9852] Built New.Determinant.AuxiliaryForms.GridFirstColumns (37s)
+✔ [9807/9852] Built New.Spanning.SecondMoment.SpanningTheorem (22s)
+✔ [9808/9852] Built New.UpperBound.Divisibility.LocalDivisibility (21s)
+✔ [9809/9852] Built New.UpperBound.Seesaw.SeesawIdentity (31s)
+✔ [9810/9852] Built Lib.GaloisRep.Main.AllRanks (24s)
+✔ [9811/9852] Built New.OneLift.HeckeValues.AlgebraicPartSize (13s)
+✔ [9812/9852] Built New.Determinant.AuxiliaryForms.FirstPath (12s)
+✔ [9813/9852] Built New.OneLift.ComparisonOperator.ThreeExchanges (44s)
+✔ [9814/9852] Built New.Determinant.AuxiliaryForms.DiagonalTurns (30s)
+✔ [9815/9852] Built New.Determinant.Chain.NormOfChain (26s)
+✔ [9816/9852] Built New.Determinant.AuxiliaryForms.LastPath (29s)
+✔ [9817/9852] Built New.Reduction.IntegralTargetForms (8.8s)
+✔ [9818/9852] Built Lib.GaloisRep.LocalGlobal.IwahoriCompatibility (28s)
+⚠ [9819/9852] Built New.OneLift.ComparisonOperator.ProductsSpan (25s)
+warning: src/New/OneLift/ComparisonOperator/ProductsSpan.lean:99:44: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9820/9852] Built New.Reduction.ShortAndEnough (14s)
+✔ [9821/9852] Built Lib.GaloisRep.LocalGlobal.LabelCompatibility (14s)
+✔ [9822/9852] Built New.Determinant.AuxiliaryForms.SpanningForms (23s)
+✔ [9823/9852] Built Lib.GaloisRep.TaylorWiles (53s)
+✔ [9825/9852] Built New.Congruences.GaloisRepresentations.SelmerHypotheses (22s)
+✔ [9826/9852] Built New.Congruences.FirstOrder.TrianglePrimes (15s)
+✔ [9827/9852] Built New.Congruences.LocalLoss.LocalLattices (13s)
+✔ [9828/9852] Built New.Congruences.GaloisRepresentations.AttachedRepresentations (17s)
+✔ [9829/9852] Built New.Congruences.FirstOrder.HeckeStrings (18s)
+✔ [9830/9852] Built New.Congruences.FirstOrder.TiedTraces (33s)
+✔ [9831/9852] Built New.Congruences.Selmer.ClassSums (22s)
+✔ [9832/9852] Built New.Congruences.Selmer.MainSummands (13s)
+✔ [9833/9852] Built New.Congruences.GaloisRepresentations.RowsAndColumnsFromLabels (15s)
+✔ [9834/9852] Built New.Congruences.Selmer.LValueSystems (10s)
+✔ [9835/9852] Built New.OneLift.HeckeValues.TwistedValueHeights (42s)
+✔ [9836/9852] Built New.OneLift.ComparisonOperator.GluingMaps (78s)
+✔ [9837/9852] Built New.Congruences.Selmer.TwistingTheorem (15s)
+✔ [9838/9852] Built New.Congruences.FirstOrder.AuxiliaryPrimeTie (36s)
+✔ [9839/9852] Built New.Congruences.GaloisRepresentations.RowsFromEigensystems (29s)
+✔ [9840/9852] Built New.OneLift.LiftVolumeHeight (20s)
+✔ [9841/9852] Built New.Congruences.GaloisRepresentations.BaseLevelOfLabel (37s)
+✔ [9842/9852] Built New.Congruences.FirstOrder.TraceRelations (38s)
+✔ [9843/9852] Built New.Congruences.FirstOrder.RibetElement (34s)
+✔ [9844/9852] Built New.Congruences.FirstOrder.DenominatorBound (18s)
+✔ [9845/9852] Built New.Congruences.FitTwistsExist (60s)
+✔ [9846/9852] Built New.Determinant.Twist.LongForms (9.6s)
+✔ [9847/9852] Built New.Reduction.MainInequality (10s)
+✔ [9848/9852] Built New.Reduction.OneSidedBound (8.4s)
+✔ [9849/9852] Built New.Main (5.4s)
+✔ [9851/9852] Built Main (4.6s)
+Build completed successfully (9852 jobs).
+	Command being timed: "lake build"
+	User time (seconds): 39478.14
+	System time (seconds): 1880.65
+	Percent of CPU this job got: 2505%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 27:30.70
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 11423920
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 775
+	Minor (reclaiming a frame) page faults: 141532832
+	Voluntary context switches: 5984238
+	Involuntary context switches: 7670014
+	Swaps: 0
+	File system inputs: 16
+	File system outputs: 14134240
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== Step 3: lake env lean scripts/PrintAxioms.lean ===
+'riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'riemannZeta_eq_zero_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LFunction_ne_zero_of_half_lt_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LFunction_eq_zero_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LFunction_eq_zero_re_of_isPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+	Command being timed: "lake env lean scripts/PrintAxioms.lean"
+	User time (seconds): 4.68
+	System time (seconds): 1.99
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 8993700
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 177425
+	Voluntary context switches: 2401
+	Involuntary context switches: 45
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== Step 4: lake env leanchecker Main ===
+	Command being timed: "lake env leanchecker Main"
+	User time (seconds): 4.10
+	System time (seconds): 4.14
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.23
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 8513404
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 156996
+	Voluntary context switches: 142
+	Involuntary context switches: 172
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== Step 5: Package compiled artifacts ===
+Compiled .olean files in grh/.lake/build: 803
+-rw-rw-r-- 1 user user 963M Nov 27 21:37 $HOME/grh_compiled_artifacts.tar.zst
+68ee8837a20c6d13c2365500a651d0de47fc804ed7f47f49834e9657d06fd877  $HOME/grh_compiled_artifacts.tar.zst
+=== PACKAGE A SUCCESS: 2026-11-27 21:37:33 UTC ===
+=== FINISHED AT 2026-11-27 21:37:33 UTC rc=0 ===

@@ -43,7 +43,8 @@
 | [`AUDIT_NOTES.md`](./AUDIT_NOTES.md) | 双独立对抗式审稿记录（外部审稿会话 `35a915d1-1720-472e-a259-ef7f61db1547` 与内部 `gemini-4-neon-xhigh` 审校员）及首轮闭环修复核验清单 |
 | [`latex/build_amsart.py`](./latex/build_amsart.py) | 统一 Markdown 转 `amsart` LaTeX/PDF 编译器（支持 `zh`、`en`、`corr`、`all`） |
 | [`run_option_a.sh`](./run_option_a.sh) | Option A 云端独立内核重放复现脚本（`con-leche --compare`） |
-| [`option_a_verify.log`](./option_a_verify.log) | 2026-11-21 Option A 云端实测校验日志（已脱敏，不含内部项目 ID 或主机名） |
+| [`option_a_verify.log`](./option_a_verify.log) | 2026-11-21 Option A 云端 `con-leche --compare` 内核重放实测日志（已脱敏） |
+| [`grh_source_verify.log`](./grh_source_verify.log) | 2026-11-27 `lsernau/grh-lean/grh` 全量 803 文件源码编译、`PrintAxioms` 与 `leanchecker Main` 实测日志（已脱敏） |
 | [`analyze_dag.py`](./analyze_dag.py) | 面向原版 175,187 模块源码压缩包的流式依赖图（DAG）分析脚本 |
 | [`LICENSE`](./LICENSE) | MIT 开源协议（附第三方上游资料版权与许可说明） |
 
@@ -98,7 +99,9 @@
 
 ---
 
-## 四、Option A 独立内核校验摘要
+## 四、双路径独立内核校验摘要
+
+### 路径 A · 原版 2026-11-20 导出产物 `con-leche` 内核重放（Option A）
 
 我们依据 [`run_option_a.sh`](./run_option_a.sh) 对 2026-11-20 全量导出产物执行了独立 **Option A** 内核重放，脱敏完整日志留存于 [`option_a_verify.log`](./option_a_verify.log)（已去除任何内部项目 ID 与内部主机名）：
 
@@ -109,7 +112,17 @@
   - **峰值内存（RSS）**：**44.57 GiB**（`46,744,288` KB）。
   - **校验结果**：退出码 `0`（`--verified`），全部 5 条顶层公理均由解文件证成：`riemannHypothesis`、`riemannZeta_eq_zero_re`、`LFunction_ne_zero_of_half_lt_re`、`LFunction_eq_zero_re`、`LFunction_eq_zero_re_of_isPrimitive`。
 
-> **算力提示**：由于 `con-leche --compare` 峰值内存约 45–50 GiB（而从零编译 175,187 个模块需要数百 GiB 内存），普通个人电脑更适合本地编译 `Statements.lean` / `Challenge.lean` 或参阅 [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) 第 4 节；完整内核重放可在 64 GiB 及以上内存的云实例上运行 [`run_option_a.sh`](./run_option_a.sh) 复现。
+### 路径 B · `lsernau/grh-lean/grh` 全量 803 文件从源码编译与 `leanchecker` 重放
+
+**2026-11-27**，我们对与本仓库逐文件对应的精简可读版 [`lsernau/grh-lean/grh`](https://github.com/lsernau/grh-lean) 独立完成了全量源码编译、公理检查与内核重放，脱敏完整日志留存于 [`grh_source_verify.log`](./grh_source_verify.log)：
+
+- **执行时间与环境**：`2026-11-27 21:07:40`–`21:37:33 UTC`，`grh-verify-a`（已脱敏 GCE 主机，`n2-standard-32` Spot），32 核 CPU / 125 GiB RAM，Lean `v4.35.0`，Mathlib `56a00585`（`lake exe cache get` 耗时 **`1:01.64`**）。
+- **全量源码编译（`lake build`）**：墙上耗时 **`27:30.70`**，单进程峰值内存 **10.89 GiB**（`11,423,920` KB），退出码 `0`，零报错产出全部 **803** 个 `.olean` 模块（`Lib`、`New`、`Main`）。
+- **公理核验（`lake env lean scripts/PrintAxioms.lean`）**：耗时 **`0:06.61`**，退出码 `0`——确认全部 5 条顶层定理仅依赖标准公理 `[propext, Classical.choice, Quot.sound]`（零 `sorry`、零自定义公理）。
+- **内核重放（`lake env leanchecker Main`）**：耗时 **`0:08.23`**，峰值内存 **8.12 GiB**（`8,513,404` KB），退出码 `0`。
+- **编译产物归档**：`grh_compiled_artifacts.tar.zst`（`962 MB`，SHA-256 `68ee8837a20c6d13c2365500a651d0de47fc804ed7f47f49834e9657d06fd877`）已离线归档留存。
+
+> **算力提示**：`con-leche --compare` 峰值内存约 45–50 GiB；而精简版 `lsernau/grh-lean/grh` 在 32 核 / 128 GiB 云端 Spot 实例上仅需约 28 分钟即可全量源码编完（24 GiB 个人电脑带 Mathlib 缓存约 1.5–2.5 小时），普通读者亦可直接查阅 [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) 第 4 节或按日志步骤在云端快速复现。
 
 ---
 

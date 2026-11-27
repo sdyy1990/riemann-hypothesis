@@ -43,7 +43,8 @@ Contents of Part 2:
 | [`AUDIT_NOTES.md`](./AUDIT_NOTES.md) | Dual adversarial peer-review audit log (external reviewer `35a915d1-1720-472e-a259-ef7f61db1547` + internal `gemini-4-neon-xhigh` auditor) and Round-1 closure verification record |
 | [`latex/build_amsart.py`](./latex/build_amsart.py) | Unified Markdown-to-`amsart` LaTeX/PDF compiler (`zh`, `en`, `corr`, `all`) |
 | [`run_option_a.sh`](./run_option_a.sh) | Reproducible cloud script for independent `con-leche --compare` kernel replay |
-| [`option_a_verify.log`](./option_a_verify.log) | Redacted execution log of the 2026-11-21 Option A cloud verification run |
+| [`option_a_verify.log`](./option_a_verify.log) | Redacted execution log of the 2026-11-21 Option A cloud `con-leche --compare` kernel replay |
+| [`grh_source_verify.log`](./grh_source_verify.log) | Redacted execution log of the 2026-11-27 full from-source `lake build` (803 `.olean`s), `PrintAxioms`, and `leanchecker Main` replay of `lsernau/grh-lean/grh` |
 | [`analyze_dag.py`](./analyze_dag.py) | Streaming dependency-DAG analyzer for the upstream 175,187-module Lean 4 source archive |
 | [`LICENSE`](./LICENSE) | MIT License (plus informational third-party license/copyright notes) |
 
@@ -98,7 +99,9 @@ Other key community verification and decomposition efforts include Andrew Suther
 
 ---
 
-## 4. Independent Kernel Verification Summary (Option A)
+## 4. Dual Independent Verification Summary
+
+### Path A — Independent `con-leche` Kernel Replay of the 2026-11-20 Uncondensed Export
 
 An independent **Option A** kernel replay of the full 2026-11-20 exported proof artifacts was executed via [`run_option_a.sh`](./run_option_a.sh) and logged in [`option_a_verify.log`](./option_a_verify.log) (redacted of internal project IDs and hostnames):
 
@@ -109,7 +112,17 @@ An independent **Option A** kernel replay of the full 2026-11-20 exported proof 
   - **Peak RSS**: **44.57 GiB** (`46,744,288` KB).
   - **Result**: Exit status `0` (`--verified`), confirming all five top-level theorems against pure-Mathlib statements: `riemannHypothesis`, `riemannZeta_eq_zero_re`, `LFunction_ne_zero_of_half_lt_re`, `LFunction_eq_zero_re`, and `LFunction_eq_zero_re_of_isPrimitive`.
 
-> **Resource Note**: Because `con-leche --compare` requires ~45–50 GiB RAM (and a full from-scratch build of the 175,187-module archive requires hundreds of GiB of RAM), local workstation verification should focus on compiling `Statements.lean` / `Challenge.lean` or inspecting [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) §4, while full kernel replay is reproducible on a 64 GiB+ RAM cloud VM using [`run_option_a.sh`](./run_option_a.sh).
+### Path B — Full From-Source Build, Axiom Audit & `leanchecker` Replay of `lsernau/grh-lean/grh`
+
+On **2026-11-27**, we independently built all **803** `.lean` modules of the streamlined readable edition [`lsernau/grh-lean/grh`](https://github.com/lsernau/grh-lean) from source and replayed the compiled kernel environment, logged in [`grh_source_verify.log`](./grh_source_verify.log) (redacted):
+
+- **Execution Window & Environment**: `2026-11-27 21:07:40`–`21:37:33 UTC`, `grh-verify-a` (redacted GCE host, `n2-standard-32` Spot), 32 CPUs, 125 GiB RAM, Lean `v4.35.0`, Mathlib `56a00585` (`lake exe cache get`: **`1:01.64`**).
+- **Full Source Build (`lake build`)**: **`27:30.70`** wall-clock, peak single-process RSS **10.89 GiB** (`11,423,920` KB), exit status `0`, producing all **803** compiled `.olean` modules (`Lib`, `New`, `Main`).
+- **Axiom Audit (`lake env lean scripts/PrintAxioms.lean`)**: **`0:06.61`**, exit `0` — verified all five top-level theorems depend strictly on `[propext, Classical.choice, Quot.sound]` (zero `sorry`, zero custom axioms).
+- **Kernel Replay (`lake env leanchecker Main`)**: **`0:08.23`**, peak RSS **8.12 GiB** (`8,513,404` KB), exit `0`.
+- **Archived Compiled Artifacts**: Compressed `grh_compiled_artifacts.tar.zst` (`962 MB`, SHA-256 `68ee8837a20c6d13c2365500a651d0de47fc804ed7f47f49834e9657d06fd877`) archived locally offline.
+
+> **Resource Note**: Because `con-leche --compare` requires ~45–50 GiB RAM, while a full from-source build of `lsernau/grh-lean/grh` runs comfortably on a 32-vCPU / 128 GiB cloud VM in ~28 minutes (or ~1.5–2.5 h on a 24 GiB workstation with Mathlib cache), local readers can inspect [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) §4 or reproduce either verification path cleanly on cloud Spot instances.
 
 ---
 
