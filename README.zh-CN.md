@@ -49,6 +49,7 @@
 
 | 文件 | 用途说明 |
 |---|---|
+| [`METHODOLOGY_AND_EXPLORATIONS.zh-CN.md`](./METHODOLOGY_AND_EXPLORATIONS.zh-CN.md) ([English](./METHODOLOGY_AND_EXPLORATIONS.md)) | 项目方法论与证明压缩探索实录（含双核校验、LLM 审校失效模式清单、Lean 4 重构里程碑及 `PropOf`/结构死锁负结果分析） |
 | [`AUDIT_NOTES.md`](./AUDIT_NOTES.md) | 双独立对抗式审稿记录（含第 1–3 轮及面向 `lsernau/grh-lean` 的第 1–7 节全量多智能体双审校核验清单） |
 | [`latex/build_amsart.py`](./latex/build_amsart.py) | 统一 Markdown 转 `amsart` LaTeX/PDF 编译器（支持 `zh`、`en`、`corr`、`all`） |
 | [`run_option_a.sh`](./run_option_a.sh) | Option A 云端独立内核重放复现脚本（`con-leche --compare`） |
@@ -57,6 +58,7 @@
 | [`analyze_dag.py`](./analyze_dag.py) | 面向原版 175,187 模块源码压缩包的流式依赖图（DAG）分析脚本 |
 | [`LICENSE`](./LICENSE) | MIT 开源协议（附第三方上游资料版权与许可说明） |
 
+- **方法论与证明压缩探索记录（本仓库核心可复用贡献）**：鉴于底层的 RH/GRH 证明归功于上游作者，本仓库最具有方法论复用价值的探索均完整沉淀于 [`METHODOLOGY_AND_EXPLORATIONS.zh-CN.md`](./METHODOLOGY_AND_EXPLORATIONS.zh-CN.md)（[English](./METHODOLOGY_AND_EXPLORATIONS.md)）：包括双核验证流程、LLM 高阶数学常见失效模式分类、Lean 4 实验重构里程碑、`12 → 6` 锐度下界与 $p=2$ 三平方障碍、53 项 `PropOf` 编译器实测负结果以及 `4/b²` 跨支柱数学死锁分析。
 - **v1.1 第 1–7 节全量多智能体双审校说明**：第一部分全篇（第 1–7 节）、全部 49 篇参考文献及第二部分对照手册均已完成面向 `lsernau/grh-lean` 的双路对抗式 AI/LLM 审校（详见 [`AUDIT_NOTES.md`](./AUDIT_NOTES.md) 与 [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md)；未经数学专业人员人工逐行核验）。
 
 ---

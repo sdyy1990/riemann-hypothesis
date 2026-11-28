@@ -49,6 +49,7 @@ Contents of Part 2:
 
 | File | Role |
 |---|---|
+| [`METHODOLOGY_AND_EXPLORATIONS.md`](./METHODOLOGY_AND_EXPLORATIONS.md) ([简体中文](./METHODOLOGY_AND_EXPLORATIONS.zh-CN.md)) | Project methodology, LLM math-audit failure taxonomy, empirical Lean 4 proof-compression checkpoints, and cross-pillar mathematical obstruction analysis |
 | [`AUDIT_NOTES.md`](./AUDIT_NOTES.md) | Dual adversarial peer-review audit log (Rounds 1–3, including the full §§1–7 multi-agent dual audit against `lsernau/grh-lean`) |
 | [`latex/build_amsart.py`](./latex/build_amsart.py) | Unified Markdown-to-`amsart` LaTeX/PDF compiler (`zh`, `en`, `corr`, `all`) |
 | [`run_option_a.sh`](./run_option_a.sh) | Reproducible cloud script for independent `con-leche --compare` kernel replay |
@@ -57,6 +58,7 @@ Contents of Part 2:
 | [`analyze_dag.py`](./analyze_dag.py) | Streaming dependency-DAG analyzer for the upstream 175,187-module Lean 4 source archive |
 | [`LICENSE`](./LICENSE) | MIT License (plus informational third-party license/copyright notes) |
 
+- **Methodology & Empirical Explorations (Core Reusable Contribution)**: Since the underlying RH/GRH proof belongs to the upstream authors, this repository's primary original contribution is documented in [`METHODOLOGY_AND_EXPLORATIONS.md`](./METHODOLOGY_AND_EXPLORATIONS.md) ([简体中文](./METHODOLOGY_AND_EXPLORATIONS.zh-CN.md)): our kernel-first audit methodology, a concrete taxonomy of LLM failure modes on graduate mathematics, formally verified Lean 4 refactoring checkpoints, the `12 → 6` sharpness bound (`p = 2` three-square obstruction), compiler-measured negative results across `53` `PropOf` prototypes, and the cross-pillar `4/b²` structural obstruction.
 - **v1.1 §§1–7 Multi-Agent Dual Audit**: All sections (§§1–7), all 49 bibliography entries, and the Lean 4 companion underwent a full multi-agent dual adversarial AI/LLM audit against `lsernau/grh-lean` (details in [`AUDIT_NOTES.md`](./AUDIT_NOTES.md) and [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md); not human-audited).
 
 ---
