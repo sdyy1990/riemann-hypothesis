@@ -239,8 +239,8 @@ def sanitize_display_math(math_str: str) -> str:
             r"\int_1^y \frac{\mathcal{E}_q(t)}{t^2}\,dt - c_q &= \int_1^y \left(\sum_{n=0}^{\lfloor t \rfloor}\lambda(n)\right)\frac{dt}{t^2} - \frac{\log y}{\varphi(q)} - c_q \\ &= S_0(y) - S_1(y) - \frac{\log y}{\varphi(q)} - c_q = R_q(y).",
         ),
         (
-            r"C_0(P) := C_{\mathrm{vac}}(P) + (2d + 6) + q_0 + \left|\gamma - \operatorname{Re}\frac{L'}{L}(1, \chi_K)\right| + \sum_{w \in \mu_{q_0}^*} \left|\log |\Phi_{q_0}'(w)|\right|,",
-            r"C_0(P) &:= C_{\mathrm{vac}}(P) + (2d + 6) + q_0 \\ &\qquad + \left|\gamma - \operatorname{Re}\frac{L'}{L}(1, \chi_K)\right| + \sum_{w \in \mu_{q_0}^*} \left|\log |\Phi_{q_0}'(w)|\right|,",
+            r"C_0(P) := C_{\mathrm{vac}}(P) + (2d + 6) + q_0 + \left|\gamma - \Re{}\frac{L'}{L}(1, \chi_K)\right| + \sum_{w \in \mu_{q_0}^*} \left|\log |\Phi_{q_0}'(w)|\right|,",
+            r"C_0(P) &:= C_{\mathrm{vac}}(P) + (2d + 6) + q_0 \\ &\qquad + \left|\gamma - \Re{}\frac{L'}{L}(1, \chi_K)\right| + \sum_{w \in \mu_{q_0}^*} \left|\log |\Phi_{q_0}'(w)|\right|,",
         ),
         (
             r"R_{q_0}(x) \le \frac{\varphi(q_0)\log^6 b}{m} + |R_{q_0}(x_1)| + \log b\cdot|R_1(x_1)| \le \frac{\varphi(q_0)(2x^\delta)^6}{x^{1/2}} + x^{-2} + 2x^\delta\cdot x^{-2} \le C\,x^{-1/2 + 6\delta},",
@@ -251,8 +251,8 @@ def sanitize_display_math(math_str: str) -> str:
             r"R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \lfloor y \rfloor) \le C\lfloor y \rfloor^{t_0} + \frac{26}{y} \\ &\le 2C y^{t_0} + 26 y^{t_0} = (2C + 26)y^{t_0} \le y^{\delta + t_0} \le y^{-1/2 + \varepsilon}.",
         ),
         (
-            r"\operatorname{span}_{\mathbb{C}}\Big\{\varphi \in V_X^{\mathrm{int}} \;\Big|\; \forall s \in \mathfrak{G},\; \forall \sigma \in \operatorname{Aut}(\mathbb{C}),\; \|\Theta_1(\mathcal{P}_s\varphi)\|_\sigma^2 \le \exp\big(\mathcal{M} - m\cdot\mathrm{rem} + \mathcal{L}\big)\Big\} = V_X^{\mathrm{ram}}.",
-            r"&\operatorname{span}_{\mathbb{C}}\Big\{\varphi \in V_X^{\mathrm{int}} \;\Big|\; \\ &\qquad \forall s \in \mathfrak{G},\; \forall \sigma \in \operatorname{Aut}(\mathbb{C}),\; \|\Theta_1(\mathcal{P}_s\varphi)\|_\sigma^2 \le \exp\big(\mathcal{M} - m\cdot\mathrm{rem} + \mathcal{L}\big)\Big\} = V_X^{\mathrm{ram}}.",
+            r"\mathrm{span}_{\mathbb{C}}\Big\{\varphi \in V_X^{\mathrm{int}} \;\Big|\; \forall s \in \mathfrak{G},\; \forall \sigma \in \mathrm{Aut}(\mathbb{C}),\; \|\Theta_1(\mathcal{P}_s\varphi)\|_\sigma^2 \le \exp\big(\mathcal{M} - m\cdot\mathrm{rem} + \mathcal{L}\big)\Big\} = V_X^{\mathrm{ram}}.",
+            r"&\mathrm{span}_{\mathbb{C}}\Big\{\varphi \in V_X^{\mathrm{int}} \;\Big|\; \\ &\qquad \forall s \in \mathfrak{G},\; \forall \sigma \in \mathrm{Aut}(\mathbb{C}),\; \|\Theta_1(\mathcal{P}_s\varphi)\|_\sigma^2 \le \exp\big(\mathcal{M} - m\cdot\mathrm{rem} + \mathcal{L}\big)\Big\} = V_X^{\mathrm{ram}}.",
         ),
         (
             r"0 \le V + 2\delta + n'(2x_1^2 b^2 + b) + d_T(b + \mathcal{L} - \mathcal{M}) \le V + 2\delta + 2d_T b + d_T\mathcal{L} - d_T\mathcal{M}.",
@@ -621,7 +621,7 @@ def tikz_part1_figure1(is_zh: bool) -> str:
             "ThmB": r"\textbf{定理 B}\\{\scriptsize 少数 $\mathfrak{G}$-平移充分覆盖}",
             "ThmC": r"\textbf{定理 C}\\{\scriptsize 整形式长基下界}",
             "Star": r"\textbf{定理 4.2：主不等式 $(*)$}\\{\scriptsize $m \cdot \mathrm{rem} \le f a \log^5 b$}",
-            "OneSided": r"\textbf{定理 4.3：单侧余项界与半平面非零}\\{\scriptsize $R_{q_0}(y) \le y^{-1/2+\varepsilon}$ 导出 $\operatorname{Re}(s) > 1/2$ 无零点}",
+            "OneSided": r"\textbf{定理 4.3：单侧余项界与半平面非零}\\{\scriptsize $R_{q_0}(y) \le y^{-1/2+\varepsilon}$ 导出 $\Re{}(s) > 1/2$ 无零点}",
             "Main": r"\textbf{定理 1.1 与 1.2：GRH 与 RH}\\{\scriptsize 经命题 1.3（函数方程对称性）完成临界线闭合}",
             "cap": r"图 1.1：整体证明逻辑依赖架构（纯数学模块，从解析与 CM 预备到 GRH / RH 主定理）",
         }
@@ -638,8 +638,8 @@ def tikz_part1_figure1(is_zh: bool) -> str:
             "ThmB": r"\textbf{Theorem B}\\{\scriptsize Sufficient coverage by few $\mathfrak{G}$-translates}",
             "ThmC": r"\textbf{Theorem C}\\{\scriptsize Lower bound on long integral bases}",
             "Star": r"\textbf{Theorem 4.2: Main Inequality $(*)$}\\{\scriptsize $m \cdot \mathrm{rem} \le f a \log^5 b$}",
-            "OneSided": r"\textbf{Theorem 4.3: One-Sided Bound \& Half-Plane Nonvanishing}\\{\scriptsize $R_{q_0}(y) \le y^{-1/2+\varepsilon}$ implies $L(s,\chi) \ne 0$ for $\operatorname{Re}(s) > 1/2$}",
-            "Main": r"\textbf{Theorems 1.1 \& 1.2: GRH \& RH}\\{\scriptsize Closed on $\operatorname{Re}(s) = 1/2$ via Proposition 1.3}",
+            "OneSided": r"\textbf{Theorem 4.3: One-Sided Bound \& Half-Plane Nonvanishing}\\{\scriptsize $R_{q_0}(y) \le y^{-1/2+\varepsilon}$ implies $L(s,\chi) \ne 0$ for $\Re{}(s) > 1/2$}",
+            "Main": r"\textbf{Theorems 1.1 \& 1.2: GRH \& RH}\\{\scriptsize Closed on $\Re{}(s) = 1/2$ via Proposition 1.3}",
             "cap": r"Figure 1.1: Global logical dependency architecture (from analytic and CM preliminaries to GRH and RH).",
         }
 

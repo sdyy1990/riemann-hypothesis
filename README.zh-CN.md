@@ -75,7 +75,7 @@
                                       定理 1.1 与 1.2（Dirichlet GRH 与 RH）
 ```
 
-1. **解析归约（第 1–2 节）**：**命题 1.3** 利用完备 $L$-函数与 $\zeta$ 函数的函数方程，将临界带零点问题归约为右半平面非零（$\operatorname{Re}(s) > 1/2$ 时 $L(s, \chi) \neq 0$）；**定理 2.3** 借助 Mellin/Laplace 极点表示（**定理 2.1**）、二次扭转零点分离与单侧 Landau 引理（**引理 2.2**）及幂级数 Taylor 系数 Tauber 估计（**定理 2.5**），进一步归约为加权素数幂余项的单侧上界 $R_{q_0}(y) \le y^{\beta-1}$。
+1. **解析归约（第 1–2 节）**：**命题 1.3** 利用完备 $L$-函数与 $\zeta$ 函数的函数方程，将临界带零点问题归约为右半平面非零（$\Re{}(s) > 1/2$ 时 $L(s, \chi) \neq 0$）；**定理 2.3** 借助 Mellin/Laplace 极点表示（**定理 2.1**）、二次扭转零点分离与单侧 Landau 引理（**引理 2.2**）及幂级数 Taylor 系数 Tauber 估计（**定理 2.5**），进一步归约为加权素数幂余项的单侧上界 $R_{q_0}(y) \le y^{\beta-1}$。
 2. **容许数据与扭转格高度（第 3 节）**：在虚二次域 $K = \mathbb{Q}(\sqrt{-d})$ 的分圆 CM 扩张 $E = K(\zeta_{q_1})$ 上，**定理 3.1** 构造满足 Behrend 无三项等差稀疏性及类群/Siegel–Walfisz 素数条件（$M, N$）的容许数据 $D$；**定理 3.4** 在目标代数自守形式空间 $V_Y$（$d_T = \dim_{\mathbb{C}} V_Y$）上建立扭转格阿代尔乘积公式 $0 \le c + 2\delta + n'(b_{\mathrm{short}} + b_{\mathrm{denom}}) + b_{\mathrm{volume}}$。
 3. **三大核心算术定理（第 4–7 节）**：
    - **定理 A（第 5 节 · 上界与整性）**：经正规化 Poincaré 映射 $\mathcal{P}_s$ 映射后仍保持短界且处处整的源形式 $V_X^{\mathrm{int}} \subset V_X^{\mathrm{ram}}$ 张成整个 $V_X^{\mathrm{ram}}$，并满足规范指标上界 $\mathrm{ind}(y) \le |S|\dim(V_X^{\mathrm{ram}})\cdot 2\mathcal{E}$。证明依托 CM 形式群导数整除性、迭代跷跷板恒等式、Stepanov–Schur–Pieri 初等因子消去与阿基米德尺寸对消。
