@@ -8,7 +8,7 @@
 > - **唯一具有确定性的部分**：整个项目中**唯一确定且经严格机器验证的事实**，仅限于底层 **Lean 4 形式化证明代码**（来自 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)）已成功编译并通过 **Lean 内核验证器**（仅依赖三条标准公理：`propext`、`Classical.choice`、`Quot.sound`）。
 
 > **Language / 语言**：[English](./README.md) | [简体中文](./README.zh-CN.md)  
-> **发布版本**：`sdyy1990/riemann-hypothesis` **v1.0**（紧凑双部分 `amsart` 公开版）  
+> **发布版本**：`sdyy1990/riemann-hypothesis` **v1.1**（紧凑双部分 `amsart` 公开版——包含 Issue #1 作者署名与逐页未经验证 LLM 免责标识、Issue #3 数学澄清 Q1–Q12 与第 5.1–5.2 节重写，以及 PR #2 GitHub MathJax `\mathrm` 标准化）  
 > **作者与维护者（非官方导读整理）**：Ye Yu（`yeyu.space`，using Gemini in Antigravity，基于 [`LICENSE`](./LICENSE) MIT 协议开源）
 
 > **非官方解读声明（Unofficial Exposition Notice）**：本仓库系基于精简可读版 Lean 4 形式化仓库 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)（源自 Levent Alpöge 与 Claude 于 2026-11-20 发布的原始 Lean 4 形式化证明，[alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)）独立整理的**非官方自然语言导读与对照手册**，未经原形式化证明作者撰写、审阅或背书。
@@ -27,8 +27,8 @@
 
 | 语言版本 | Markdown 源码 | `amsart` 排版 PDF（A4） | LaTeX 源码 | 当前页数与体积 |
 |---|---|---|---|---|
-| **简体中文** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 38 页 / 636,280 字节 |
-| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 43 页 / 418,808 字节 |
+| **简体中文** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 40 页 / 672,644 字节 |
+| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 46 页 / 453,437 字节 |
 
 ### 第二部分：Lean 4 形式化对照、`src/Lib` 十六大领域索引与验证记录
 
@@ -36,7 +36,7 @@
 
 | 文档 | Markdown 源码 | `amsart` 排版 PDF（A4） | LaTeX 源码 | 当前页数与体积 |
 |---|---|---|---|---|
-| **英文技术对照手册** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 57 页 / 331,185 字节 |
+| **英文技术对照手册** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 57 页 / 334,827 字节 |
 
 第二部分核心内容包括：
 - **第 1 节 · 全局数学符号—Lean 4 对照词典**：将第一部分每个符号、参数、空间、算子与分析预算精确映射至 `src/` 中的 Lean 标识符与定义文件。
@@ -84,11 +84,11 @@
                                       定理 1.1 与 1.2（Dirichlet GRH 与 RH）
 ```
 
-1. **解析归约（第 1–2 节）**：**命题 1.3** 利用完备 $L$-函数与 $\zeta$ 函数的函数方程，将临界带零点问题归约为右半平面非零（$\operatorname{Re}(s) > 1/2$ 时 $L(s, \chi) \neq 0$）；**定理 2.3** 借助 Mellin/Laplace 极点表示（**定理 2.1**）、二次扭转零点分离与单侧 Landau 引理（**引理 2.2**）及幂级数 Taylor 系数 Tauber 估计（**定理 2.5**），进一步归约为加权素数幂余项的单侧上界 $R_{q_0}(y) \le y^{\beta-1}$。
+1. **解析归约（第 1–2 节）**：**命题 1.3** 利用完备 $L$-函数与 $\zeta$ 函数的函数方程，将临界带零点问题归约为右半平面非零（$\mathrm{Re}(s) > 1/2$ 时 $L(s, \chi) \neq 0$）；**定理 2.3** 借助 Mellin/Laplace 极点表示（**定理 2.1**）、二次扭转零点分离与单侧 Landau 引理（**引理 2.2**）及幂级数 Taylor 系数 Tauber 估计（**定理 2.5**），进一步归约为加权素数幂余项的单侧上界 $R_{q_0}(y) \le y^{\beta-1}$。
 2. **容许数据与扭转格高度（第 3 节）**：在虚二次域 $K = \mathbb{Q}(\sqrt{-d})$ 的分圆 CM 扩张 $E = K(\zeta_{q_1})$ 上，**定理 3.1** 构造满足 Behrend 无三项等差稀疏性及类群/Siegel–Walfisz 素数条件（$M, N$）的容许数据 $D$；**定理 3.4** 在目标代数自守形式空间 $V_Y$（$d_T = \dim_{\mathbb{C}} V_Y$）上建立扭转格阿代尔乘积公式 $0 \le c + 2\delta + n'(b_{\mathrm{short}} + b_{\mathrm{denom}}) + b_{\mathrm{volume}}$。
 3. **三大核心算术定理（第 4–7 节）**：
    - **定理 A（第 5 节 · 上界与整性）**：经正规化 Poincaré 映射 $\mathcal{P}_s$ 映射后仍保持短界且处处整的源形式 $V_X^{\mathrm{int}} \subset V_X^{\mathrm{ram}}$ 张成整个 $V_X^{\mathrm{ram}}$，并满足规范指标上界 $\mathrm{ind}(y) \le |S|\dim(V_X^{\mathrm{ram}})\cdot 2\mathcal{E}$。证明依托 CM 形式群导数整除性、迭代跷跷板恒等式、Stepanov–Schur–Pieri 初等因子消去与阿基米德尺寸对消。
-   - **定理 B（第 6 节 · 谱覆盖）**：存在少数平移集合 $S \subset \mathfrak{G}$（$|S|\dim(V_X^{\mathrm{ram}}) \le 5 d_T \log(1+2b^2)$）覆盖 $V_Y$ 至少 $(1 - 4/b^2)d_T$ 维子空间。证明依托 Petersson 展开、大谱隙离散系列 Laplace 核、Kloosterman/Poisson 整体大筛法与 Wolsey 亚模贪心覆盖。
+   - **定理 B（第 6 节 · 谱覆盖）**：存在少数平移集合 $S \subset \mathsf{G}$（$|S|\dim(V_X^{\mathrm{ram}}) \le 5 d_T \log(1+2b^2)$）覆盖 $V_Y$ 至少 $(1 - 4/b^2)d_T$ 维子空间。证明依托 Petersson 展开、大谱隙离散系列 Laplace 核、Kloosterman/Poisson 整体大筛法与 Wolsey 亚模贪心覆盖。
    - **定理 C（第 7 节 · 下界）**：任意长度 $n \ge (1 - 4/b^2)d_T$ 的线性无关整形式元组满足 $d_T(\mathcal{M} - 3\mathcal{L}) \le c + 2\delta$。证明结合链行列式乘法分解（**定理 7.1**）、消去伪提升的单步比较算子 $U_\vartheta$（**定理 7.2**）、伽罗瓦迹分裂（**命题 7.3**）、Amitsur–Fitting–Ribet / Taylor–Wiles 分母桥梁（**定理 7.4**）以及借助 Kisin 模建立的反分圆 Selmer 降与正则扭转族存在性（**定理 7.5**）。
 4. **主不等式对消与闭合（第 4.3 节）**：联立 **定理 A、B、C** 使主高度项 $d_T\mathcal{M}$ 在不等式两端恒等对消，导出主不等式 $(*)$ $m \cdot \mathrm{rem} \le f a \log^5 b$（**定理 4.2**），进而证成单侧余项幂次界 $R_{q_0}(y) \le y^{-1/2+\varepsilon}$（**定理 4.3**），最终闭合 **定理 1.1** 与 **定理 1.2**。
 

@@ -8,7 +8,7 @@
 > - **What Is Actually Verified:** The **only** certain and established fact in this project is that the underlying **Lean 4 formal verification** (from [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)) compiles and passes the **Lean kernel verifier** (using only the three standard axioms: `propext`, `Classical.choice`, `Quot.sound`).
 
 > **Language / 语言**: [English](./README.md) | [简体中文](./README.zh-CN.md)  
-> **Release**: `sdyy1990/riemann-hypothesis` **v1.0** (Compact 2-Part `amsart` Public Edition)  
+> **Release**: `sdyy1990/riemann-hypothesis` **v1.1** (Compact 2-Part `amsart` Public Edition — incorporates Issue #1 authorship & per-page unverified-LLM disclaimers, Issue #3 mathematical clarifications Q1–Q12 & §§5.1–5.2 rewrite, and PR #2 `\mathrm` GitHub MathJax standardization)  
 > **Author & Maintainer (Unofficial Exposition)**: Ye Yu (`yeyu.space`), using Gemini in Antigravity ([`LICENSE`](./LICENSE), MIT)
 
 > **Unofficial Exposition Notice**: This repository is an **independent, unofficial natural-language exposition and correspondence guide** reconstructed from [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) (derived from the 2026-11-20 Lean 4 formalization by Levent Alpöge & Claude, [alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)). It has **not** been authored, reviewed, or endorsed by the upstream formalization authors.
@@ -27,8 +27,8 @@ Part 1 is written strictly in standard mathematical prose with **zero Lean 4 ide
 
 | Language | Markdown Source | Typeset PDF (`amsart`, A4) | LaTeX Source | Current Size |
 |---|---|---|---|---|
-| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 43 pages / 418,808 bytes |
-| **Simplified Chinese** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 38 pages / 636,280 bytes |
+| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 46 pages / 453,437 bytes |
+| **Simplified Chinese** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 40 pages / 672,644 bytes |
 
 ### Part 2 — Lean 4 Correspondence, `src/Lib` Index & Verification Companion
 
@@ -36,7 +36,7 @@ Part 2 bridges Part 1 line-by-line to the streamlined human-readable Lean 4 refa
 
 | Document | Markdown Source | Typeset PDF (`amsart`, A4) | LaTeX Source | Current Size |
 |---|---|---|---|---|
-| **English Companion** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 57 pages / 331,185 bytes |
+| **English Companion** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 57 pages / 334,827 bytes |
 
 Contents of Part 2:
 - **§1 Global Mathematical Notation to Lean 4 Dictionary**: Maps every symbol, parameter, space, operator, and analytic budget in Part 1 to its exact Lean 4 identifier and defining module.
@@ -84,11 +84,11 @@ Part 1 establishes **Theorem 1.1** (GRH for all Dirichlet $L$-functions) and **T
                                        Theorems 1.1 & 1.2 (Dirichlet GRH & RH)
 ```
 
-1. **Analytic Reduction (§§1–2)**: **Proposition 1.3** uses the functional equation to reduce critical-line zeros to right half-plane non-vanishing ($L(s, \chi) \neq 0$ for $\operatorname{Re}(s) > 1/2$). **Theorem 2.3** reduces half-plane non-vanishing to a one-sided upper bound $R_{q_0}(y) \le y^{\beta-1}$ on the weighted prime-power remainder $R_{q_0}(y)$, combining the Mellin/Laplace pole identity (**Theorem 2.1**), quadratic-twist zero separation and a one-sided Landau lemma (**Lemma 2.2**), and Tauberian polylogarithmic decay (**Theorem 2.5**).
+1. **Analytic Reduction (§§1–2)**: **Proposition 1.3** uses the functional equation to reduce critical-line zeros to right half-plane non-vanishing ($L(s, \chi) \neq 0$ for $\mathrm{Re}(s) > 1/2$). **Theorem 2.3** reduces half-plane non-vanishing to a one-sided upper bound $R_{q_0}(y) \le y^{\beta-1}$ on the weighted prime-power remainder $R_{q_0}(y)$, combining the Mellin/Laplace pole identity (**Theorem 2.1**), quadratic-twist zero separation and a one-sided Landau lemma (**Lemma 2.2**), and Tauberian polylogarithmic decay (**Theorem 2.5**).
 2. **Admissible Data & Twisted-Lattice Heights (§3)**: Over cyclotomic CM extensions $E = K(\zeta_{q_1})$ of $K = \mathbb{Q}(\sqrt{-d})$, **Theorem 3.1** constructs admissible data $D$ with Behrend three-term-free sparsity and class-group/Siegel–Walfisz primes $M, N$; **Theorem 3.4** proves the adelic twisted-lattice product formula $0 \le c + 2\delta + n'(b_{\mathrm{short}} + b_{\mathrm{denom}}) + b_{\mathrm{volume}}$ on target algebraic modular forms $V_Y$ ($d_T = \dim_{\mathbb{C}} V_Y$).
 3. **The Three Core Arithmetic Pillars (§§4–7)**:
    - **Theorem A (§5 — Upper Bound & Integrality)**: Short, everywhere-integral ramified source forms $V_X^{\mathrm{int}} \subset V_X^{\mathrm{ram}}$ span $V_X^{\mathrm{ram}}$ under normalized Poincaré maps $\mathcal{P}_s$, with small canonical index $\mathrm{ind}(y) \le |S|\dim(V_X^{\mathrm{ram}})\cdot 2\mathcal{E}$, proved via CM formal-group derivative divisibility, the iterated seesaw identity, Stepanov–Schur–Pieri elementary divisors, and Archimedean size cancellation.
-   - **Theorem B (§6 — Spectral Coverage)**: Few translates $S \subset \mathfrak{G}$ ($|S|\dim(V_X^{\mathrm{ram}}) \le 5 d_T \log(1+2b^2)$) cover at least $(1 - 4/b^2)d_T$ dimensions of $V_Y$, proved via Petersson unfolding, large-gap discrete series Laplace bounds, Kloosterman/Poisson global large sieve, and Wolsey submodular greedy covering.
+   - **Theorem B (§6 — Spectral Coverage)**: Few translates $S \subset \mathsf{G}$ ($|S|\dim(V_X^{\mathrm{ram}}) \le 5 d_T \log(1+2b^2)$) cover at least $(1 - 4/b^2)d_T$ dimensions of $V_Y$, proved via Petersson unfolding, large-gap discrete series Laplace bounds, Kloosterman/Poisson global large sieve, and Wolsey submodular greedy covering.
    - **Theorem C (§7 — Lower Bound)**: Any linearly independent tuple $y$ of length $n \ge (1 - 4/b^2)d_T$ satisfies $d_T(\mathcal{M} - 3\mathcal{L}) \le c + 2\delta$, proved via chain-determinant factorization (**Theorem 7.1**), single-step comparison operators $U_\vartheta$ eliminating false lifts (**Theorem 7.2**), Galois trace splitting (**Proposition 7.3**), the Amitsur–Fitting–Ribet/Taylor–Wiles denominator bridge (**Theorem 7.4**), and anticyclotomic Selmer descent using Kisin modules (**Theorem 7.5**).
 4. **Master Inequality Cancellation & Closure (§4.3)**: Combining **Theorems A, B, C** causes the dominant height term $d_T\mathcal{M}$ to cancel identically, yielding **Theorem 4.2** ($m \cdot \mathrm{rem} \le f a \log^5 b$), which implies the power-saving one-sided bound $R_{q_0}(y) \le y^{-1/2 + \varepsilon}$ (**Theorem 4.3**) and closes **Theorems 1.1 & 1.2**.
 
