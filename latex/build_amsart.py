@@ -1450,13 +1450,13 @@ def get_target_configs() -> Dict[str, TargetConfig]:
             is_zh=True,
             title="广义黎曼猜想（GRH）自然语言证明",
             short_title="广义黎曼猜想（GRH）自然语言证明",
-            short_author="广义黎曼猜想自然语言证明导读",
+            short_author="LLM 生成 --- 未经验证 (LLM-generated, not verified)",
             authors=["Ye Yu"],
             thanks=(
-                r"非官方自然语言证明导读、整编与 \LaTeX{} 排版：Ye Yu（\texttt{yeyu.space}，using Gemini in Antigravity），"
+                r"非官方自然语言证明导读、整编与 \LaTeX{} 排版：本仓库维护者（\texttt{yeyu.space}，using Gemini in Antigravity），"
                 r"基于精简可读版 Lean~4 形式化仓库 \texttt{lsernau/grh-lean}（源自 Levent Alp\"oge 与 Claude 2026-11-20 的原始 Lean~4 形式化证明，"
                 r"\texttt{alpo.ge/remark.pdf}）。声明：本文系独立的非官方自然语言解读，未经原形式化证明作者撰写、审阅或背书。"
-                r"个人项目声明：Ye Yu 目前就职于 Google；但本仓库及其证明文本、脚本与 PDF 均系作者以个人身份、"
+                r"个人项目声明：本仓库维护者目前就职于 Google；但本仓库及其证明文本、脚本与 PDF 均系作者以个人身份、"
                 r"通过个人账号在公开版本的 Gemini~4 系列模型（Antigravity）上独立生成，"
                 r"不代表 Google 的立场、工作成果或官方背书，亦未使用任何 Google 内部专有资源。\spacefactor=3000\relax"
             ),
@@ -1479,14 +1479,14 @@ def get_target_configs() -> Dict[str, TargetConfig]:
             is_zh=False,
             title="Generalized Riemann Hypothesis (GRH): A Self-Contained Natural-Language Proof",
             short_title="Generalized Riemann Hypothesis (GRH)",
-            short_author="Ye Yu",
+            short_author="LLM-generated, not verified",
             authors=["Ye Yu"],
             thanks=(
-                r"Unofficial natural-language exposition and \LaTeX{} typesetting by Ye Yu (\texttt{yeyu.space}, using Gemini in Antigravity), "
+                r"Unofficial natural-language exposition and \LaTeX{} typesetting by the repository maintainer (\texttt{yeyu.space}, using Gemini in Antigravity), "
                 r"reconstructed from the streamlined Lean~4 formalization \texttt{lsernau/grh-lean} (derived from the 2026-11-20 Lean~4 formalization "
                 r"by Levent Alp\"oge and Claude, \texttt{alpo.ge/remark.pdf}). Notice: this is an independent, unofficial exposition and has not been "
                 r"authored, reviewed, or endorsed by the upstream formalization authors. "
-                r"Personal-project disclosure: Ye Yu is currently an employee of Google; however, this repository and its expositions, "
+                r"Personal-project disclosure: the repository maintainer is currently an employee of Google; however, this repository and its expositions, "
                 r"scripts, and PDFs were generated independently in a personal capacity using a personal account on public versions "
                 r"of the Gemini~4 model family (in Antigravity). It represents no views, work, or official endorsement of Google, "
                 r"and uses no proprietary internal resources."
@@ -1513,14 +1513,14 @@ def get_target_configs() -> Dict[str, TargetConfig]:
             is_zh=False,
             title="Generalized Riemann Hypothesis in Lean 4: Notation Dictionary, Theorem Correspondence, and Background Library Overview",
             short_title="Notation Dictionary and Library Overview",
-            short_author="GRH Lean 4 Correspondence",
+            short_author="LLM-generated, not verified",
             authors=["Ye Yu"],
             thanks=(
-                r"Prepared by Ye Yu (\texttt{yeyu.space}, using Gemini in Antigravity), based on the streamlined Lean~4 formalization "
+                r"Prepared by the repository maintainer (\texttt{yeyu.space}, using Gemini in Antigravity), based on the streamlined Lean~4 formalization "
                 r"\texttt{lsernau/grh-lean} (2026-11-25) derived from the original 2026-11-20 formalization by Levent Alp\"oge and Claude "
                 r"(\texttt{alpo.ge/remark.pdf}). Notice: this companion is an independent, unofficial reference and has not been authored, "
                 r"reviewed, or endorsed by the upstream formalization authors. "
-                r"Personal-project disclosure: Ye Yu is currently an employee of Google; however, this repository and its expositions, "
+                r"Personal-project disclosure: the repository maintainer is currently an employee of Google; however, this repository and its expositions, "
                 r"correspondence manual, scripts, and PDFs were generated independently in a personal capacity using a personal account "
                 r"on public versions of the Gemini~4 model family (in Antigravity). It does not represent the views, work, or official "
                 r"endorsement of Google, and uses no proprietary internal resources."
@@ -1643,6 +1643,10 @@ def build_preamble(cfg: TargetConfig) -> str:
 """
 
     linespread = "1.24" if cfg.is_zh else "1.16"
+    if cfg.is_zh:
+        footer_stamp_tex = r"\normalfont\scriptsize\rlap{LLM 生成（未经验证） / \textit{LLM-generated, not verified}}\hfil\thepage\hfil"
+    else:
+        footer_stamp_tex = r"\normalfont\scriptsize\rlap{\textit{LLM-generated, not verified}}\hfil\thepage\hfil"
 
     return rf"""\documentclass[11pt]{{amsart}}
 
@@ -1679,15 +1683,20 @@ def build_preamble(cfg: TargetConfig) -> str:
   pdfauthor={{{cfg.pdfauthor}}}
 ]{{hyperref}}
 
-% --- AMS bottomnumbers pagestyle (from latex/md_to_tex.py) ---
+% --- AMS bottomnumbers & firstpage pagestyles (per-page LLM disclaimer stamp) ---
 \makeatletter
+\newcommand*{{\grh@footer}}{{{footer_stamp_tex}}}
 \newcommand*{{\ps@bottomnumbers}}{{%
   \ps@headings
   \let\grh@oddhead\@oddhead
   \let\grh@evenhead\@evenhead
   \def\@oddhead{{{{\let\thepage\@empty\grh@oddhead}}}}%
   \def\@evenhead{{{{\let\thepage\@empty\grh@evenhead}}}}%
-  \def\@oddfoot{{\normalfont\scriptsize\hfil\thepage\hfil}}%
+  \def\@oddfoot{{\grh@footer}}%
+  \let\@evenfoot\@oddfoot
+}}
+\g@addto@macro\ps@firstpage{{%
+  \def\@oddfoot{{\grh@footer}}%
   \let\@evenfoot\@oddfoot
 }}
 \makeatother
@@ -1732,7 +1741,7 @@ def render_document(cfg: TargetConfig, extracted_title: str, body_tex: str) -> s
     if cfg.is_zh:
         disclaimer_text = (
             r"\textbf{重要免责声明（LLM 生成文本——未经数学专业审校）。} "
-            r"本项目整理者（Ye Yu）不具备超过本科水平的数学能力，并未对文本内容进行认真审核，"
+            r"本项目整理者不具备超过本科水平的数学能力，并未对文本内容进行认真审核，"
             r"对自然语言内容的准确性、忠实性与正确性不作任何保证。本文本由大语言模型（LLM）生成，"
             r"可能存在逻辑错误、遗漏或误译；其为非官方文本，亦未经原形式化证明作者审阅或背书。"
             r"\textbf{整个项目中唯一具有确定性的部分，仅限于底层 Lean~4 形式化证明代码已成功编译并通过 Lean 内核验证（仅依赖三条标准公理）。}"
@@ -1740,7 +1749,7 @@ def render_document(cfg: TargetConfig, extracted_title: str, body_tex: str) -> s
     else:
         disclaimer_text = (
             r"\textbf{IMPORTANT DISCLAIMER (LLM-Generated Text --- Not Audited by a Mathematician).} "
-            r"The maintainer (Ye Yu) has no mathematical training beyond the undergraduate level, "
+            r"The repository maintainer has no mathematical training beyond the undergraduate level, "
             r"has not carefully reviewed or audited this text, and offers no guarantee of its accuracy, "
             r"faithfulness, completeness, or correctness. This natural-language text was generated by large "
             r"language models (LLMs) and may contain logical errors, omissions, or mistranslations; it is "
