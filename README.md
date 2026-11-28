@@ -8,7 +8,7 @@
 > - **What Is Actually Verified:** The **only** certain and established fact in this project is that the underlying **Lean 4 formal verification** (from [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)) compiles and passes the **Lean kernel verifier** (using only the three standard axioms: `propext`, `Classical.choice`, `Quot.sound`).
 
 > **Language / 语言**: [English](./README.md) | [简体中文](./README.zh-CN.md)  
-> **Visual Walkthrough Videos (LLM-Generated, Unverified)**: [YouTube (EN, v1.1)](https://youtu.be/3TiGJ2Bafis) | [Bilibili (中文 / 双语字幕)](https://b23.tv/vpTFcJD)  
+> **Visual Walkthrough Videos (LLM-Generated, Unverified)**: [YouTube (EN, v1.1)](https://youtu.be/3TiGJ2Bafis) | [Bilibili (中文 / 双语字幕, v1.1)](https://b23.tv/vpTFcJD)  
 > **Release**: `sdyy1990/riemann-hypothesis` **v1.1** (Compact 2-Part `amsart` Public Edition — incorporates Issue #1 authorship & per-page unverified-LLM disclaimers, Issue #3 mathematical clarifications Q1–Q12 & §§5.1–5.2 rewrite, PR #2 `\mathrm` GitHub MathJax standardization, and the Round 3 full §§1–7 multi-agent dual audit)  
 > **Author & Maintainer (Unofficial Exposition)**: Ye Yu (`yeyu.space`), using Gemini in Antigravity ([`LICENSE`](./LICENSE), MIT)
 
@@ -53,9 +53,9 @@ An unofficial, 3Blue1Brown-style Manim animated overview of the proof architectu
 | Platform / Edition | Link | Format & Notes |
 |---|---|---|
 | **YouTube (English, v1.1)** | [Watch on YouTube (`youtu.be/3TiGJ2Bafis`)](https://youtu.be/3TiGJ2Bafis) | English voiceover & subtitles, `v1.1` revision (~10 min) |
-| **Bilibili (简体中文 + 双语字幕)** | [【硬核可视化】广义黎曼猜想 Lean 4 证明全拆解 (`b23.tv/vpTFcJD`)](https://b23.tv/vpTFcJD) | Chinese voiceover with burned-in bilingual subtitles (~10 min) |
+| **Bilibili (简体中文 + 双语字幕, v1.1)** | [【硬核可视化 v1.1】广义黎曼猜想 Lean 4 证明全拆解 (`b23.tv/vpTFcJD`)](https://b23.tv/vpTFcJD) | Chinese voiceover with burned-in bilingual subtitles, `v1.1` revision (~10 min) |
 
-> **Video Disclaimer**: Like all natural-language expositions in this repository, these videos were **generated with Gemini 4 in Antigravity and have not been verified by a mathematician**. The YouTube English cut (`youtu.be/3TiGJ2Bafis`) is updated to the `v1.1` honest revision (adding prominent on-screen disclaimers and §§1–7 audit updates), whereas the currently linked Bilibili cut (`b23.tv/vpTFcJD`) reflects `v1.0`; please refer to the `v1.1` PDFs and upstream Lean 4 source for authoritative details.
+> **Video Disclaimer**: Like all natural-language expositions in this repository, these videos were **generated with Gemini 4 in Antigravity and have not been verified by a mathematician**. Both the YouTube English cut (`youtu.be/3TiGJ2Bafis`) and the Bilibili Chinese cut (`b23.tv/vpTFcJD`) are now updated to the `v1.1` honest revision (adding prominent on-screen disclaimers and §§1–7 audit updates); please still refer to the `v1.1` PDFs and upstream Lean 4 source for authoritative details.
 
 ### Supporting Reproducible & Audit Files
 
