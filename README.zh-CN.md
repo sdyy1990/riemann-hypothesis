@@ -8,7 +8,7 @@
 > - **唯一具有确定性的部分**：整个项目中**唯一确定且经严格机器验证的事实**，仅限于底层 **Lean 4 形式化证明代码**（来自 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)）已成功编译并通过 **Lean 内核验证器**（仅依赖三条标准公理：`propext`、`Classical.choice`、`Quot.sound`）。
 
 > **Language / 语言**：[English](./README.md) | [简体中文](./README.zh-CN.md)  
-> **发布版本**：`sdyy1990/riemann-hypothesis` **v1.1**（紧凑双部分 `amsart` 公开版——包含 Issue #1 作者署名与逐页未经验证 LLM 免责标识、Issue #3 数学澄清 Q1–Q12 与第 5.1–5.2 节重写，以及 PR #2 GitHub MathJax `\mathrm` 标准化）  
+> **发布版本**：`sdyy1990/riemann-hypothesis` **v1.1**（紧凑双部分 `amsart` 公开版——包含 Issue #1 作者署名与逐页未经验证 LLM 免责标识、Issue #3 数学澄清 Q1–Q12 与第 5.1–5.2 节重写、PR #2 GitHub MathJax `\mathrm` 标准化，以及第 1–7 节全量多智能体双审校记录）  
 > **作者与维护者（非官方导读整理）**：Ye Yu（`yeyu.space`，using Gemini in Antigravity，基于 [`LICENSE`](./LICENSE) MIT 协议开源）
 
 > **非官方解读声明（Unofficial Exposition Notice）**：本仓库系基于精简可读版 Lean 4 形式化仓库 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)（源自 Levent Alpöge 与 Claude 于 2026-11-20 发布的原始 Lean 4 形式化证明，[alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)）独立整理的**非官方自然语言导读与对照手册**，未经原形式化证明作者撰写、审阅或背书。
@@ -23,12 +23,12 @@
 
 ### 第一部分：自包含纯数学自然语言证明（第 1–7 节 + 参考文献）
 
-第一部分严格使用标准数学自然语言撰写，**不含任何 Lean 4 标识符、文件路径或证明策略术语**，端到端完整覆盖主要定理（第 1 节）、解析归约（第 2 节）、分圆 CM 域容许数据与扭转格高度理论（第 3 节）、主不等式闭合（第 4 节）以及三大核心算术定理 A、B、C 的完整证明（第 5–7 节）与 47 篇参考文献：
+第一部分严格使用标准数学自然语言撰写，**不含任何 Lean 4 标识符、文件路径或证明策略术语**，端到端完整覆盖主要定理（第 1 节）、解析归约（第 2 节）、分圆 CM 域容许数据与扭转格高度理论（第 3 节）、主不等式闭合（第 4 节）以及三大核心算术定理 A、B、C 的完整证明（第 5–7 节）与 49 篇参考文献：
 
 | 语言版本 | Markdown 源码 | `amsart` 排版 PDF（A4） | LaTeX 源码 | 当前页数与体积 |
 |---|---|---|---|---|
-| **简体中文** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 40 页 / 672,644 字节 |
-| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 46 页 / 453,437 字节 |
+| **简体中文** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 43 页 / 715,357 字节 |
+| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 50 页 / 491,558 字节 |
 
 ### 第二部分：Lean 4 形式化对照、`src/Lib` 十六大领域索引与验证记录
 
@@ -36,7 +36,7 @@
 
 | 文档 | Markdown 源码 | `amsart` 排版 PDF（A4） | LaTeX 源码 | 当前页数与体积 |
 |---|---|---|---|---|
-| **英文技术对照手册** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 57 页 / 334,827 字节 |
+| **英文技术对照手册** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 57 页 / 336,026 字节 |
 
 第二部分核心内容包括：
 - **第 1 节 · 全局数学符号—Lean 4 对照词典**：将第一部分每个符号、参数、空间、算子与分析预算精确映射至 `src/` 中的 Lean 标识符与定义文件。
@@ -49,13 +49,15 @@
 
 | 文件 | 用途说明 |
 |---|---|
-| [`AUDIT_NOTES.md`](./AUDIT_NOTES.md) | 双独立对抗式审稿记录（外部审稿会话 `35a915d1-1720-472e-a259-ef7f61db1547` 与内部 `gemini-4-neon-xhigh` 审校员）及首轮闭环修复核验清单 |
+| [`AUDIT_NOTES.md`](./AUDIT_NOTES.md) | 双独立对抗式审稿记录（含第 1–3 轮及面向 `lsernau/grh-lean` 的第 1–7 节全量多智能体双审校核验清单） |
 | [`latex/build_amsart.py`](./latex/build_amsart.py) | 统一 Markdown 转 `amsart` LaTeX/PDF 编译器（支持 `zh`、`en`、`corr`、`all`） |
 | [`run_option_a.sh`](./run_option_a.sh) | Option A 云端独立内核重放复现脚本（`con-leche --compare`） |
 | [`option_a_verify.log`](./option_a_verify.log) | 2026-11-21 Option A 云端 `con-leche --compare` 内核重放实测日志（已脱敏） |
 | [`grh_source_verify.log`](./grh_source_verify.log) | 2026-11-27 `lsernau/grh-lean/grh` 全量 803 文件源码编译、`PrintAxioms` 与 `leanchecker Main` 实测日志（已脱敏） |
 | [`analyze_dag.py`](./analyze_dag.py) | 面向原版 175,187 模块源码压缩包的流式依赖图（DAG）分析脚本 |
 | [`LICENSE`](./LICENSE) | MIT 开源协议（附第三方上游资料版权与许可说明） |
+
+- **v1.1 第 1–7 节全量多智能体双审校说明**：第一部分全篇（第 1–7 节）、全部 49 篇参考文献及第二部分对照手册均已完成面向 `lsernau/grh-lean` 的双路对抗式 AI/LLM 审校（详见 [`AUDIT_NOTES.md`](./AUDIT_NOTES.md) 与 [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md)；未经数学专业人员人工逐行核验）。
 
 ---
 

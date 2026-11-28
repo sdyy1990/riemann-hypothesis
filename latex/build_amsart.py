@@ -266,6 +266,18 @@ def sanitize_display_math(math_str: str) -> str:
             r"\sum_{\tau \in \Phi_a} s_{\mathrm{fin}}(a, \tau) = a\Big(|\Phi_b|\big(R_{q_0}(x) - R_{q_0}(x_1)\big) + |\Phi_a| R_1(x_1)\Big) + a\left(|\Phi_a|(\log x_1 + c_1) + |\Phi_b|\frac{\log x - \log x_1}{\varphi(q_0)}\right).",
             r"\sum_{\tau \in \Phi_a} s_{\mathrm{fin}}(a, \tau) &= a\Big(|\Phi_b|\big(R_{q_0}(x) - R_{q_0}(x_1)\big) + |\Phi_a| R_1(x_1)\Big) \\ &\qquad + a\left(|\Phi_a|(\log x_1 + c_1) + |\Phi_b|\frac{\log x - \log x_1}{\varphi(q_0)}\right).",
         ),
+        (
+            r"\mathcal{M} := m k \sum_{\sigma \in \Phi} \big(s_\infty(\kappa(\sigma)) - s_{\mathrm{fin}}(\kappa(\sigma), \sigma)\big), \qquad \mathrm{dir} := \sum_{\sigma \in \Phi} \big(s_\infty(\kappa(\sigma)) - s_{\mathrm{fin}}(\kappa(\sigma), \sigma)\big) = \frac{\mathcal{M}}{mk}, \qquad s_{\mathrm{main}} := a\left(\log a - \frac{1}{f}\sum_{\tau \in \Phi}\log\kappa(\tau) + c_1\right),",
+            r"\mathcal{M} &:= m k \sum_{\sigma \in \Phi} \big(s_\infty(\kappa(\sigma)) - s_{\mathrm{fin}}(\kappa(\sigma), \sigma)\big), \\ \mathrm{dir} &:= \sum_{\sigma \in \Phi} \big(s_\infty(\kappa(\sigma)) - s_{\mathrm{fin}}(\kappa(\sigma), \sigma)\big) = \frac{\mathcal{M}}{mk}, \\ s_{\mathrm{main}} &:= a\left(\log a - \frac{1}{f}\sum_{\tau \in \Phi}\log\kappa(\tau) + c_1\right),",
+        ),
+        (
+            r"\mathcal{M} := m k \sum_{\sigma \in \Phi} \big(s_\infty(\kappa(\sigma)) - s_{\mathrm{fin}}(\kappa(\sigma), \sigma)\big), \qquad \mathrm{dir} := \sum_{\sigma \in \Phi}\big(s_\infty(\kappa(\sigma)) - s_{\mathrm{fin}}(\kappa(\sigma), \sigma)\big) = \frac{\mathcal{M}}{mk}, \qquad s_{\mathrm{main}} := a\left(\log a - \frac{1}{f}\sum_{\tau \in \Phi}\log\kappa(\tau) + c_1\right),",
+            r"\mathcal{M} &:= m k \sum_{\sigma \in \Phi} \big(s_\infty(\kappa(\sigma)) - s_{\mathrm{fin}}(\kappa(\sigma), \sigma)\big), \\ \mathrm{dir} &:= \sum_{\sigma \in \Phi}\big(s_\infty(\kappa(\sigma)) - s_{\mathrm{fin}}(\kappa(\sigma), \sigma)\big) = \frac{\mathcal{M}}{mk}, \\ s_{\mathrm{main}} &:= a\left(\log a - \frac{1}{f}\sum_{\tau \in \Phi}\log\kappa(\tau) + c_1\right),",
+        ),
+        (
+            r"\Theta_\vartheta\big(\mathcal{P}_s^{(0)}\varphi\big)(g) = \Theta_\vartheta\big(|\mathsf{G}|e_0 s\, z\big)(g) = \sum_{t \in \mathsf{G}} |\mathsf{G}|e_0(t)\,(\Theta_\vartheta z)\big(g\cdot\iota_{\mathrm{blk}}(ts)\big) = \sum_{t \in \mathsf{G}} |\mathsf{G}|e_0(t)\,(\widetilde{\Theta}_{\vartheta,\Psi}\varphi)\big(g\cdot\iota_{\mathrm{blk}}(ts)\big),",
+            r"\Theta_\vartheta\big(\mathcal{P}_s^{(0)}\varphi\big)(g) &= \Theta_\vartheta\big(|\mathsf{G}|e_0 s\, z\big)(g) = \sum_{t \in \mathsf{G}} |\mathsf{G}|e_0(t)\,(\Theta_\vartheta z)\big(g\cdot\iota_{\mathrm{blk}}(ts)\big) \\ &= \sum_{t \in \mathsf{G}} |\mathsf{G}|e_0(t)\,(\widetilde{\Theta}_{\vartheta,\Psi}\varphi)\big(g\cdot\iota_{\mathrm{blk}}(ts)\big),",
+        ),
     ]
     for pat, rep in wide_splits:
         if s == pat:

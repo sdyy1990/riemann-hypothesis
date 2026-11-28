@@ -430,9 +430,9 @@ C_0(P) &:= C_{\mathrm{vac}}(P) + (2d + 6) + q_0 \\ &\qquad + \left|\gamma - \mat
 \[ \log N_- := m\left(\frac{1}{f}\sum_{\tau \in \Phi}\log \kappa(\tau)\right) + (m-1)\log\left(\frac{M\cdot\mathrm{rd}_E}{2\pi}\right) - \frac{15}{2}\log b \in [m\log b, 24 m\log b]. \]
 由此可知 $m\log b \le \log N \le 30 m\log b$，特别地总有 $N \ge b^{101} > x_1$。
 
-\item \textbf{Hermitian 空间链、主级有限群 $\mathsf{G}$ 与形式空间}：取 $E/E^+$ 上的全正定 Hermitian 空间链 $X_0 \to X_1 \to \dots \to X_m$（$\mathrm{rk} X_j = n_j$）与 Hermitian 空间链 $Y_0 \to Y_1 \to \dots \to Y_m$（$\mathrm{rk} Y_j = r + jt$，其中 $Y_0$ 为 $X_0$ 正交直和 $(m-2)/2$ 个双曲平面与一条范数为 $-N$ 的直线，末端 $Y_m \subset X_m$ 全正定）；此外还有秩 $r$ 对角空间 $W_j$（具有 $k+j-1$ 个正号与 $m-j$ 个负号，特别地 $W_m$ 全正定）及秩 $r+t$ 标准全正定空间 $V_j$（$1 \le j \le m$）。记 $W_M = W_{p_0} \sqcup W_{p_1}$ 为 $E$ 中全体整除 $\pi_M := \overline{\bar{\pi}_M} \in \mathcal{O}_E$ 的有限素点集合。因 $q_1 d \mid q_2$ 且 $p_0, p_1 \equiv 1 \pmod{q_2^2}$，素数 $p_0, p_1$ 在 $E$ 中均完全分裂，且 $W_M$ 在 $p_0 p_1$ 上方的每对复共轭素点中恰选出一个，满足 $|W_{p_0}| = |W_{p_1}| = f$ 及剩余域 $\mathbb{F}_w \cong \mathbb{F}_{p_i}$（$w \in W_{p_i}$）。由此定义有限一般线性群（通过 $E$、$r$、$p_0, p_1$ 与 $\bar{\pi}_M$ 依赖于容许数据 $D$）：
+\item \textbf{Hermitian 空间链、主级有限群 $\mathsf{G}$ 与形式空间}：对 $E/E^+$ 上带无穷素点符号记号 $\varepsilon \in \{\pm 1\}^n$ 的任意秩 $n$ Hermitian 空间，\textbf{标准空间}指配有对角 Hermitian 型 $\sum_{i=1}^n \varepsilon_i x_i \bar{y}_i$ 的 $E^n$，\textbf{标准格}指 $\mathcal{O}_E^n \subset E^n$（其有限阿代尔稳定子群定义标准超特殊紧子群 $K_0$）。在 Hermitian 空间的阿基米德 Schwartz 空间上，\textbf{Fock 坐标}通过 Bargmann--\penalty50\hspace{0pt}Fock 模型将 Theta 核多项式因子等同为 $(z_\tau)_{\tau \in \Phi}$ 的全纯形式幂级数，从而实 Fock 平移改变全纯求值点，而线性形式通过 $(u_j^\dagger z)_\tau := \overline{u_{j,\tau}} z_\tau$ 作用。取 $E/E^+$ 上的全正定 Hermitian 空间链 $X_0 \to X_1 \to \dots \to X_m$（$\mathrm{rk} X_j = n_j$）与 Hermitian 空间链 $Y_0 \to Y_1 \to \dots \to Y_m$（$\mathrm{rk} Y_j = r + jt$，其中 $Y_0$ 为 $X_0$ 正交直和 $(m-2)/2$ 个双曲平面与一条范数为 $-N$ 的直线，末端 $Y_m \subset X_m$ 全正定）；此外还有秩 $r$ 对角空间 $W_j$（具有 $k+j-1$ 个正号与 $m-j$ 个负号，特别地 $W_m$ 全正定）及秩 $r+t$ 标准全正定空间 $V_j$（$1 \le j \le m$）。记 $W_M = W_{p_0} \sqcup W_{p_1}$ 为 $E$ 中全体整除 $\pi_M := \overline{\bar{\pi}_M} \in \mathcal{O}_E$ 的有限素点集合。因 $q_1 d \mid q_2$ 且 $p_0, p_1 \equiv 1 \pmod{q_2^2}$，素数 $p_0, p_1$ 在 $E$ 中均完全分裂，且 $W_M$ 在 $p_0 p_1$ 上方的每对复共轭素点中恰选出一个，满足 $|W_{p_0}| = |W_{p_1}| = f$ 及剩余域 $\mathbb{F}_w \cong \mathbb{F}_{p_i}$（$w \in W_{p_i}$）。由此定义有限一般线性群（通过 $E$、$r$、$p_0, p_1$ 与 $\bar{\pi}_M$ 依赖于容许数据 $D$）：
 \[ \mathsf{G} := \prod_{w \in W_M} \mathrm{GL}_r(\mathbb{F}_w) \cong \mathrm{GL}_r(\mathbb{F}_{p_0})^f \times \mathrm{GL}_r(\mathbb{F}_{p_1})^f, \qquad |\mathsf{G}| = |\mathrm{GL}_r(\mathbb{F}_{p_0})|^f |\mathrm{GL}_r(\mathbb{F}_{p_1})|^f. \]
-由于 $W_M \cap \overline{W_M} = \varnothing$，在每个 $w \in W_M$ 处酉群 $U(Y_0)$ 局部地分裂为 $\mathrm{GL}_r(E_w)$，标准超特殊子群 $K_0$ 模去 $W_M$ 处主同余子群 $J_M$ 的商群即自然等同于 $\mathsf{G}$，它通过整提升的右平移作用在 $U(Y_0)$ 上 $J_M$-不变模形式空间上。对 $w \in W_M$，称首一无平方因子的 $r$ 次多项式 $c \in \mathbb{F}_w[T]$ 为\textbf{容许的}，若 $c(0) \neq 0$ 且 $\mathbb{F}_w^\times$ 中无任何 $q_2$ 次单位根是 $c$ 的根；称其为\textbf{本原的}，若 $c$ 为 $r$ 次不可约多项式且其根生成乘法群 $\mathbb{F}_{q_w^r}^\times$。记 $e_0 \in \mathbb{C}[\mathsf{G}]$ 为投射到满足如下条件的多项式族 $(c_w)_{w \in W_M}$ 所对应正则半单共轭类分块直和上的中心幂等元：每个 $c_w$ 皆容许，且在 $W_{p_0}$ 与 $W_{p_1}$ 中各自至少存在一个素点使 $c_w$ 本原。记 $V_X$ 为 $U(X_0)$ 上的代数模形式空间，要求其形式在 $\Phi_a$ 处权为 $(a,0,\dots,0)$、在其余无穷素点处权为 $0$、在 $W_M$ 处具有主同余级结构，且在整除 $\pi_N$ 的素点处满足末行同余条件 $\equiv (0,\dots,0,1)\pmod{\pi_N}$；记 $V_X^{\mathrm{ram}} \subset V_X$ 为在每个整除 $\pi_N$ 的素点处缩放平均均为零的分歧子空间；记 $V_Y$（其复维数记为 $d_T := \dim_{\mathbb{C}} V_Y$）为 $U(Y_0)$ 上落入中心幂等元 $e_0$ 像中的目标良形式空间。
+由于 $W_M \cap \overline{W_M} = \varnothing$，在每个 $w \in W_M$ 处酉群 $U(Y_0)$ 局部地分裂为 $\mathrm{GL}_r(E_w)$，标准超特殊子群 $K_0$ 模去 $W_M$ 处主同余子群 $J_M$ 的商群即自然等同于 $\mathsf{G}$，它通过整提升的右平移作用在 $U(Y_0)$ 上 $J_M$-不变模形式空间上。对 $w \in W_M$，称首一无平方因子的 $r$ 次多项式 $c \in \mathbb{F}_w[T]$ 为\textbf{容许的}，若 $c(0) \neq 0$ 且 $\mathbb{F}_w^\times$ 中无任何 $q_2$ 次单位根是 $c$ 的根；称其为\textbf{本原的}，若 $c$ 为 $r$ 次不可约多项式且其根生成乘法群 $\mathbb{F}_{q_w^r}^\times$。记 $e_0 \in \mathbb{C}[\mathsf{G}]$ 为投射到满足如下条件的多项式族 $(c_w)_{w \in W_M}$ 所对应正则半单共轭类分块直和上的中心幂等元：每个 $c_w$ 皆容许，且在 $W_{p_0}$ 与 $W_{p_1}$ 中各自至少存在一个素点使 $c_w$ 本原。记 $V_X$ 为 $U(X_0)$ 上的代数模形式空间，要求其形式在 $\Phi_a$ 处权为 $(a,0,\dots,0)$、在其余无穷素点处权为 $0$（在阶段 $0$ 处携带行列式指数 $0$，而在阶段 $j \ge 1$ 的 $U(X_j)$ 上代数权携带行列式指数 $\lfloor n_{j-1}/2 \rfloor - \kappa_j(\tau)$）、在 $W_M$ 处具有主同余级结构，且在整除 $\pi_N$ 的素点处满足末行同余条件 $\equiv (0,\dots,0,1)\pmod{\pi_N}$；记 $V_X^{\mathrm{ram}} \subset V_X$ 为在每个整除 $\pi_N$ 的素点处缩放平均均为零的分歧子空间；记 $V_Y$（其复维数记为 $d_T := \dim_{\mathbb{C}} V_Y$）为 $U(Y_0)$ 上落入中心幂等元 $e_0$ 像中的目标良形式空间。
 
 \item \textbf{驯顺特征与 $m$-重反分圆扭转}：所谓驯顺特征 $\vartheta$，是指权为 $0$ 的 $U(1)(\mathbb{A}_E)$ 自守特征，其驯顺部分由支集落在有限素点集 $Q$ 上的局部特征 $\vartheta_w : \mathbb{F}_w^\times \to \mathbb{C}^\times$ 给出，且满足 $Q \cap \bar{Q} = \varnothing$ 及 $\mathrm{Nm}(Q) := \prod_{w \in Q} q_w$ 与 $MN$ 互素。若这些局部特征在所有 $w \in Q$ 处皆满足 $\vartheta_w^n \neq 1$（$1 \le n \le m$），则称 $\vartheta$ 为 \textbf{$m$-重反分圆扭转}（常记作 $\xi$）。固定权为 $1$ 且\textbf{驯顺部分平凡}的参考特征 $\upsilon_1$，无扭转第 $j$ 步提升特征 $\mu_j^0 := \mu_\flat (\upsilon_1^{-\Delta}\chi)^j$ 具有无穷权 $-\kappa_j$ 与驯顺部分 $\omega^j$（这里 $\mu_\flat$ 权为 $-\kappa_0$ 且驯顺部分平凡，$\chi$ 权为 $0$ 且驯顺部分为 $\omega$）；一般地，第 $j$ 步扭转提升特征取 $\mu_j^0 \vartheta$，链特征取 $\mu_j^0 \vartheta^j$。
 \end{itemize}
@@ -485,7 +485,7 @@ $M, N$ & 主级与级素数 & $M = p_0 p_1 \in [b^{20}, b^{22}]$，$N \equiv 1 \
 \item $x_1 = \lfloor \exp(x^{\varepsilon/6}) \rfloor$，从而 $x^{\varepsilon/6} - 1 \le \log x_1 \le x^{\varepsilon/6}$；
 \item $b$ 为大于 $\exp(x^\varepsilon)$ 的 $q_1 x_1$ 最小正倍数，从而 $\log b \in [x^\varepsilon, x^\varepsilon + 1]$；
 \item $m = 2^{e_1+1}$ 为不小于 $\sqrt{x}$ 的最小 $2$ 的幂，$r = 3^{e_2+1}$ 为不小于 $x^5$ 的最小 $3$ 的幂，且 $2^s = m^{22}$；
-\item 权为 $1$ 且驯顺部分平凡的参考特征 $\upsilon_1$（即由环境 CM 域全局固定的 Weil 资料所提供的 $U(1)$ Weil 特征 $\Upsilon_{U(1)}$），且 $\Phi_b, \kappa, M, N$ 满足全部构造要求。
+\item 权为 $1$ 且驯顺部分平凡的参考特征 $\upsilon_1$，且 $\Phi_b, \kappa, M, N$ 满足全部构造要求。
 \end{enumerate}
 \end{theorem*}
 
@@ -499,27 +499,27 @@ $M, N$ & 主级与级素数 & $M = p_0 p_1 \in [b^{20}, b^{22}]$，$N \equiv 1 \
 \[ 100(6\log W + 1) \le y,\quad 10^{12} C_0(P) \le \log W,\quad 2\cdot 10^6 y \le W,\quad 2h_K + 2 \le W,\quad 99 q_0 d y \le n\log W, \]
 以及 $(5184 y)^n \le W$ 与 $7776 y n 2^n \le W$（其中 $h_K$ 为 $K$ 的类数）。按定理所述选取 $m, r, s$，可得 $m \le 2\sqrt{x}$、$r \le 3x^5$、$s \le 32 y$，进而有 $q_2^2 = (q_0 d)^{2(s+6)} \le e^{99 q_0 d y} \le W^n$。对 $L = kt$，直接估算给出 $2l_0(s)(kt+1) < 2^s$，从而由步骤 (1) 构得满足 $\mathrm{Sparse}(s, kt, \Phi_b)$ 与 $|\Phi_b| \ge T(s)/W^6$ 的子集 $\Phi_b$。再取 $x_1 = \lfloor \exp W \rfloor$，并取 $b$ 为大于 $\exp(W^6) = \exp(x^\varepsilon)$ 的 $q_1 x_1$ 最小正倍数，立得 $\log x_1 \in [x^{\varepsilon/6}-1,\allowbreak  x^{\varepsilon/6}]$ 与 $\log b \in [x^\varepsilon, x^\varepsilon + 1]$（注意到 $W^6 \le \log b$ 保证了 $|\Phi_b| \ge T(s)/\log b$，且五条尺度不等式皆逐条成立）。
 
-\emph{(3) 类群抽屉原理构建 $M$ 与级素数 $N$。} 由基于 Siegel--\penalty50\hspace{0pt}Walfisz 定理的窗口素数存在性，对充分大的 $x$，凡落入 $[W, W^{n+7}]$ 内的区间 $[U, U+W]$ 皆包含素数 $p \equiv 1 \pmod{q_2^2}$ 的对数。在 $[10\log b, 11\log b]$ 内取 $h_K + 1$ 个互不相交的窗口 $[10\log b + 2i W, 10\log b + (2i+1)W]$，由此得到相异素数 $p_i \in [b^{10}, b^{11}]$ 满足 $p_i \equiv 1 \pmod{q_1 d}$，故理想 $(p_i) = I_i J_i$ 在 $\mathcal{O}_K$ 中分裂；在理想类群 $\mathrm{Cl}(\mathcal{O}_K)$ 中应用抽屉原理，必存在 $i \neq j$ 使 $[I_i] = [I_j]$，从而 $I_i J_j = (\bar{\pi}_M)$ 为主理想且 $\bar{\pi}_M \pi_M = p_i p_j =: M \in [b^{20},\allowbreak  b^{22}]$。其次，利用 $1 \le \mathrm{rd}_E \le q_1 d \le b$ 与 $\kappa(\tau) \in [1, b]$ 不难验得 $\log N_- \in [m\log b,\allowbreak  24 m\log b] \subset [W,\allowbreak  W^{n+7}]$，因此在窗口 $[\log N_-, \log N_- + W]$ 中存在素数 $N \equiv 1 \pmod{q_2^2}$（满足 $\log N \in [\log N_-, \log N_- + \sqrt{\log b}]$）。由 $4 \mid q_2^2$ 知 $N \equiv 1 \pmod 4$，据 Fermat 平方和定理可写 $N = a_0^2 + b_0^2$；又 $5040 \mid q_1$ 保证了 $\sqrt{-1} \in \mathcal{O}_E$，取 $\pi_N := a_0 + b_0 \sqrt{-1} \in \mathcal{O}_E$ 即有 $\pi_N \bar{\pi}_N = N$。最后，直接取由环境 CM 域全局固定的 Weil 资料所提供的 $U(1)$ Weil 特征 $\Upsilon_{U(1)}$ 作为无穷权为 $1$、驯顺部分平凡的自守参考特征 $\upsilon_1$（而非在定理 3.1 的渐近尺度构造中重新生成），即完成全部容许数据的构造。
+\emph{(3) 类群抽屉原理构建 $M$ 与级素数 $N$。} 由基于 Siegel--\penalty50\hspace{0pt}Walfisz 定理的窗口素数存在性，对充分大的 $x$，对任意 $U \in [W, W^{n+7}]$，区间 $[U, U+W]$ 皆包含某个素数 $p \equiv 1 \pmod{q_2^2}$ 的对数 $\log p$。在 $[10\log b, 11\log b]$ 内取 $h_K + 1$ 个互不相交的窗口 $[10\log b + 2i W, 10\log b + (2i+1)W]$，由此得到相异素数 $p_i \in [b^{10}, b^{11}]$ 满足 $p_i \equiv 1 \pmod{q_1 d}$，故理想 $(p_i) = I_i J_i$ 在 $\mathcal{O}_K$ 中分裂；在理想类群 $\mathrm{Cl}(\mathcal{O}_K)$ 中应用抽屉原理，必存在 $i \neq j$ 使 $[I_i] = [I_j]$，从而 $I_i J_j = (\bar{\pi}_M)$ 为主理想且 $\bar{\pi}_M \pi_M = p_i p_j =: M \in [b^{20},\allowbreak  b^{22}]$。其次，利用 $1 \le \mathrm{rd}_E \le q_1 d \le b$ 与 $\kappa(\tau) \in [1, b]$ 不难验得 $\log N_- \in [m\log b,\allowbreak  24 m\log b] \subset [W,\allowbreak  W^{n+7}]$，因此在窗口 $[\log N_-, \log N_- + W]$ 中存在某个素数 $N \equiv 1 \pmod{q_2^2}$ 的对数 $\log N$（满足 $\log N \in [\log N_-, \log N_- + \sqrt{\log b}]$）。由 $4 \mid q_2^2$ 知 $N \equiv 1 \pmod 4$，据 Fermat 平方和定理可写 $N = a_0^2 + b_0^2$；又 $5040 \mid q_1$ 保证了 $\sqrt{-1} \in \mathcal{O}_E$，取 $\pi_N := a_0 + b_0 \sqrt{-1} \in \mathcal{O}_E$ 即有 $\pi_N \bar{\pi}_N = N$。最后，由环境 CM 域全局固定的 Weil 资料直接提供无穷权为 $1$、驯顺部分平凡的自守参考特征 $\upsilon_1$，即完成全部容许数据的构造。
 
 \end{proof}
 
 \needspace{4.5\baselineskip}
 \subsection{3.3 余长微积分、阿代尔（adelic）高度与扭转格乘积公式}
-设 $O$ 为交换环，$U, V$ 为 $O$-模，$M, N, P \subseteq V$ 与 $M', N' \subseteq U$ 为 $O$-子模（本小节中子模 $N$ 为局部记号，与全局级素数 $N$ 区分），$z, z', a \in O$。称 \textbf{$N$ 在 $M$ 中的余长整除 $z$}，若对任意 $n \in \mathbb{N}$ 及有限族 $\phi_1,\dots,\phi_n \in M$，均存在方阵 $m \in M_{n\times n}(O)$ 使 $\det m \mid z$ 且对每个指标 $i$ 均有 $\sum_{k=1}^n m_{ik}\phi_k \in N$。称自同态 $y \in \mathrm{End}_O(V)$ 保持 $M$ 且模 $p^n$ 在至多 $c$ 的余长内满射，若 $y(M) \subseteq M$ 且存在 $l \le c$ 使 $y(M) + p^n M$ 在 $M$ 中的余长整除 $p^l$。
+设 $O$ 为交换环，$U, V$ 为 $O$-模，$L_1, L_2, L_3 \subseteq V$ 与 $L_1', L_2' \subseteq U$ 为 $O$-子模，$z, z', a_0, \pi_0 \in O$。称 \textbf{$L_2$ 在 $L_1$ 中的余长整除 $z$}，若对任意 $n_0 \in \mathbb{N}$ 及有限族 $\phi_1,\dots,\phi_{n_0} \in L_1$，均存在方阵 $A_0 \in M_{n_0\times n_0}(O)$ 使 $\det A_0 \mid z$ 且对每个指标 $i$ 均有 $\sum_{k=1}^{n_0} (A_0)_{ik}\phi_k \in L_2$。称自同态 $y \in \mathrm{End}_O(V)$ 保持 $L_1$ 且模 $\pi_0^{n_0}$ 在至多 $c$ 的余长内满射，若 $y(L_1) \subseteq L_1$ 且存在 $l \le c$ 使 $y(L_1) + \pi_0^{n_0} L_1$ 在 $L_1$ 中的余长整除 $\pi_0^l$。
 
 \Needspace{5\baselineskip}
 \begin{proposition*}[3.2（余长整除性质）]
 \leavevmode
 \begin{enumerate}
-\item \textbf{单调性与传递性}：若 $M \subseteq N$ 则余长整除任意 $z$；若 $z \mid z'$ 且 $N$ 在 $M$ 中余长整除 $z$，则亦整除 $z'$。若 $N$ 在 $M$ 中余长整除 $z$ 且 $P$ 在 $N$ 中余长整除 $a$，则 $P$ 在 $M$ 中余长整除 $z a$（矩阵乘积 $m'm$ 满足 $\det(m'm) \mid za$）。
-\item \textbf{拉回、前推与复合相加律}：(i) 若 $O$-线性映射 $f : U \to V$ 满足 $f(M') \subseteq M$ 且对一切 $x \in M'$ 有 $f(x) \in N \implies x \in N'$，则 $N$ 在 $M$ 中余长整除 $z$ 蕴含 $N'$ 在 $M'$ 中余长整除 $z$；(ii) 若 $O$-线性映射 $f : V \to U$ 满足 $M' \subseteq f(M) + N'$ 且 $f(N) \subseteq N'$，则 $N$ 在 $M$ 中余长整除 $z$ 蕴含 $N'$ 在 $M'$ 中余长整除 $z$；(iii) 对保持 $M$ 的有限个自同态的乘积 $\prod T_\alpha$，模 $p^n$ 的满射余长指数界具有可加性。
-\item \textbf{赋值环 Smith 标准形与 DVR 长度界}：设 $O$ 为赋值整环。对任意线性形式 $f : V \to O$ 与 $a \in O$，$M \cap f^{-1}(aO)$ 在 $M$ 中的余长整除 $a$（证明如下：选定使主理想 $(f(\phi_p))$ 最大的指标 $p$，记 $f(\phi_i) = c_i f(\phi_p)$，并将单位阵的第 $p$ 列替换为矩阵元 $(p,p) \mapsto a$、其余行 $i \neq p \mapsto -c_i$，即得 $\det m = a$ 且变换后每项的 $f$-值均落入 $aO$）。进而对有限子集 $s \subset V$，利用 Smith 标准形逐坐标叠加可得：$(N + zV)$ 在 $(N + \mathrm{span}_O s)$ 中的余长整除 $z^{|s|}$。特别地，若 $O$ 为离散赋值环（DVR）、$M$ 有限生成且 $N$ 在 $M$ 中余长整除 $z$，则相对长度满足 $\ell_O(M/N) \le v(z)$。
+\item \textbf{单调性与传递性}：若 $L_1 \subseteq L_2$ 则余长整除任意 $z$；若 $z \mid z'$ 且 $L_2$ 在 $L_1$ 中余长整除 $z$，则亦整除 $z'$。若 $L_2$ 在 $L_1$ 中余长整除 $z$ 且 $L_3$ 在 $L_2$ 中余长整除 $a_0$，则 $L_3$ 在 $L_1$ 中余长整除 $z a_0$（矩阵乘积 $A_1 A_0$ 满足 $\det(A_1 A_0) \mid z a_0$）。
+\item \textbf{拉回、前推与复合相加律}：(i) 若 $O$-线性映射 $f : U \to V$ 满足 $f(L_1') \subseteq L_1$ 且对一切 $x \in L_1'$ 有 $f(x) \in L_2 \implies x \in L_2'$，则 $L_2$ 在 $L_1$ 中余长整除 $z$ 蕴含 $L_2'$ 在 $L_1'$ 中余长整除 $z$；(ii) 若 $O$-线性映射 $f : V \to U$ 满足 $L_1' \subseteq f(L_1) + L_2'$ 且 $f(L_2) \subseteq L_2'$，则 $L_2$ 在 $L_1$ 中余长整除 $z$ 蕴含 $L_2'$ 在 $L_1'$ 中余长整除 $z$；(iii) 对保持 $L_1$ 的有限个自同态的乘积 $\prod y_\alpha$，模 $\pi_0^{n_0}$ 的满射余长指数界具有可加性。
+\item \textbf{赋值环 Smith 标准形与 DVR 长度界}：设 $O$ 为赋值整环。对任意线性形式 $f : V \to O$ 与 $a_0 \in O$，$L_1 \cap f^{-1}(a_0 O)$ 在 $L_1$ 中的余长整除 $a_0$（证明如下：选定使主理想 $(f(\phi_{i_0}))$ 最大的指标 $i_0$，记 $f(\phi_i) = c_i f(\phi_{i_0})$，并将单位阵的第 $i_0$ 列替换为矩阵元 $(i_0,i_0) \mapsto a_0$、其余行 $i \neq i_0 \mapsto -c_i$，即得 $\det A_0 = a_0$ 且变换后每项的 $f$-值均落入 $a_0 O$）。进而对有限子集 $s \subset V$，利用 Smith 标准形逐坐标叠加可得：$(L_2 + zV)$ 在 $(L_2 + \mathrm{span}_O s)$ 中的余长整除 $z^{|s|}$。特别地，若 $O$ 为离散赋值环（DVR）、$L_1$ 有限生成且 $L_2$ 在 $L_1$ 中余长整除 $z$，则相对长度满足 $\ell_O(L_1/L_2) \le v(z)$。
 \end{enumerate}
 \end{proposition*}
 
 \Needspace{5\baselineskip}
 \begin{proof}
-性质 (1) 与 (2) 由方阵行列式的乘性及线性组合直接验算即可（其中自同态复合通过前推 $f(N + p^n M) \subseteq f(N) + p^n M$ 与传递性归纳得到）。对于 (3) 中的有限生成情形，将取出的矩阵 $m$ 写成 Smith 标准形 $m = Q\mathrm{diag}(a_j)P$，令 $\psi = P\phi$，则 $\psi$ 仍生成 $M$ 且 $a_j \psi_j \in N$，从而商模 $M/(M\cap N)$ 为 $\bigoplus_j O/(a_j)$ 的满像，于是 $\ell_O(M/N) \le \sum_j v(a_j) = v(\det m) \le v(z)$。
+性质 (1) 与 (2) 由方阵行列式的乘性及线性组合直接验算即可（其中自同态复合通过前推 $f(L_2 + \pi_0^{n_0} L_1) \subseteq f(L_2) + \pi_0^{n_0} L_1$ 与传递性归纳得到）。对于 (3) 中的有限生成情形，将取出的矩阵 $A_0$ 写成 Smith 标准形 $A_0 = Q\mathrm{diag}(d_j)P$，令 $\psi = P\phi$，则 $\psi$ 仍生成 $L_1$ 且 $d_j \psi_j \in L_2$，从而商模 $L_1/(L_1\cap L_2)$ 为 $\bigoplus_j O/(d_j)$ 的满像，于是 $\ell_O(L_1/L_2) \le \sum_j v(d_j) = v(\det A_0) \le v(z)$。
 \end{proof}
 
 对每个素数 $\ell$ 与域同构 $\iota : \mathbb{C} \xrightarrow{\sim} \overline{\mathbb{Q}}_\ell$（简记为 $\iota \mid \ell$），定义共轭同构 $\bar{\iota}(z) := \iota(\bar{z})$、$\iota$-整环 $\mathcal{O}_\iota := \{z \in \mathbb{C} : \|\iota(z)\|_{\overline{\mathbb{Q}}_\ell} \le 1\}$，以及 $\iota$-绝对值 $\|x\|_\iota := \|\iota(x)\|_{\overline{\mathbb{Q}}_\ell}$。对随 $\iota \mid \ell$ 变化的复数族 $\alpha = (\alpha_\iota)$ 与实数 $H \in \mathbb{R}$，称其高度满足 \textbf{$\mathrm{ht}(\alpha) \le H$}，若存在\textbf{不依赖于 $\iota$ 的公共非零乘子 $\eta \in \mathbb{C}^\times$}、实数 $r_0 \in \mathbb{R}$ 与非负函数 $h : \mathbb{N} \to \mathbb{R}_{\ge 0}$，使得对一切 $\sigma \in \mathrm{Aut}(\mathbb{C})$ 有 $|\sigma(\eta)| \le e^{r_0}$、对一切 $\iota \mid \ell$ 有 $\|\eta\alpha_\iota\|_\iota \le \ell^{h(\ell)}$，且对一切有限素数集 $T$ 成立 $r_0 + \sum_{\ell \in T} h(\ell)\log \ell \le H$。
@@ -591,7 +591,11 @@ $M, N$ & 主级与级素数 & $M = p_0 p_1 \in [b^{20}, b^{22}]$，$N \equiv 1 \
 固定参数 $P = (q_0, d)$ 与一套容许数据（记号同第 3.1 节），定义有限素数和 $s_{\mathrm{fin}}(y, \sigma)$（$y \in \mathbb{R}, \sigma \in \Phi$）、射流尺寸 $s_\infty(j)$（$j \in \mathbb{N}$）、主高度项 $\mathcal{M}$、期望主项 $s_{\mathrm{main}}$ 与总余项 $\mathrm{rem}$：
 
 \[ s_{\mathrm{fin}}(y, \sigma) := \sum_{\nu=1}^a \Lambda_K(\nu)\left(\frac{y}{\nu} - \kappa(-\nu\sigma)\right)_+, \qquad s_\infty(j) := \log(j!) + j\log\left(\frac{M}{\Omega}\right), \]
-\[ \mathcal{M} := m k \sum_{\sigma \in \Phi} \big(s_\infty(\kappa(\sigma)) - s_{\mathrm{fin}}(\kappa(\sigma), \sigma)\big), \qquad s_{\mathrm{main}} := a\left(\log a - \frac{1}{f}\sum_{\tau \in \Phi}\log\kappa(\tau) + c_1\right), \]
+\[
+\begin{aligned}
+\mathcal{M} &:= m k \sum_{\sigma \in \Phi} \big(s_\infty(\kappa(\sigma)) - s_{\mathrm{fin}}(\kappa(\sigma), \sigma)\big), \\ \mathrm{dir} &:= \sum_{\sigma \in \Phi} \big(s_\infty(\kappa(\sigma)) - s_{\mathrm{fin}}(\kappa(\sigma), \sigma)\big) = \frac{\mathcal{M}}{mk}, \\ s_{\mathrm{main}} &:= a\left(\log a - \frac{1}{f}\sum_{\tau \in \Phi}\log\kappa(\tau) + c_1\right),
+\end{aligned}
+\]
 \[ \mathrm{rem} := \sum_{\tau \in \Phi_a}\big(s_{\mathrm{fin}}(a, \tau) - s_{\mathrm{main}}\big). \]
 \Needspace{5\baselineskip}
 \begin{proposition*}[4.1（素数和界与总余项分解）]
@@ -628,18 +632,18 @@ $M, N$ & 主级与级素数 & $M = p_0 p_1 \in [b^{20}, b^{22}]$，$N \equiv 1 \
 定义局部整除误差单位与误差对数尺度：
 
 \[ \mathcal{E} := f a \log^3 b, \qquad \mathcal{L} := f a \log^4 b, \qquad I_0 := 10\log(1 + 2b^2)\,\mathcal{E}. \]
-对素数 $l$，定义局部 $l$-进提升增益 $\gamma_l \ge 0$（对非素数取 $\gamma_l = 0$）：
+对素数 $\ell$，定义局部 $\ell$-进提升增益 $\gamma_\ell \ge 0$（对非素数取 $\gamma_\ell = 0$）：
 
-\[ \gamma_l := \frac{m}{2\log l}\left(\sum_{\tau \in \Phi_a}\sum_{e \ge 1}\Lambda_K(l^e)\left(\frac{a}{l^e} - \kappa(-l^e\tau)\right)_+ + k\sum_{\sigma \in \Phi}\sum_{e \ge 1}\Lambda_K(l^e)\left(\frac{\kappa(\sigma)}{l^e} - \kappa(-l^e\sigma)\right)_+\right), \]
-其中 $\Lambda_K(l^e) = \Lambda(l^e)(1 - \chi_K(l^e))$。特别地，若 $\chi_K(l) = 1$ 则 $\Lambda_K(l^e) = 0$；若 $l \ge x_1$，则对一切 $e \ge 1$ 均有 $a/l^e \le a/x_1 \le \kappa(\cdot)$ 与 $\kappa(\sigma)/l^e \le b/x_1 < a/x_1 \le \kappa(\cdot)$，故各正部项皆为零，从而 $\gamma_l = 0$。因尺度不等式无条件保证了级素数 $N \ge x_1$，故必有 $\gamma_N = 0$。
+\[ \gamma_\ell := \frac{m}{2\log \ell}\left(\sum_{\tau \in \Phi_a}\sum_{e \ge 1}\Lambda_K(\ell^e)\left(\frac{a}{\ell^e} - \kappa(-\ell^e\tau)\right)_+ + k\sum_{\sigma \in \Phi}\sum_{e \ge 1}\Lambda_K(\ell^e)\left(\frac{\kappa(\sigma)}{\ell^e} - \kappa(-\ell^e\sigma)\right)_+\right), \]
+其中 $\Lambda_K(\ell^e) = \Lambda(\ell^e)(1 - \chi_K(\ell^e))$。特别地，若 $\chi_K(\ell) = 1$ 则 $\Lambda_K(\ell^e) = 0$；若 $\ell \ge x_1$，则对一切 $e \ge 1$ 均有 $a/\ell^e \le a/x_1 \le \kappa(\cdot)$ 与 $\kappa(\sigma)/\ell^e \le b/x_1 < a/x_1 \le \kappa(\cdot)$，故各正部项皆为零，从而 $\gamma_\ell = 0$。因尺度不等式无条件保证了级素数 $N \ge x_1$，故必有 $\gamma_N = 0$。
 
-记所有严格小于 $\lceil x_1 \rceil$ 且在 $K$ 中非分裂的素数集为 $\mathcal{S}_{\mathrm{ns}}$。由第 5 节（定理 5.5）知存在局部整除误差 $\mathrm{err}(l) \ge 0$（只要 $l \neq N$ 且满足 $\chi_K(l)=1$ 或 $l \ge x_1$，就有 $\mathrm{err}(l) = 0$；且对任意有限素数集 $U$ 满足 $\sum_{l \in U} \mathrm{err}(l) \log l \le \mathcal{E}$）。定义整指数 $g_l := \lfloor \gamma_l - \mathrm{err}(l) \rfloor$ 与\textbf{逆增益因子}
+记所有严格小于 $\lceil x_1 \rceil$ 且在 $K$ 中非分裂的素数集为 $\mathcal{S}_{\mathrm{ns}}$。由第 5 节（定理 5.5）知存在局部整除误差 $\mathrm{err}(\ell) \ge 0$（只要 $\ell \neq N$ 且满足 $\chi_K(\ell)=1$ 或 $\ell \ge x_1$，就有 $\mathrm{err}(\ell) = 0$；$\mathrm{err}(N) = 2mfb$；且对任意有限素数集 $U$ 满足 $\sum_{\ell \in U} \mathrm{err}(\ell) \log \ell \le \mathcal{E}$）。定义整指数 $g_\ell := \lfloor \gamma_\ell - \mathrm{err}(\ell) \rfloor$ 与\textbf{逆增益因子}
 
-\[ c_B := \prod_{l \in \mathcal{S}_{\mathrm{ns}} \cup \{N\}} l^{-g_l} \in \mathbb{Q}_{>0}. \]
-进一步，取由对称对跷跷板恒等式确定的非零标量 $c_{\mathrm{ss}} \in \mathbb{C}^\times$ 及 $U(X_0) \to U(Y_0)$ 的 Poincaré 级数算子 $\mathcal{P}$；记沿链 $X_0 \to \dots \to X_m$ 并限制至 $Y_m$ 的复合上提升为 $\widetilde{\Theta}_{\vartheta,\Psi}$（其满足跷跷板恒等式 $\Theta_\vartheta(\mathcal{P}(c_{\mathrm{ss}}^{-1}\varphi)) = \widetilde{\Theta}_{\vartheta,\Psi}(\varphi)$，见第 5 节）。回顾第 3.1 节，$\mathsf{G} = \prod_{w \in W_M} \mathrm{GL}_r(\mathbb{F}_w) \cong \mathrm{GL}_r(\mathbb{F}_{p_0})^f \times \mathrm{GL}_r(\mathbb{F}_{p_1})^f$ 是由容许数据 $D$ 的选定素点集 $W_M = \{w \mid \pi_M\}$ 决定的主级有限商群，它通过右平移作用在 $U(Y_0)$ 的主级 $J_M$ 模形式上。对每个 $s \in \mathsf{G}$，定义\textbf{投影 Poincaré 映射} $\mathcal{P}_s^{(0)}$ 与\textbf{归一化 Poincaré 映射} $\mathcal{P}_s$：
+\[ c_B := \prod_{\ell \in \mathcal{S}_{\mathrm{ns}} \cup \{N\}} \ell^{-g_\ell} \in \mathbb{Q}_{>0} \]
+（其中将 $\{N\}$ 与 $\mathcal{S}_{\mathrm{ns}}$ 并列是因为 $N \ge x_1$ 给出 $\gamma_N = 0$，而 $\mathrm{err}(N) \le 2mfb$ 给出 $g_N = -\mathrm{err}(N) \le 0$）。进一步，取由对称对跷跷板恒等式确定的非零标量 $c_{\mathrm{ss}} \in \mathbb{C}^\times$ 及 $U(X_0) \to U(Y_0)$ 的 Poincaré 级数算子 $\mathcal{P}$；记沿链 $X_0 \to \dots \to X_m$ 并限制至 $Y_m$ 的复合上提升为 $\widetilde{\Theta}_{\vartheta,\Psi}$（其满足跷跷板恒等式 $\Theta_\vartheta(\mathcal{P}(c_{\mathrm{ss}}^{-1}\varphi)) = \widetilde{\Theta}_{\vartheta,\Psi}(\varphi)$，见第 5 节）。回顾第 3.1 节，$\mathsf{G} = \prod_{w \in W_M} \mathrm{GL}_r(\mathbb{F}_w) \cong \mathrm{GL}_r(\mathbb{F}_{p_0})^f \times \mathrm{GL}_r(\mathbb{F}_{p_1})^f$ 是由容许数据 $D$ 的选定素点集 $W_M = \{w \mid \pi_M\}$ 决定的主级有限商群，它通过右平移作用在 $U(Y_0)$ 的主级 $J_M$ 模形式上。对每个 $s \in \mathsf{G}$，定义\textbf{投影 Poincaré 映射} $\mathcal{P}_s^{(0)}$ 与\textbf{归一化 Poincaré 映射} $\mathcal{P}_s$：
 
 \[ \mathcal{P}_s^{(0)}(\varphi) := |\mathsf{G}|\,e_0\, s\big(\mathcal{P}(c_{\mathrm{ss}}^{-1}\varphi)\big), \qquad \mathcal{P}_s(\varphi) := c_B\,\mathcal{P}_s^{(0)}(\varphi) \qquad (\varphi \in V_X^{\mathrm{ram}}), \]
-其中 $e_0 \in \mathbb{C}[\mathsf{G}]$ 为第 3.1 节定义的良形式中心幂等元，$V_X^{\mathrm{int}} \subset V_X^{\mathrm{ram}}$ 为在一切素数 $\ell$ 及一切 $\ell$-进嵌入 $\iota \mid \ell$ 处均整的分歧源形式集合。
+其中 $e_0 \in \mathbb{C}[\mathsf{G}]$ 为第 3.1 节定义的良形式中心幂等元。对每个素数 $\ell$ 与 $\ell$-进嵌入 $\iota \mid \ell$，记 $V_X(\mathcal{O}_\iota) \subset V_X$ 为在 $\iota$ 处整（即 $g^{-1}$-扭转 $\iota$-进规范至多为 $1$，见第 5.3 节）的源形式 $\mathcal{O}_\iota$-子模，并记 $V_X^{\mathrm{int}} := \{\varphi \in V_X^{\mathrm{ram}} \mid \forall \ell,\allowbreak \; \forall \iota \mid \ell,\allowbreak \; \varphi \in V_X(\mathcal{O}_\iota)\} \subset V_X^{\mathrm{ram}}$ 为处处整的分歧源形式集合（特别地，对任意 $\iota \mid \ell$ 皆有 $V_X^{\mathrm{int}} \subseteq V_X(\mathcal{O}_\iota) \cap V_X^{\mathrm{ram}}$）。
 
 主证明的核心归结为以下三大算术定理，其完整证明分别见第 5、6、7 节：
 
@@ -708,7 +712,7 @@ $M, N$ & 主级与级素数 & $M = p_0 p_1 \in [b^{20}, b^{22}]$，$N \equiv 1 \
 \Needspace{5\baselineskip}
 \begin{proof}
 由 $d \equiv q_0/2 - 1 \pmod{q_0}$ 验证 $q_0 \mid 2(d+1)$ 且 $q_0 \nmid (d+1)$，从而 $P = (q_0, d)$ 满足第 3.1 节条件。取 $\delta := \min(\frac{1}{200},\allowbreak  \frac{\varepsilon}{7}) \in (0,\allowbreak  \frac{1}{100})$，于是 $7\delta \le \varepsilon$。对充分大的整数 $x$，按定理 3.1 取对应于 $\delta$ 的容许数据（满足 $x^{\delta/6} - 1 \le \log x_1$，$\log b \le x^\delta + 1 \le 2x^\delta$，$m \ge x^{1/2}$）。令 $u := x^{\delta/12}$；当 $x$ 充分大时 $u \ge 2$，故 $u(u - 1) \ge 2 > 1$，从而 $u^2 - 1 \ge u$，即 $\log x_1 \ge x^{\delta/6} - 1 \ge x^{\delta/12}$。
-另一方面，在定理 2.5 中取定整数 $B \ge 24/\delta$（因 $d > 64 \implies d \neq 2$ 且 $\gcd(q_0, d) = 1$）。对充分大的 $x$，使得 $e^l \ge e^{x^{\delta/12}}$ 落在定理 2.5 的阈值之上，取 $l = \log x_1$（从而 $e^l = x_1$），立即有
+另一方面，在定理 2.5 中取定整数 $B \ge 24/\delta$（因 $d > 64 \implies d \neq 2$ 且 $\gcd(q_0, d) = 1$）。对充分大的 $x$，使 $x_1 \ge e^{x^{\delta/12}}$ 落在定理 2.5 的阈值之上，立即有
 
 \[ |R_{q_0}(x_1)| \le (\log x_1)^{-B} \le x^{-\frac{\delta}{12} B} \le x^{-2}, \qquad |R_1(x_1)| \le x^{-2}. \]
 结合命题 4.1(2) 的总余项分解 $|\Phi_b|(R_{q_0}(x) - R_{q_0}(x_1)) + |\Phi_a| R_1(x_1) = \mathrm{rem}/a$、定理 4.2 的主不等式 $\mathrm{rem} \le f a \log^5 b / m$、密度不等式 $|\Phi_a|/|\Phi_b| \le \log b$ 以及 $f = \varphi(q_0)|\Phi_a|$，即可推出整数点上的单侧上界：
@@ -739,7 +743,7 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 
 \needspace{6\baselineskip}
 \section{5. 定理 A 的证明：导数整除、跷跷板恒等式、初等因子与阿基米德尺寸}
-设全局参量 $P=(q_0,d)$、分圆 CM 域 $E=K(\zeta_{q_1})$、无穷素点群 $\Phi$（$f=|\Phi|$）、分歧点集 $\Phi_a, \Phi_b$、尺度 $(x, x_1, b, a=xb, m, r, k, t, \Delta)$、权函数 $\kappa, \kappa_j$、主级素数 $M=p_0 p_1$ 与级素数 $N\ge N_-$、空间链 $X_0\to\dots\to X_m$ 与 $Y_0\to\dots\to Y_m$、算子 $\Theta_\vartheta,\allowbreak  \widetilde{\Theta}_{\vartheta,\Psi},\allowbreak  \mathcal{P},\allowbreak  \mathcal{P}_s,\allowbreak  \mathcal{P}_s^{(0)}$，以及常数量 $\mathcal{E}=fa\log^3 b$、$\mathcal{L}=fa\log^4 b$、$\mathcal{M}$、$\mathrm{rem}$、$\gamma_\ell$、$c_B$ 均如第 3--\penalty50\hspace{0pt}4 节所固定。本节给出\textbf{定理 A} 的完整证明。
+设全局参量 $P=(q_0,d)$、分圆 CM 域 $E=K(\zeta_{q_1})$、无穷素点群 $\Phi$（$f=|\Phi|$）、无穷素点子集 $\Phi_a, \Phi_b$、尺度 $(x, x_1, b, a=xb, m, r, k, t, \Delta)$、权函数 $\kappa, \kappa_j$、主级 $M=p_0 p_1$ 与级素数 $N\ge N_-$、空间链 $X_0\to\dots\to X_m$ 与 $Y_0\to\dots\to Y_m$、算子 $\Theta_\vartheta,\allowbreak  \widetilde{\Theta}_{\vartheta,\Psi},\allowbreak  \mathcal{P},\allowbreak  \mathcal{P}_s,\allowbreak  \mathcal{P}_s^{(0)}$，以及常数量 $\mathcal{E}=fa\log^3 b$、$\mathcal{L}=fa\log^4 b$、$\mathcal{M}$、$\mathrm{rem}$、$\gamma_\ell$、$c_B$ 均如第 3--\penalty50\hspace{0pt}4 节所固定。本节给出\textbf{定理 A} 的完整证明。
 
 \needspace{4.5\baselineskip}
 \subsection{5.1 CM 形式群导数整除性与赋值最优性}
@@ -748,7 +752,7 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \[ \prod_{\tau\in\Phi}|\mathrm{emb}_\tau(\delta_E)|^{2/f} = \mathrm{rd}_E^2, \qquad |\mathrm{emb}_\tau(\delta_E)|\in[x^{10},x^{12}], \qquad \big|\log|\mathrm{emb}_\tau(\delta_E)| - \log\mathrm{rd}_E\big| \le 2 C_0(P), \]
 其中末项上界 $2 C_0(P)$ 对\textbf{所有 $\tau \in \Phi$ 与所有塔指数 $s \in \mathbb{N}$}（进而对 $q_1 = q_0 T(s)$ 及一切增长尺度）\textbf{一致成立}，仅依赖于基础参数 $P = (q_0, d)$。在有限素点处，选取辅助伊代尔 $\alpha \in \mathbb{A}_{E,\mathrm{fin}}^\times$，使其在整除 $(1+\sqrt{-d})/2$ 的有限素点处等于 $\mathfrak{D}_{E/K}$ 局部生成元之逆（以抵消这些素点处的相对差理想）、在其余有限素点处等于 $1$，并满足 $q_1\alpha \in \widehat{\mathcal{O}}_E$。由此固定整体一致的 Weil 分裂数据（记其有限分裂特征为 $\chi_{\mathrm{fin}} : \mathbb{A}_{E,\mathrm{fin}}^\times \to \mathbb{C}^\times$）及归一化根 $s_0 := \chi_{\mathrm{fin}}(\alpha)^{-1/f} \in \mathbb{C}^\times$，使其在任意 $\sigma \in \mathrm{Aut}(\mathbb{C})$ 下均满足 $|\sigma(s_0)|^2 = \mathrm{rd}_E/\sqrt{d}$。
 
-固定素数 $p$，将 $\mathbb{C}_p$ 上的 $p$-进赋值归一化为 $v_p(p) = 1$（从而 $|z|_p = p^{-v_p(z)}$）。当 $p = d$ 时令 $\pi_p := \sqrt{-d}$，当 $p \neq d$ 时令 $\pi_p := p$，故 $v_p(\pi_p) = 1/2$（若 $p = d$）或 $1$（若 $p \neq d$）；记 $q_p$ 为 $\mathcal{O}_K$ 中 $p$ 上方素理想的剩余域阶（当 $\chi_K(p) = -1$ 时 $q_p = p^2$，当 $p = d$ 或 $\chi_K(p) = 1$ 时 $q_p = p$），并设 $\rho_p := v_p(\pi_p)/(q_p - 1)$ 与 $\gamma_p := \frac{1}{p-1} - \rho_p$。定义\textbf{伴随指数集} $I_p^\circ$ 及其\textbf{正子集} $I_p^+ := I_p^\circ \cap \mathbb{Z}_{\ge 1}$：当 $\chi_K(p) = -1$ 时 $I_p^\circ$ 为全体正奇数，当 $p = d$ 时为全体整数 $e \ge 0$，当 $\chi_K(p) = 1$ 时为空集；在一切非分裂情形下均有 $\gamma_p = v_p(\pi_p)\sum_{e \in I_p^+} p^{-e}$。
+固定素数 $p$，将 $\mathbb{C}_p$ 上的 $p$-进赋值归一化为 $v_p(p) = 1$（从而 $|z|_p = p^{-v_p(z)}$）。当 $p = d$ 时令 $\pi_p := \sqrt{-d}$，当 $p \neq d$ 时令 $\pi_p := p$，故 $v_p(\pi_p) = 1/2$（若 $p = d$）或 $1$（若 $p \neq d$）；记 $q_p$ 为 $\mathcal{O}_K$ 中 $p$ 上方素理想的剩余域阶（当 $\chi_K(p) = -1$ 时 $q_p = p^2$，当 $p = d$ 或 $\chi_K(p) = 1$ 时 $q_p = p$），并设 $\rho_p := v_p(\pi_p)/(q_p - 1)$ 与 $\gamma_p^{\mathrm{Katz}} := \frac{1}{p-1} - \rho_p$。定义\textbf{配对指数集} $I_p^\circ$ 及其\textbf{正子集} $I_p^+ := I_p^\circ \cap \mathbb{Z}_{\ge 1}$：当 $\chi_K(p) = -1$ 时 $I_p^\circ$ 为全体正奇数，当 $p = d$ 时为全体整数 $e \ge 0$，当 $\chi_K(p) = 1$ 时为空集；在一切非分裂情形下均有 $\gamma_p^{\mathrm{Katz}} = v_p(\pi_p)\sum_{e \in I_p^+} p^{-e}$。
 
 对无穷素点处的一族 Young 图（每个图至多 $N_0$ 行），记列高重数组为 $\boldsymbol{\kappa} = (\boldsymbol{\kappa}_\tau(h))_{\tau \in \Phi,\, 0 \le h < N_0}$（以粗体区分于第 3.1 节的标量权函数 $\kappa(\tau)$），记高度 $< N_0$ 的列中方格总数为 $B(\boldsymbol{\kappa}) := \sum_{\tau \in \Phi}\sum_{1 \le h < N_0} h\,\boldsymbol{\kappa}_\tau(h)$。在每个 $\tau \in \Phi$ 处，记高度为 $1$ 的列数为 $a_\tau := \boldsymbol{\kappa}_\tau(1)$，高度满足 $1 < h < N_0$ 的列数为 $a'_\tau := \sum_{1 < h < N_0} \boldsymbol{\kappa}_\tau(h)$，这些列的方格总数为 $l_\tau := \sum_{1 < h < N_0} h\,\boldsymbol{\kappa}_\tau(h)$，定义\textbf{预测整除次数}
 
@@ -756,7 +760,7 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 其中 $\tau' := (-p^e)\tau$，分歧素数 $p = d$ 处的 $e = 0$ 修正项为
 
 \[ \Delta_{p=d}^{\mathrm{corr}}(\boldsymbol{\kappa}) := \mathbf{1}_{p=d}\cdot\frac{1}{2}\sum_{\tau \in \Phi}\Big(\min\big(a_\tau,\, a_{-\tau} + a'_{-\tau}\big) + a'_\tau + \min\big(l_\tau,\, l_{-\tau}\big)\Big). \]
-对任意多元多项式 $Q(z) = \sum_\alpha Q_\alpha z^\alpha$ 与形式幂级数 $F(z) = \sum_\alpha F_\alpha z^\alpha$（变量为 $z = (z_{\tau,c})$），定义 $F$ 沿 $Q$ 的 \textbf{Taylor 射流}为 $\mathrm{jet}(Q,\allowbreak  F) := (Q(\partial_z)F)(0) = \sum_\alpha Q_\alpha \alpha! F_\alpha$。对沿 $\mathcal{O}_{\mathbb{C}_p}$-整线性代换 $Z_{\tau,c} = \sum_k y_{\tau,c,k} u_{\tau,k}$ 求值的级数 $F$，称沿形状为 $\boldsymbol{\kappa}$ 的 Weyl 模上 Schur 矩阵多项式元 $S_{i',i}(z)$ 所取的射流为 \textbf{Schur 射流} $\mathrm{SchurJet}_{\boldsymbol{\kappa}}(F)_{i',i} := \mathrm{jet}(S_{i',i},\allowbreak  F)$。给定\textbf{标记素点集} $E_{\mathrm{mk}} \subset \Phi$，定义\textbf{擦除标记处高 $1$ 列后的图} $\boldsymbol{\kappa}^\circ$：对 $\tau \in E_{\mathrm{mk}}$ 令 $\boldsymbol{\kappa}^\circ_\tau(1) := 0$，其余分量保持 $\boldsymbol{\kappa}^\circ_\tau(h) := \boldsymbol{\kappa}_\tau(h)$，并记 $B^\circ := B(\boldsymbol{\kappa}^\circ)$。一组\textbf{行荷载指数} $w(\tau,h,r) \in \mathbb{Z}_{\ge 0}$（按无穷素点 $\tau$、列高 $h$ 与行指标 $r$ 指标化）满足如下\textbf{覆盖条件}：对每个 $e \in I_p^\circ$、$\tau \in \Phi$、列高 $h$ 与行指标 $r$，只要 $\tau \in E_{\mathrm{mk}}$ 或者（$h = 1$ 且 $(-p^e)\tau \in E_{\mathrm{mk}}$），则 $w(\tau, 1, r)$ 与 $w((-p^e)\tau, h, r)$ 中至少有一个非零（从而按 $p^{w(\tau,h,r)}$ 缩放各方向可使所有豁免配对被 $p$ 整除）。将 $w(\tau, h, r)$ 对高度 $< N_0$ 的各列中半标准填充 $i'$ 填入方格的行指标 $r$ 求和，即得总\textbf{填充荷载} $W(w, i')$（无标记且 $w \equiv 0$ 时 $W(w, i') = 0$）。
+对任意多元多项式 $Q(z) = \sum_\alpha Q_\alpha z^\alpha$ 与形式幂级数 $F(z) = \sum_\alpha F_\alpha z^\alpha$（矩阵元变量为 $z = (z_{\tau,b,a})_{\tau \in \Phi,\, 1 \le b \le N_0,\, 1 \le a \le n_{\mathrm{src}}}$），定义 $F$ 沿 $Q$ 的 \textbf{Taylor 射流}为 $\mathrm{jet}(Q,\allowbreak  F) := (Q(\partial_z)F)(0) = \sum_\alpha Q_\alpha \alpha! F_\alpha$。对形状为 $\boldsymbol{\kappa}$ 的半标准填充 $i'$（取值于 $\{1,\dots,N_0\}$）与 $i$（取值于 $\{1,\dots,n_{\mathrm{src}}\}$），直接定义 \textbf{Schur 射流}为 $\mathrm{SchurJet}_{\boldsymbol{\kappa}}(F)_{i',i} := \mathrm{jet}(S_{i',i},\allowbreak  F)$，其中 $S_{i',i}(z)$ 为 $(z_\tau)_{\tau \in \Phi}$ 诱导的 Weyl 模 Schur 矩阵的 $(i', i)$-矩阵元。给定\textbf{标记素点集} $E_{\mathrm{mk}} \subset \Phi$，定义\textbf{擦除标记处高 $1$ 列后的图} $\boldsymbol{\kappa}^\circ$：对 $\tau \in E_{\mathrm{mk}}$ 令 $\boldsymbol{\kappa}^\circ_\tau(1) := 0$，其余分量保持 $\boldsymbol{\kappa}^\circ_\tau(h) := \boldsymbol{\kappa}_\tau(h)$，并记 $B^\circ := B(\boldsymbol{\kappa}^\circ)$。一组\textbf{行荷载指数} $w(\tau,h,r) \in \mathbb{Z}_{\ge 0}$ 指定由无穷素点 $\tau \in \Phi$、列高 $h$ 与行指标 $r \in \{1,\dots,N_0\}$ 指标化的非负整数赋值指数，将 $w(\tau, h, r)$ 对高度 $< N_0$ 的各列中半标准填充 $i'$（取值于 $\{1,\dots,N_0\}$）填入方格的行指标 $r$ 求和，即得总\textbf{填充荷载} $W(w, i')$（无标记且 $w \equiv 0$ 时 $W(w, i') = 0$）。称 $w$ 对 $E_{\mathrm{mk}}$ \textbf{覆盖豁免对}，若对每个 $e \in I_p^\circ$、$\tau \in \Phi$、列高 $h$ 与行指标 $r \in \{1,\dots,N_0\}$，只要 $\tau \in E_{\mathrm{mk}}$ 或者（$h = 1$ 且 $(-p^e)\tau \in E_{\mathrm{mk}}$），则 $w(\tau, 1, r)$ 与 $w((-p^e)\tau, h, r)$ 中至少有一个非零（从而按 $p^{w(\tau,h,r)}$ 缩放各方向可使所有豁免配对被 $p$ 整除）。
 
 \Needspace{5\baselineskip}
 \begin{proposition*}[5.1（CM 形式群同余、耦合标准型与 Schur 射流整除性）]
@@ -766,12 +770,12 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \[ \theta(\varpi z) = W_1(z)\exp\big(c_\varpi \Xi_1(z)\big), \qquad W_1 \in \mathcal{O}_{\mathbb{C}_p}[[z]], \quad \Xi_1 \in \mathcal{O}_{\mathbb{C}_p}[[z]], \]
 其中 $\Xi_1(z) = -c_\varpi^{-1} g^\flat(\varpi z)$ 满足 $\Xi_1(z) \equiv \sum_{e \in I_p^\circ,\, j \ge 0}\lambda_{e,j}(z^{p^e} z)^{p^j} \pmod{\pi_p}$：在惰性情形下，对所有奇数 $e \ge 1$ 与 $j \ge 0$ 有 $\lambda_{e,j} = \lambda \in \mathcal{O}_{\mathbb{C}_p}^\times$；在分歧情形 $p = d$ 下，存在 $\lambda \in \mathcal{O}_{\mathbb{C}_p}$ 使 $\lambda_{0,0} = \lambda/2$、$\lambda_{0,j} = \lambda$（$j \ge 1$）与 $\lambda_{e,j} = 2\lambda$（$e \ge 1, j \ge 0$）。
 
-\item 设 $\mathbb{C}^{\Phi \times C}$ 上带正整数重数 $\{m_j\}$ 的有限线性形式族 $\{u_j\}$ 构成\textbf{Parseval 单位分解}，即满足 $\sum_j m_j u_j^\dagger u_j = \mathrm{id}$（其中 $(u_j^\dagger z)_\tau := \overline{u_{j,\tau}} z_\tau$），并设 $H \in \mathcal{O}_{\mathbb{C}_p}[[z]]$。则多元 Theta 乘积 $F(z) := H(z)\prod_j \theta(u_j^\dagger z)^{m_j}$ 具有\textbf{耦合标准型}
+\item 设 $\mathbb{C}^{\Phi \times C}$ 上带正整数重数 $\{m_j\}$ 的有限线性形式族 $\{u_j\}$ 构成\textbf{Parseval 单位分解}，即满足 $\sum_j m_j u_j^\dagger u_j = \mathrm{id}$（其中在 Fock 坐标上 $(u_j^\dagger z)_\tau := \overline{u_{j,\tau}} z_\tau$），并设 $H \in \mathcal{O}_{\mathbb{C}_p}[[z]]$。则多元 Theta 乘积 $F(z) := H(z)\prod_j \theta(u_j^\dagger z)^{m_j}$ 具有\textbf{耦合标准型}
 \[ F(\varpi z) = W(z)\exp\big(c_\varpi \Xi(z)\big), \qquad W \in \mathcal{O}_{\mathbb{C}_p}[[z]], \qquad \Xi(z) := \sum_{e \in I_p^\circ}\sum_{j \ge 0} \lambda_{e,j}\,\Gamma_e(z)^{p^j}, \]
 其中 $\lambda_{e,j} \in \mathcal{O}_{\mathbb{C}_p}$，且\textbf{二次 Frobenius 耦合}定义为 $\Gamma_e(z) := \sum_{\tau \in \Phi}\sum_c z_{\tau,c}^{p^e} z_{(-p^e)\tau, c}$。
 
-\item 设 $F$ 具有上述耦合标准型，$\boldsymbol{\kappa}$ 为行数 $N_0$、高度 $< N_0$ 列含 $B = B(\boldsymbol{\kappa})$ 个方格的图族，$E_{\mathrm{mk}} \subset \Phi$ 为标记素点集，对应擦除图 $\boldsymbol{\kappa}^\circ$ 与方格数 $B^\circ = B(\boldsymbol{\kappa}^\circ)$。若行荷载指数 $w(\tau,h,r)$ 满足上述覆盖条件（即对一切 $e \in I_p^\circ$ 与豁免配对，至少一侧分配到非零荷载指数），则对任意 Schur 矩阵元均有
-\[ \big|\mathrm{SchurJet}_{\boldsymbol{\kappa}}(F)_{i',i}\big|_p \le p^{\,W(w, i') - \mathrm{div}_p(\boldsymbol{\kappa}^\circ) - \gamma_p(B - B^\circ) + f N_0^3(1 + \log_p\max(B, 1))}. \]
+\item 设 $F(z)$ 为矩阵元变量 $(z_{\tau,b,a})_{1 \le b \le N_0,\, 1 \le a \le n_{\mathrm{src}}}$ 下具有上述耦合标准型的形式幂级数，$\boldsymbol{\kappa}$ 为行数 $N_0$、高度 $< N_0$ 列含 $B = B(\boldsymbol{\kappa})$ 个方格且满足秩匹配条件（$n_{\mathrm{src}} \le N_0$，且对一切 $\tau \in \Phi$，$\boldsymbol{\kappa}_\tau$ 不含高度严格介于 $n_{\mathrm{src}}$ 与 $N_0$ 之间的列）的图族，$E_{\mathrm{mk}} \subset \Phi$ 为标记素点集，对应擦除图 $\boldsymbol{\kappa}^\circ$ 与方格数 $B^\circ = B(\boldsymbol{\kappa}^\circ)$。若行荷载指数 $w(\tau,h,r) \in \mathbb{Z}_{\ge 0}$ 对 $E_{\mathrm{mk}}$ 覆盖豁免对（即对一切 $e \in I_p^\circ$、$\tau \in \Phi$、列高 $h$ 与行指标 $r \in \{1,\dots,N_0\}$，只要 $\tau \in E_{\mathrm{mk}}$ 或（$h=1$ 且 $(-p^e)\tau \in E_{\mathrm{mk}}$），则 $w(\tau,1,r)$ 与 $w((-p^e)\tau,h,r)$ 至少一侧非零），则对所有形状为 $\boldsymbol{\kappa}$ 的半标准填充 $i'$（取值于 $\{1,\dots,N_0\}$）与 $i$（取值于 $\{1,\dots,n_{\mathrm{src}}\}$），均有
+\[ \big|\mathrm{SchurJet}_{\boldsymbol{\kappa}}(F)_{i',i}\big|_p \le p^{\,W(w, i') - \mathrm{div}_p(\boldsymbol{\kappa}^\circ) - \gamma_p^{\mathrm{Katz}}(B - B^\circ) + f N_0^3(1 + \log_p\max(B, 1))}. \]
 特别地，当 $E_{\mathrm{mk}} = \varnothing$ 且 $w \equiv 0$ 时，$\boldsymbol{\kappa}^\circ = \boldsymbol{\kappa}$、$B = B^\circ$、$W(w,i') = 0$，即得 $|\mathrm{SchurJet}_{\boldsymbol{\kappa}}(F)_{i',i}|_p \le p^{-\mathrm{div}_p(\boldsymbol{\kappa}) + f N_0^3(1 + \log_p\max(B,1))}$。
 
 \end{enumerate}
@@ -780,29 +784,29 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \Needspace{5\baselineskip}
 \begin{proof}
 \begin{enumerate}
-\item 同余式 $\theta(\pi_p z) \equiv \theta(z)^{q_p} \pmod{\pi_p}$ 直接源于自同态 $\pi_p \in \mathcal{O}_K$ 在良约化 $\mathcal{O}_K$-CM 椭圆曲线 $\mathcal{E}$ 上的作用。在惰性情形（$\chi_K(p) = -1$）下，记 $h_n := [z^{p-1}](x(z)^n)$；代入平移 Weierstrass 微分方程可得 $h_n$ 模 $p$ 的两步递推同余。若 $|h_1|_p < 1$，对 $n$ 归纳将迫使所有 $1 \le n \le (p-1)/2$ 均有 $|h_n|_p < 1$，与 Hasse 不变量归一化 $h_{(p-1)/2} \equiv 1 \pmod p$ 矛盾，故 $|[z^{p-1}]x(z)|_p = 1$。对 $(q_p - 1)$ 次单位根 $\zeta$ 求平均 $\zeta^{-(p+1)} g(\zeta z)$ 即分离出支集在次数 $\equiv p+1 \pmod{q_p - 1}$ 上的同余部 $g^\flat$（最小正次数 $i_0 = p + 1$ 对应惰性素数，$i_0 = 2$ 对应 $p = d$），而余部满足 $W_1(z) := \exp(-(g - g^\flat)(\varpi z)) \in \mathcal{O}_{\mathbb{C}_p}[[z]]$。令 $Y(z) := \varpi^{-1} T(\varpi z) \equiv \sum_{j \ge 0} z^{q_p^j} \pmod{\pi_p}$，Frobenius 同余即化为 $\Xi_1 = -c_\varpi^{-1} g^\flat(\varpi z)$ 的逐次函数方程，模 $\pi_p$ 解得惰性情形 $\Xi_1 \equiv \lambda Y^{p+1}$（其中 $|[z^{p-1}]x(z)|_p = 1$ 保证 $\lambda \in \mathcal{O}_{\mathbb{C}_p}^\times$）与分歧情形 $\Xi_1 \equiv \lambda(Y^2 - \frac{1}{2}z^2)$（$\lambda \in \mathcal{O}_{\mathbb{C}_p}$），展开 $Y$ 即得所述系数 $\lambda_{e,j}$。
+\item 同余式 $\theta(\pi_p z) \equiv \theta(z)^{q_p} \pmod{\pi_p}$ 直接源于自同态 $\pi_p \in \mathcal{O}_K$ 在良约化 $\mathcal{O}_K$-CM 椭圆曲线 $\mathcal{E}$ 上的作用。在惰性情形（$\chi_K(p) = -1$）下，记 $h_n := [z^{p-1}](x(z)^n)$；代入平移 Weierstrass 微分方程可得 $h_n$ 模 $p$ 的两步递推同余。若 $|h_1|_p < 1$，对 $n$ 归纳将迫使所有 $1 \le n \le (p-1)/2$ 均有 $|h_n|_p < 1$，与 Hasse 不变量归一化 $h_{(p-1)/2} \equiv 1 \pmod p$ 矛盾，故 $|[z^{p-1}]x(z)|_p = 1$。对 $(q_p - 1)$ 次单位根 $\zeta$ 求平均 $\zeta^{-(p+1)} g(\zeta z)$ 即分离出支集在次数 $\equiv p+1 \pmod{q_p - 1}$ 上的同余部 $g^\flat$（最小正次数 $i_0 = p + 1$ 对应惰性素数，$i_0 = 2$ 对应 $p = d$），而余部满足 $W_1(z) := \exp(-(g - g^\flat)(\varpi z)) \in \mathcal{O}_{\mathbb{C}_p}[[z]]$。令 $T_\varpi(z) := \varpi^{-1} T(\varpi z) \equiv \sum_{j \ge 0} z^{q_p^j} \pmod{\pi_p}$，Frobenius 同余即化为 $\Xi_1 = -c_\varpi^{-1} g^\flat(\varpi z)$ 的逐次函数方程，模 $\pi_p$ 解得惰性情形 $\Xi_1 \equiv \lambda T_\varpi^{p+1}$（其中 $|[z^{p-1}]x(z)|_p = 1$ 保证 $\lambda \in \mathcal{O}_{\mathbb{C}_p}^\times$）与分歧情形 $\Xi_1 \equiv \lambda(T_\varpi^2 - \frac{1}{2}z^2)$（$\lambda \in \mathcal{O}_{\mathbb{C}_p}$），展开 $T_\varpi$ 即得所述系数 $\lambda_{e,j}$。
 \item 将 $z \mapsto u_j^\dagger z$ 代入 (1) 并按 Parseval 单位分解 $\sum_j m_j u_j^\dagger u_j = \mathrm{id}$ 求和，即把 $\sum_j m_j (u_j^\dagger z)^{p^e}(u_j^\dagger z)$ 模 $\pi_p$ 重组为跨素点二次耦合 $\Gamma_e(z) = \sum_{\tau,c} z_{\tau,c}^{p^e} z_{(-p^e)\tau,c}$，同时 $W_1$ 的乘积与 $H$ 保持在 $\mathcal{O}_{\mathbb{C}_p}[[z]]$ 内。
-\item 先估计沿列高 $< N_0$ 的子式乘积的 Taylor 射流。称 $(\tau, (-p^e)\tau)$ 处的列高配对 $(h, h')$ 为\emph{豁免对}，若 $h = 1$ 且（$\tau \in E_{\mathrm{mk}}$，或者 $h' = 1$ 且 $(-p^e)\tau \in E_{\mathrm{mk}}$）。在赋值环 $\mathcal{O}_{\mathbb{C}_p}$ 上施行初等行消元，可构造整方向变换矩阵 $g_{\tau,h} \in M_{h \times h}(\mathcal{O}_{\mathbb{C}_p})$，将代换向量变为新方向 $\beta_{\tau,h,k} = \sum_{k'} (g_{\tau,h})_{k,k'} y_{\tau,\cdot,k'}$，使其 Frobenius 配对 $\sum_c \beta_{\tau,h,k,c}^{p^e}\beta_{(-p^e)\tau,h',k',c}$ 对一切非豁免对及一切 $e \in I_p^\circ$（$e \le \lfloor \log_p B \rfloor$）均模 $\pi_p$ 归零：对每对匹配素点 $(\tau, (-p^e)\tau)$ 择取同余损失较小的一侧消元，并累计 $\prod g_{\tau,h}$ 的行列式赋值。统计被消去的线性方程数目可知，总行列式赋值不超过 $v_p(\pi_p)\sum_{e \in I_p^\circ}\mathrm{ded}_p(\boldsymbol{\kappa}^\circ,\allowbreak  e) = \gamma_p B^\circ - \mathrm{div}_p(\boldsymbol{\kappa}^\circ)$（误差吸收于 $f N_0^3(1 + \log_p\max(B,1))$ 中），因为擦除 $E_{\mathrm{mk}}$ 处高 $1$ 列后非豁免扣除计数恰好等于 $\boldsymbol{\kappa}^\circ$ 的无标记计数。由于 $v_p(c_\varpi \pi_p) = \frac{1}{p-1}$，所有非豁免耦合 $\Gamma_e$（$e \le \lfloor\log_p B\rfloor$）模 $\pi_p$ 为零，且对豁免配对由覆盖条件按 $p^{w(\tau,h,r)}$ 缩放方向即可使对应配对项模 $p$（进而模 $\pi_p$）归零，从而代换级数 $F(\varpi Z)$ 在总次数 $\le B$ 内的全部 Taylor 系数皆落入 $\mathcal{O}_{\mathbb{C}_p}$。结合 $g_{\tau,h}$ 下的链式求导法则、Legendre 阶乘估计 $|m!|_p \le p^{-m/(p-1) + \log_p\max(m,1)}$ 与 $|\varpi|_p^B = p^{-\rho_p B}$，总 Katz 率赋值增益 $\gamma_p B = (\frac{1}{p-1} - \rho_p)B$ 减去消元行列式损失 $\gamma_p B^\circ - \mathrm{div}_p(\boldsymbol{\kappa}^\circ)$ 再减去缩放代价（填充荷载）$W(w,i')$，恰给出净增益 $\mathrm{div}_p(\boldsymbol{\kappa}^\circ) + \gamma_p(B - B^\circ) - W(w,\allowbreak i')$（因此范数指数中的 $-\gamma_p(B - B^\circ)$ 仅仅是被擦除的 $B - B^\circ$ 个高 $1$ 方格所保留的额外 Katz 率赋值增益）。最后，将 Weyl 模的 Schur 多项式表为列子式乘积的整线性组合，即把子式乘积射流界传递到全体 Schur 射流 $\mathrm{SchurJet}_{\boldsymbol{\kappa}}(F)_{i',i}$。
+\item 利用秩匹配假设（$n_{\mathrm{src}} \le N_0$ 且不含高度严格介于 $n_{\mathrm{src}}$ 与 $N_0$ 之间的列），在与 $\mathcal{O}_{\mathbb{C}_p}$-整矩阵 $y_\tau$ 配对后，Schur 矩阵元 $S_{i',i}(z)$ 展开为 $z$ 的列子式乘积之整线性组合，故存在 $\mathcal{O}_{\mathbb{C}_p}$-整向量 $y_{\tau,a,k}$ 使得 $|\mathrm{SchurJet}_{\boldsymbol{\kappa}}(F)_{i',i}|_p$ 受控于经整线性代换 $Z_{\tau,b,a} = \sum_k y_{\tau,a,k} u_{\tau,b,k}$（按 $\boldsymbol{\kappa}$ 列指标化）后沿对应列子式乘积的 Taylor 射流 $p$-进范数。称 $(\tau, (-p^e)\tau)$ 处的列高配对 $(1, h)$ 为\emph{豁免对}，若 $\tau \in E_{\mathrm{mk}}$，或者（$h = 1$ 且 $(-p^e)\tau \in E_{\mathrm{mk}}$）。在赋值环 $\mathcal{O}_{\mathbb{C}_p}$ 上施行初等行消元，可构造整方向变换矩阵 $g_{\tau,h} \in M_{h \times h}(\mathcal{O}_{\mathbb{C}_p})$，将代换向量变为新方向 $\beta_{\tau,h,k} = \sum_{k'} (g_{\tau,h})_{k,k'} y_{\tau,\cdot,k'}$，使其 Frobenius 配对 $\sum_a \beta_{\tau,h,k,a}^{p^e}\beta_{(-p^e)\tau,h',k',a}$ 对一切非豁免对及一切 $e \in I_p^\circ$（$e \le \lfloor \log_p B \rfloor$）均模 $\pi_p$ 归零：对每对匹配素点 $(\tau, (-p^e)\tau)$ 择取同余损失较小的一侧消元，并累计 $\prod g_{\tau,h}$ 的行列式赋值。统计被消去的线性方程数目可知，总行列式赋值不超过 $v_p(\pi_p)\sum_{e \in I_p^\circ}\mathrm{ded}_p(\boldsymbol{\kappa}^\circ,\allowbreak  e) = \gamma_p^{\mathrm{Katz}} B^\circ - \mathrm{div}_p(\boldsymbol{\kappa}^\circ)$（误差吸收于 $f N_0^3(1 + \log_p\max(B,1))$ 中），因为擦除 $E_{\mathrm{mk}}$ 处高 $1$ 列后非豁免扣除计数恰好等于 $\boldsymbol{\kappa}^\circ$ 的无标记计数。由于 $v_p(c_\varpi \pi_p) = \frac{1}{p-1}$，所有非豁免耦合 $\Gamma_e$（$e \le \lfloor\log_p B\rfloor$）模 $\pi_p$ 为零，且对豁免配对由覆盖条件按 $p^{w(\tau,h,r)}$ 缩放方向即可使对应配对项模 $p$（进而模 $\pi_p$）归零，从而代换级数 $F(\varpi Z)$ 在总次数 $\le B$ 内的全部 Taylor 系数皆落入 $\mathcal{O}_{\mathbb{C}_p}$。结合 $g_{\tau,h}$ 下的链式求导法则、Legendre 阶乘估计 $|m!|_p \le p^{-m/(p-1) + \log_p\max(m,1)}$ 与 $|\varpi|_p^B = p^{-\rho_p B}$，总 Katz 率赋值增益 $\gamma_p^{\mathrm{Katz}} B = (\frac{1}{p-1} - \rho_p)B$ 减去消元行列式损失 $\gamma_p^{\mathrm{Katz}} B^\circ - \mathrm{div}_p(\boldsymbol{\kappa}^\circ)$ 再减去缩放代价（填充荷载）$W(w,i')$，恰给出净增益 $\mathrm{div}_p(\boldsymbol{\kappa}^\circ) + \gamma_p^{\mathrm{Katz}}(B - B^\circ) - W(w,\allowbreak i')$（因此范数指数中的 $-\gamma_p^{\mathrm{Katz}}(B - B^\circ)$ 仅仅是被擦除的 $B - B^\circ$ 个高 $1$ 方格所保留的额外 Katz 率赋值增益）。
 \end{enumerate}
 \end{proof}
 
-接下来构造兼具整性、可控共轭增长与尖锐局部赋值的整真空 Schwartz 数据。对分数理想格 $\mathfrak{a}_0 = E \cap \alpha\widehat{\mathcal{O}}_E$，称其中带正整数重数 $\{m_j\}$ 的有限族 $\{u_j\} \subset \mathfrak{a}_0$ 为\textbf{长度} $L \in \mathbb{Z}_{\ge 1}$ 的\textbf{紧标架}，若其满足 Parseval 恒等式 $\sum_j m_j u_j^\dagger u_j = L\cdot\mathrm{id}$（等价地，在每个 $\tau \in \Phi$ 处 $\sum_j m_j |\mathrm{emb}_\tau(u_j)|^2 = L$ 且跨素点交叉和为零）。
+接下来构造兼具整性、可控共轭增长与尖锐局部赋值的整真空 Schwartz 数据。对分数理想格 $\mathfrak{a}_0 = E \cap \alpha\widehat{\mathcal{O}}_E$，称其中带正整数重数 $\{m_j\}$ 的有限族 $\{u_j\} \subset \mathfrak{a}_0$ 为\textbf{长度} $L \in \mathbb{Z}_{\ge 1}$ 的\textbf{紧标架}，若其满足 Parseval 恒等式 $\sum_j m_j u_j^\dagger u_j = L\cdot\mathrm{id}$（等价地，在每个 $\tau \in \Phi$ 处 $\sum_j m_j |\mathrm{emb}_\tau(u_j)|^2 = L$ 且跨素点交叉和为零）；每个标架成员 $u_j$ 在 $\mathbb{C}^\Phi$ 上具有\textbf{诱导线性形式} $z_\tau \mapsto \eta_{\mathrm{per}}\overline{\mathrm{emb}_\tau(u_j)}\,z_\tau$，其中 $\eta_{\mathrm{per}} \in \mathbb{C}^\times$ 为与 $s_0$ 匹配的固定 CM 周期归一化因子。
 
 \Needspace{5\baselineskip}
 \begin{proposition*}[5.2（紧标架、整真空数据与十二拷贝赋值最优性）]
 \leavevmode
 \begin{enumerate}
-\item 在分数理想格 $\mathfrak{a}_0 = E\cap\alpha\widehat{\mathcal{O}}_E$ 中存在长度精确等于 $M = p_0 p_1$ 且各成员重数不小于 $6fb$ 的紧标架，其诱导线性形式在一切有限素点处皆整、阿基米德共轭受多项式控制，并且满足\textbf{一致单位线性形式条件}：对每个素数 $p$ 及每个 $p$-进嵌入 $\iota_p : \mathbb{C} \xrightarrow{\sim} \overline{\mathbb{Q}}_p$，标架中至少存在一个成员在全体无穷素点 $\tau\in\Phi$ 上同时诱导出 $p$-进单位线性形式。
-\item 利用 $\mathcal{O}_K$-CM 椭圆曲线 $\mathcal{E} = \mathbb{C}/(\Omega_0\mathcal{O}_K)$、Chowla--\penalty50\hspace{0pt}Selberg 周期 $\Omega = \exp(-1 - c_1)\frac{2\pi}{\mathrm{rd}_E} = \exp\!\left(\gamma - \mathrm{Re}\frac{L'}{L}(1,\allowbreak \chi_K)\right)\frac{2\pi}{\mathrm{rd}_E}$（$c_1 := \mathrm{Re} G_1(1)$）及归一化根 $s_0$，可在任意秩 $n$ 的标准全正定空间上定义\textbf{整体整真空数据} $\theta^\circ$：在一切素数 $p$ 与 $p$-进嵌入 $\iota_p$ 下，它在标准格上的取值满足 $|\theta^\circ|_p \le 1$；在任意 $\sigma\in\mathrm{Aut}(\mathbb{C})$ 下，其在秩 $n$ 空间有限阿代尔点处的共轭模长 $|\sigma(\theta^\circ(x))|$ 满足界 $\exp(C_{\mathrm{vac}}(P)\,q_1^2)^n$（从而其自内积满足界 $\exp(2 C_{\mathrm{vac}}(P)\,q_1^2)^n$）。此外，在任意非分裂素数 $p \nmid q_1$ 处，由 $\theta^\circ$ 的有限 Heisenberg 平移生成的任意级 $\delta$ 标准数据的形式 Taylor 级数，均可沿某个长度 $b_p^2$ 与 $p$ 互素（$p \nmid b_p$）的紧标架单位分解拆解为多元 Theta 乘积的 $N_\delta$ 次幂（$N_\delta := \delta\bar{\delta}$，在级 $1$ 处即 $1$ 次幂）与 $\mathcal{O}_{\mathbb{C}_p}$-整系数幂级数之积，从而直接适用命题 5.1(3) 的 Schur 射流整除界。
+\item 在分数理想格 $\mathfrak{a}_0 = E\cap\alpha\widehat{\mathcal{O}}_E$ 中存在长度精确等于 $M = p_0 p_1$ 且各成员重数不小于 $6fb$ 的紧标架，其诱导线性形式在一切有限素点处皆整，并且满足\textbf{同时单位线性形式条件}：对每个素数 $p$ 及每个 $p$-进嵌入 $\iota_p : \mathbb{C} \xrightarrow{\sim} \overline{\mathbb{Q}}_p$，标架中至少存在一个成员在全体无穷素点 $\tau\in\Phi$ 上同时诱导出 $p$-进单位线性形式。
+\item 利用 $\mathcal{O}_K$-CM 椭圆曲线 $\mathcal{E} = \mathbb{C}/(\Omega_0\mathcal{O}_K)$、Chowla--\penalty50\hspace{0pt}Selberg 周期 $\Omega = \exp(-1 - c_1)\frac{2\pi}{\mathrm{rd}_E} = \exp\!\left(\gamma - \mathrm{Re}\frac{L'}{L}(1,\allowbreak \chi_K)\right)\frac{2\pi}{\mathrm{rd}_E}$（$c_1 := \mathrm{Re} G_1(1)$）及归一化根 $s_0$，可在任意秩 $n$ 的标准全正定空间上定义\textbf{整体整真空数据} $\theta^\circ$：在一切素数 $p$ 与 $p$-进嵌入 $\iota_p$ 下，它在标准格上的取值满足 $|\theta^\circ|_p \le 1$；在任意 $\sigma\in\mathrm{Aut}(\mathbb{C})$ 下，其在秩 $n$ 空间有限阿代尔点处的共轭模长 $|\sigma(\theta^\circ(x))|$ 满足界 $\exp(C_{\mathrm{vac}}(P)\,q_1^2)^n$（从而其自内积满足界 $\exp(2 C_{\mathrm{vac}}(P)\,q_1^2)^n$）。此处 $p$ 处的\textbf{级 $\delta$ 标准数据}指 $\theta^\circ$ 沿远离 $p$ 上方素点整且在 $p$ 上方落入 $\delta^{-1}\mathcal{O}_{E_w}$ 中的有限阿代尔的 Heisenberg 平移之 $\mathcal{O}_{\mathbb{C}_p}$-整线性组合。在任意非分裂素数 $p \nmid q_1$ 处，任何级 $\delta$ 标准数据的形式 Taylor 级数，均可沿某个长度 $b_p^2$ 与 $p$ 互素（$p \nmid b_p$）的紧标架单位分解拆解为多元 Theta 乘积的 $N_\delta$ 次幂（$N_\delta := \delta\bar{\delta}$，在级 $1$ 处即 $1$ 次幂）与 $\mathcal{O}_{\mathbb{C}_p}$-整系数幂级数之积，从而直接适用命题 5.1(3) 的 Schur 射流整除界。
 \item 对素数 $p$ 定义总理论赋值和
 \[ S_p := \sum_{\sigma\in\Phi} v_p(\pi_p)\sum_{e\in I_p^+}\left(\frac{\kappa(\sigma)}{p^e} - \kappa(-p^e\sigma)\right)_+. \]
-对任意满足 $\kappa(\tau)\le \ell_\tau \le \kappa(\tau) + x^{42}$ 的多重指标 $\ell = (\ell_\tau)_{\tau\in\Phi} \in \mathbb{N}^\Phi$，记 $v_{12}(\ell)$ 为\textbf{$12$ 拷贝最小 Taylor 赋值}，即 $\theta^\circ$ 的整 Heisenberg 平移的 $12$ 重乘积沿整线性方向求值时其第 $\ell$ 个 Taylor 系数所能达到的最小 $p$-进赋值。令 $n^\sharp := \lceil 6b/k \rceil$，并定义连续整数损失乘积
+对任意满足 $\kappa(\tau)\le \ell_\tau \le \kappa(\tau) + x^{42}$ 的多重指标 $\ell = (\ell_\tau)_{\tau\in\Phi} \in \mathbb{N}^\Phi$，在素数 $p$ 与嵌入 $\iota_p \mid p$ 处，记 $v_{12}(\ell)$（依赖于 $(p, \iota_p)$）为 \textbf{$12$ 拷贝最小 Taylor 赋值}，即 $12$-拷贝乘积 $\prod_{c=1}^{12}(H_c\Theta)(z_c)$ 中关于满足 $\sum_{c=1}^{12} \alpha_c = \ell$ 的多重指标之 $\prod_{c=1}^{12}[z_c^{\alpha_c}](H_c\Theta)$ 所能达到的最小 $p$-进赋值，其中 $\Theta(z) = \prod_j \theta(\ell_{u_j}(z))^{m_j}$ 由 (1) 中长度为 $M$ 的紧标架构造，而每个 $H_c$ 均为标架方向级数中的 $\mathcal{O}_{\mathbb{C}_p}$-整系数幂级数。令 $n^\sharp := \lceil 6b/k \rceil$，并定义连续整数损失乘积
 
 \[ B_\tau := \prod_{j=1}^{n^\sharp} \big((\ell_\tau - n^\sharp)_+ + j\big) \qquad (\tau \in \Phi). \]
-则对一切素数 $p$ 与一切此类 $\ell$ 成立
+则对一切素数 $p$、一切 $\iota_p \mid p$ 与一切此类 $\ell$ 成立
 
 \[ v_p(\ell!) + v_{12}(\ell) \le S_p + 2\sum_{\tau\in\Phi} v_p(B_\tau), \]
-其中 $v_p(\ell!) := \sum_{\tau \in \Phi} v_p(\ell_\tau!)$，且存在显式的整测试数据达到该局部赋值紧界。
+其中 $v_p(\ell!) := \sum_{\tau \in \Phi} v_p(\ell_\tau!)$。此外，存在与 $p$ 及 $\iota_p$ 无关的一致全局非零乘子 $t \in \mathbb{C}^\times$（对一切 $\sigma \in \mathrm{Aut}(\mathbb{C})$ 满足 $|\sigma(t)| \le \exp(fmb/k)$），使得通过 Fourier 反演，$\theta^\circ$ 模 $\mathfrak{m} = (\pi_M)$ 的整 Heisenberg 平移对所有 $p$ 与 $\iota_p$ 同时达到 $|\iota_p(s_0^{12} t^{-1}(\prod_{\tau \in \Phi}\ell_\tau!)\,c_\gamma)|_p \ge p^{-S_p}$。
 
 \end{enumerate}
 \end{proposition*}
@@ -810,30 +814,30 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \Needspace{5\baselineskip}
 \begin{proof}
 \begin{enumerate}
-\item 分圆单位幂 $\{\zeta_{q_1}^i\}_{0 \le i < q_1}$ 构成 $\mathfrak{a}_0$ 中长度为 $q_1$ 的紧标架；借助迹对偶基与二次生成元幂次可构造另一长度 $h \le b$ 且 $\gcd(h, q_1) = 1$ 的短紧标架。以不小于 $6fb$ 的非负整数重数组合两者即得长度恰好为 $M = p_0 p_1$ 的紧标架，迹配对的非退化性则在任意 $\iota_p$ 下保证存在同时在全 $\Phi$ 上诱导出 $p$-进单位线性形式的成员。
+\item 分圆单位幂 $\{\zeta_{q_1}^i\}_{0 \le i < q_1}$ 构成 $\mathfrak{a}_0$ 中长度为 $q_1$ 的紧标架；借助阿基米德共轭受多项式控制的迹对偶基与二次生成元幂次可构造另一长度 $h \le b$ 且 $\gcd(h, q_1) = 1$ 的短紧标架。以不小于 $6fb$ 的非负整数重数组合两者即得长度恰好为 $M = p_0 p_1$ 的紧标架，迹配对的非退化性则在任意 $\iota_p$ 下保证存在同时在全 $\Phi$ 上诱导出 $p$-进单位线性形式的成员。
 \item 由 Chowla--\penalty50\hspace{0pt}Selberg 公式，实周期 $\Omega^{-1}$ 与 $\mathcal{E} = \mathbb{C}/(\Omega_0\mathcal{O}_K)$ 的差理想及面积标度之比相匹配；经 $s_0$ 归一化后即得处处整、且在任意 $\sigma \in \mathrm{Aut}(\mathbb{C})$ 下于秩 $n$ 空间有限阿代尔点处满足共轭模长界 $\exp(C_{\mathrm{vac}}(P)q_1^2)^n$ 的 $\theta^\circ$。在非分裂素数 $p \nmid q_1$ 处，选取长度 $b_p^2$（$p \nmid b_p$）的 $p$-互素紧标架单位分解，即可把级 $\delta$ 标准数据的 Taylor 级数写成多元 Theta 乘积的 $N_\delta$ 次幂与整幂级数之积，直接套用命题 5.1(2)--\penalty50\hspace{0pt}(3)。
-\item 在单条 $\mathcal{O}_K$-CM 曲线上，对最小导数赋值的次可加性应用 Fekete 引理即可得到 Katz 导数整除极限，表明单变量速率 $\gamma_p$ 不可改进。在多素点情形下，由 $\mathbb{Z}_p$ 上 Lagrange 四平方和定理选取满足 $\delta_0 = 1$ 与 $\sum_{c=0}^5 \delta_c^2 = 0$ 的 $6$ 个整标量 $\delta_0,\allowbreak  \dots,\allowbreak  \delta_5 \in \mathcal{O}_{\mathbb{C}_p}$，沿耦合代换 $z_0 = \delta_0 z' + z''$、$z_c = \delta_c z'$（$1 \le c \le 5$）消去二次自耦合对首项的干扰，并利用 (1) 中长度 $M$ 的一致单位紧标架将局部测试向量整地实现。称 $(\tau, (-p^e)\tau)$ 为\textbf{近邻 $b$-素点对}，若 $\tau$ 与 $(-p^e)\tau$ 同时靠近 $\Phi_b$（从而 $\ell_\tau$ 与 $\ell_{(-p^e)\tau}$ 皆超出 $\Phi_b$ 之外的尺度）。由定理 3.1 的 Behrend 稀疏性 $\mathrm{Sparse}(s, kt, \Phi_b)$，每个 $\tau \in \Phi$ 至多参与一个此类近邻对，故碰撞指数 $e$ 唯一确定，由此引起的低阶赋值偏移至多使 $\ell_\tau$ 移动 $n^\sharp = \lceil 6b/k \rceil$，恰好被 $2 v_p(B_\tau)$（$B_\tau = \prod_{j=1}^{n^\sharp}((\ell_\tau - n^\sharp)_+ + j)$）所控制（此处偏导 $\partial_z \Xi \pmod{\pi_p}$ 用于分离出唯一存活的单耦合首项）。取 $12$ 份拷贝（前 $6$ 份拟合近邻对耦合，后 $6$ 份吸收其余未耦合方向）即完整覆盖分裂、惰性（$p > k$ 与 $p \le k$）及分歧全部情形，证得赋值紧界并构造出达到该紧界的整测试数据。
+\item 在单条 $\mathcal{O}_K$-CM 曲线上，对最小导数赋值的次可加性应用 Fekete 引理即可得到 Katz 导数整除极限，表明单变量速率 $\gamma_p^{\mathrm{Katz}}$ 不可改进。在多素点情形下，由 $\mathbb{Z}_p$ 上 Lagrange 四平方和定理选取满足 $\delta_0 = 1$ 与 $\sum_{c=0}^5 \delta_c^2 = 0$ 的 $6$ 个整标量 $\delta_0,\allowbreak  \dots,\allowbreak  \delta_5 \in \mathcal{O}_{\mathbb{C}_p}$，沿耦合代换 $z_0 = \delta_0 z' + z''$、$z_c = \delta_c z'$（$1 \le c \le 5$）消去二次自耦合对首项的干扰，并利用 (1) 中长度 $M$ 的同时单位紧标架将局部测试向量整地实现。对 $p \le k$ 且 $\chi_K(p) \neq 1$，称 $(\tau, e)$ 为\textbf{近邻对}，若 $e \in I_p^+$、$2e < l_0(s)$，且同时满足 $\tau \in \Phi_b$ 与 $(-p^e)\tau \in \Phi_b$（对 $p = d$ 不存在近邻对，故近邻对仅发生于惰性素数 $p$ 与奇数 $e$）。由定理 3.1 的 Behrend 稀疏性 $\mathrm{Sparse}(s, kt, \Phi_b)$，每个 $\tau \in \Phi$ 在近邻对中的碰撞指数 $e$ 唯一确定，始端与末端一一配对且彼此不相交；由此引起的低阶赋值偏移至多使 $\ell_\tau$ 移动 $n^\sharp = \lceil 6b/k \rceil$，恰好被 $2 v_p(B_\tau)$（$B_\tau = \prod_{j=1}^{n^\sharp}((\ell_\tau - n^\sharp)_+ + j)$）所控制（此处偏导 $\partial_z \Xi \pmod{\pi_p}$ 用于分离出唯一存活的单耦合首项）。取 $12$ 份拷贝（前 $6$ 份拟合近邻对耦合，后 $6$ 份吸收其余未耦合方向）即证出 $v_{12}(\ell)$ 的赋值界，再沿长度 $M$ 的标架作 Fourier 反演即由 $\theta^\circ$ 模 $\mathfrak{m} = (\pi_M)$ 的整 Heisenberg 平移实现该界，且带有一致全局乘子 $t = M^{12f} c_0 \prod_{\tau\in\Phi} B_\tau^2$（其中 $c_0$ 为整真空的某个非零取值，$|\sigma(t)| \le \exp(fmb/k)$）。
 \end{enumerate}
 \end{proof}
 
 \needspace{4.5\baselineskip}
 \subsection{5.2 迭代跷跷板恒等式}
-记总提升步数 $m = 2\varrho + 2$。与全正定塔链 $X_0\to X_1\to\dots\to X_m$（$\mathrm{rk} X_j = n_j = k + j(t+1)$）平行，不定塔链 $Y_0\to Y_1\to\dots\to Y_m$ 中每一级均具有正交分解 $Y_j = X_j \oplus S_j$，其中正交补 $S_j$ 的秩为 $s_j := 2\varrho + 1 - j = m - 1 - j$ 且配有反对角 Gram 矩阵（即由 $\lfloor s_j/2 \rfloor$ 个双曲平面构成，并在 $s_j$ 为奇数时直和一条范数为 $-N$ 的正交直线）；由此 $\mathrm{rk} Y_j = n_j + s_j = r + jt$、$\mathrm{rk} Y_0 = k + 2\varrho + 1 = r$，且在末端 $s_m = 0$，故 $Y_m = X_m$ 为全正定空间。
+记总提升步数 $m = 2\varrho + 2$。与全正定塔链 $X_0\to X_1\to\dots\to X_m$（$\mathrm{rk} X_j = n_j = k + j(t+1)$）平行，对每个阶段 $0 \le j \le m - 1$，不定塔链 $Y_0\to Y_1\to\dots\to Y_m$ 中的空间 $Y_j$ 均具有正交分解 $Y_j = X_j \oplus S_j$，其中正交补 $S_j$ 的秩为 $s_j := 2\varrho + 1 - j = m - 1 - j \ge 0$ 且配有反对角 Gram 矩阵（即由 $\lfloor s_j/2 \rfloor$ 个双曲平面构成，并在 $s_j$ 为奇数时直和一条范数为 $-N$ 的正交直线）；由此 $\mathrm{rk} Y_j = n_j + s_j = r + jt$、$\mathrm{rk} Y_0 = k + 2\varrho + 1 = r$，且 $s_{m-1} = 0$ 使 $Y_{m-1} = X_{m-1}$ 已为全正定空间；而在末端 $j = m$ 处，$\mathrm{rk} Y_m = r + mt = n_m - 1$，故 $Y_m \subset X_m$ 嵌入为\textbf{余维数 $1$}的全正定子空间（$X_m = Y_m \oplus E$，且 $U(Y_m) \hookrightarrow U(X_m)$ 由 $h \mapsto \mathrm{diag}(h, 1)$ 给出）。
 
-在相邻两步间，将 $\theta^\circ$ 的有限 Heisenberg 平移成对配接即可得到在整除 $\pi_N$ 素点处带极点平移的\textbf{黏合双步 Theta 核}。先沿全正定链 $X_0\to\dots\to X_m$ 逐级作用，再在末端施加\textbf{分支映射}（从顶层 $U(X_m)$-Weyl 表示到 $U(Y_m)$-Weyl 表示的正交投影）并乘以缩放因子 $\prod_{\tau\in\Phi}\mathrm{emb}_\tau(\bar{\pi}_N)^{-n_\tau}$（其中 $n_\tau$ 为链上在 $\tau$ 处的分支指数之和），由此定义由核平移有限线性组合 $\Psi$ 参数化的\textbf{全正定复合提升} $\widetilde{\Theta}_{\vartheta,\Psi}$。称 $\Psi$ 为 $m$-重扭转 $\vartheta$ 的\textbf{链数据}，若其满足：(i) 各有限素点处的平移均容许，(ii) 在不整除 $\mathrm{Nm}(\vartheta)$ 的素点处系数分母为 $1$，(iii) 在链的联合同余级下不变，且 (iv) 当 $\vartheta = 1$ 时系数绝对值之和不超过 $M^{3f m n_m^2}$。
+在相邻两步间，将 $\theta^\circ$ 的有限 Heisenberg 平移成对配接即可得到在整除 $\pi_N$ 素点处带极点平移的\textbf{黏合双步 Theta 核}。先沿全正定链 $X_0\to\dots\to X_m$ 逐级作用，再在末端包含 $Y_m \subset X_m$ 处施加\textbf{分支映射}（从顶层 $U(X_m)$-Weyl 表示到 $U(Y_m)$-Weyl 表示的固定非零 $U(Y_m)$-等变整矩阵线性映射，其 Weyl 算子范数平方至多为 $\exp(x^{70})$）并乘以缩放因子 $\prod_{\tau\in\Phi}\mathrm{emb}_\tau(\bar{\pi}_N)^{-n_\tau}$（其中 $n_\tau := |\mu(X_m)_\tau| - |\mu(Y_m)_\tau| = a\mathbf{1}_{\tau \in \Phi_a} - m\Delta/2$ 为末端限制 $X_m \to Y_m$ 在 $\tau$ 处的权分量和差），由此定义由核平移的容许有限线性组合 $\Psi$ 参数化的\textbf{全正定复合提升} $\widetilde{\Theta}_{\vartheta,\Psi}$。称 $\Psi$ 为 $m$-重扭转 $\vartheta$ 的\textbf{链数据}，若其满足：(i) 其有限平移在所有不整除 $\mathrm{Nm}(\vartheta)$ 的有限素点处皆容许，且支集包含于整除 $M\mathrm{Nm}(\vartheta)$ 的有限素点内，(ii) 在不整除 $\mathrm{Nm}(\vartheta)$ 的素点处系数分母为 $1$，(iii) 在链的联合同余级下不变，且 (iv) 当 $\vartheta = 1$ 时对一切 $\sigma \in \mathrm{Aut}(\mathbb{C})$ 均满足系数共轭模长之和 $\sum_x |\sigma(\Psi(x))| \le M^{3f m n_m^2}$。
 
 \Needspace{5\baselineskip}
 \begin{theorem*}[5.3（迭代跷跷板恒等式）]
-存在仅依赖固定实群点与线性形式、与扭转 $\vartheta$ 及源形式 $\varphi$ 均无关的非零常数 $c_{\mathrm{ss}}\in\mathbb{C}^\times$，使得对任意 $m$-重扭转 $\vartheta$ 均存在满足上述性质 (i)--\penalty50\hspace{0pt}(iv) 的链数据 $\Psi$，并且对一切分歧源形式 $\varphi\in V_X^{\mathrm{ram}}$ 恒成立
+存在仅依赖固定实群点与线性形式、与扭转 $\vartheta$ 及源形式 $\varphi$ 均无关的非零常数 $c_{\mathrm{ss}}\in\mathbb{C}^\times$，使得对任意驯顺特征 $\vartheta$（特别地对任意 $m$-重扭转）均存在满足上述性质 (i)--\penalty50\hspace{0pt}(iv) 的链数据 $\Psi$，并且对一切分歧源形式 $\varphi\in V_X^{\mathrm{ram}}$ 恒成立
 \[ \Theta_\vartheta(\mathcal{P}\varphi) = c_{\mathrm{ss}}\,\widetilde{\Theta}_{\vartheta,\Psi}(\varphi). \]
 \end{theorem*}
 
 \Needspace{5\baselineskip}
 \begin{proof}
 \begin{enumerate}
-\item \textbf{分次单模格基与同余级包含}：在分解 $N = \pi_N \bar{\pi}_N$ 处，依据正交补秩 $s_j = \mathrm{rk} S_j$ 的奇偶性，为 $S_j$ 构造显式的 $\mathbb{Z}$-分次黏合格基（当 $s_j$ 为奇数时，将末维正交基调整为 $y/\bar{\pi}_N + u z/(\pi_N\bar{\pi}_N)$ 以将范数 $-N$ 直线与双曲平面黏合；当 $s_j$ 为偶数时，对两个各向同性半空间分别乘以正交逆元）。无论奇偶，所得 Gram 矩阵在任意局部化环上均单模可逆，从而全正定群 $U(X_j)$ 的同余级子群自然嵌入 $U(Y_j)$ 的标准工作级之中。
-\item \textbf{双步零项与顶端限制}：在连续两步提升 $Y_{2i}\to Y_{2i+1}\to Y_{2i+2}$ 上，取 $\mathbb{Z}$-分次正交补 $S_{2i}$ 中的\textbf{零次子空间}（即分次度数为 $0$ 的直和项），并沿其各向同性半空间取平均；剥离实 Fock 平移后，其有限部分关于\textbf{三重 Weil 作用}（即三个酉群 $U(Y_{2i})$、$U(Y_{2i+1})$ 与 $U(Y_{2i+2})$ 在双步 Schwartz 空间上的联合 Weil 表示）等变，且恰等于全正定空间对偶上在 $\pi_N$ 处带极点的黏合双步 Theta 核。在末端 $Y_m = X_m$ 处，记 $\mathrm{res}_Y(\psi)$ 为将 $U(X_m)$ 上形式 $\psi$ 拉回至 $U(Y_m)$ 并施加分支投影所得的形式；由 $[U(Y_m)]$ 的紧性，商群积分化归为与 $\vartheta$ 无关的非零常数倍 Petersson 内积：
-\[ \int_{[U(Y_m)]} z(h)\,\psi(h)\,dh = C_m \langle z, \mathrm{res}_Y(\psi)\rangle. \]
+\item \textbf{分次单模格基与同余级包含}：在分解 $N = \pi_N \bar{\pi}_N$ 处，依据正交补秩 $s_j = \mathrm{rk} S_j$（$0 \le j \le m - 1$）的奇偶性，为 $S_j$ 构造显式的 $\mathbb{Z}$-分次黏合格基（当 $s_j$ 为奇数时，将末维正交基调整为 $y/\bar{\pi}_N + u z/(\pi_N\bar{\pi}_N)$ 以将范数 $-N$ 直线与双曲平面黏合；当 $s_j$ 为偶数时，对两个各向同性半空间分别乘以逆/\penalty50\hspace{0pt}共轭单位元 $a^{-1}$ 与 $\bar{a}$）。无论奇偶，所得 Gram 矩阵在任意局部化环上均单模可逆，从而全正定群 $U(X_j)$ 的同余级子群自然嵌入 $U(Y_j)$ 的标准工作级之中。
+\item \textbf{双步零项与顶端限制}：在连续两步提升 $Y_{2i}\to Y_{2i+1}\to Y_{2i+2}$ 上，取 $\mathbb{Z}$-分次正交补 $S_{2i}$ 中的\textbf{零次子空间}（即分次度数为 $0$ 的直和项），并沿其各向同性半空间取平均；剥离实 Fock 平移后，其有限部分关于\textbf{三重 Weil 作用}（即三个酉群 $U(Y_{2i})$、$U(Y_{2i+1})$ 与 $U(Y_{2i+2})$ 在双步 Schwartz 空间上的联合 Weil 表示）等变，且恰等于全正定空间对偶上在 $\pi_N$ 处带极点的黏合双步 Theta 核。在末端包含 $Y_m \subset X_m$（余维数 $1$）处，记 $\mathrm{res}_Y(\psi)$ 为将 $U(X_m)$ 上形式 $\psi$ 沿 $h \mapsto \mathrm{diag}(h, 1)$ 拉回至 $U(Y_m)$ 并施加分支映射所得的形式；由 $[U(Y_m)]$ 的紧性，商群积分化归为与 $\vartheta$ 无关的非零常数倍 Petersson 内积：
+\[ \int_{[U(Y_m)]} \overline{z(h)}\,\psi(\mathrm{diag}(h, 1))\,dh = C_m \langle z, \mathrm{res}_Y(\psi)\rangle. \]
 \item \textbf{逐级转置与有限代表元（切点）求和}：将每步提升 $\Theta_{\vartheta,j}$ 伴随转置为降维算子并沿塔 $Y_m \to \dots \to Y_0$ 逐层下推，底层恰好吸收定义 $\mathcal{P}$ 的 Bessel 周期。由于 $\varphi \in V_X^{\mathrm{ram}}$ 在 $\pi_N$ 处缩放平均为零，外层非紧群变量的支集仅落在有限个有界格轨道上，从而每层外积分坍缩为第 $j$ 级商群中有限陪集代表元集（\textbf{切点集}）$\Omega_j$ 上的加权和（全塔对应乘积 $\Omega_0 \times \dots \times \Omega_{m-1}$）。各代表元在远离 $\mathrm{Nm}(\vartheta)$ 处保持整性，有限覆盖重数仅整除 $\mathrm{Nm}(\vartheta)$ 的幂次，且当 $\vartheta = 1$ 时约化到主级剩余矩阵群即得 $|\Omega_j| \le M^{f n_m^2}$。
 \item \textbf{容许封装}：将局部张量对 $\Omega_0 \times \dots \times \Omega_{m-1}$ 求和即得在 $\vartheta = 1$ 处系数绝对和不超过 $(M^{f n_m^2})^{3m} = M^{3f m n_m^2}$ 的链数据 $\Psi$，再与非零实归一化因子 $c_{\mathrm{ss}}$ 匹配即证毕等式。
 \end{enumerate}
@@ -841,30 +845,39 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 
 \needspace{4.5\baselineskip}
 \subsection{5.3 缩放 Hecke 算子的初等因子与整体局部整除}
-现转向全正定复合提升 $\widetilde{\Theta}_{\vartheta,\Psi}$ 的局部 $p$-进整除性。在非分裂素数 $p < x_1$ 处，沿 $(-p^e)$ 碰撞回 $\Phi_a$ 会产生损失，其中最棘手的是\textbf{例外素数}：即满足 $\chi_K(p)=-1$、$p\not\equiv \pm 1\pmod m$ 且 $-p\bmod q_0$ 的乘法阶 $o_0(p)$ 为奇数且不超过 $\mathfrak{r} := \lceil \log_p m \rceil$ 的素数。
+现转向全正定复合提升 $\widetilde{\Theta}_{\vartheta,\Psi}$ 的局部 $p$-进整除性。首先固定第 5.3--\penalty50\hspace{0pt}5.4 节所用的局部范数与算子：
+
+\begin{itemize}
+\item \textbf{自由级、Weyl 范数与 $g^{-1}$-扭转 $\iota$-进规范}：若对一切有限阿代尔元 $g$ 皆有 $U(V)(E^+) \cap g K g^{-1} = \{1\}$，则称级子群 $K \subset U(V)(\mathbb{A}_{E^+,\mathrm{fin}})$ 为\emph{自由的}。在权为 $(\boldsymbol{\kappa}, e)$ 的 Weyl 模上，\textbf{Weyl 平方范数}定义为 $\|\xi\|_{\mathrm{Weyl}}^2 := \xi^* G \xi$（其中 $G$ 为整 Weyl Gram 矩阵）。对素数 $\ell$ 与嵌入 $\iota \mid \ell$，代数形式 $\varphi$ 的\textbf{$g^{-1}$-扭转 $\iota$-进规范}定义为 $\sup_g \|g^{-1}\cdot\iota(\varphi(g))\|_\ell$，其中 $g^{-1}$ 通过权 $(\boldsymbol{\kappa}, e)$ 的 Weyl 表示作用在 $\iota$-值上；规范 $\le 1$ 的形式构成 $\mathcal{O}_\iota$-子模 $V_X(\mathcal{O}_\iota) \subset V_X$（满足 $V_X^{\mathrm{int}} \subseteq V_X(\mathcal{O}_\iota) \cap V_X^{\mathrm{ram}}$）。
+\item \textbf{局部损失、诱导素理想、分裂 Hecke 算子与 $\mathrm{Up}$}：对任意素数 $p$，定义
+\[ \mathrm{loss}(p) := f (\log b)^2 \frac{a}{p} \cdot \begin{cases} m, & p \equiv \pm 1 \pmod m, \\ 1, & p \not\equiv \pm 1 \pmod m. \end{cases} \]
+在嵌入 $\iota \mid p$ 处，每个无穷素点 $\tau \in \Phi$ 通过 $\iota \circ \mathrm{emb}_\tau : E \hookrightarrow \mathbb{C}_p$ 诱导出 $p$ 上方的有限素理想 $\mathfrak{p}_\tau$。在 $U(X_0)(E_{\mathfrak{l}}) \cong \mathrm{GL}_k(E_{\mathfrak{l}})$ 的分裂素点 $\mathfrak{l} \mid p$ 处，对 $\mathfrak{r} := \lceil \log_p m \rceil$（$2\mathfrak{r} \le k$），记 $T_{\mathfrak{l},\mathfrak{r}}$ 为 $\mathrm{diag}(\varpi_{\mathfrak{l}} I_{\mathfrak{r}},\allowbreak  I_{k-\mathfrak{r}})$ 的双陪集 Hecke 算子。在级素数 $p = N$ 处，$\mathrm{Up}$ 表示将 $\mathrm{diag}(1,\dots,1,N)^{-1}$ 右平移与整除 $\pi_N$ 素点处模 $N$ 单位的 mirabolic 平均和相结合的局部升级算子，$L_0$ 表示 $N$ 上方共轭素点处的 $\pi_N$-扩大格，而 $\mathcal{A}' := (\mathrm{Up}^{m/2})^{-1}(\mathcal{A}^{L_0}) \subset V_X$ 表示关于 $L_0$ 呈 $\iota$-整性的源形式之原像。
+
+\end{itemize}
+在非分裂素数 $p < x_1$ 处，沿 $(-p^e)$ 碰撞回 $\Phi_a$ 会产生损失。满足 $p < x_1$ 且 $p \equiv \pm 1 \pmod m$ 的素数构成一个\textbf{稀疏}集合（其 $\sum (\log p)/p$ 贡献足够小，无需 Hecke 算子即可吸收 $\mathrm{loss}(p)$ 中的额外因子 $m$）。最棘手的是\textbf{例外素数}：即满足 $p < x_1$、$\chi_K(p)=-1$、$p\not\equiv \pm 1\pmod m$ 且 $-p\bmod q_0$ 的乘法阶 $o_0(p)$ 为奇数且不超过 $\mathfrak{r} := \lceil \log_p m \rceil$ 的素数。
 
 \Needspace{5\baselineskip}
 \begin{theorem*}[5.4（初等因子定理与级素数估值）]
 \leavevmode
 \begin{enumerate}
-\item \textbf{边 Hecke 算子初等因子}：设有限域剩余域阶 $q = P^N$（$P = p^{e_0}\ge 5$），Frobenius 圈 $\iota_s$（$s\in\mathbb{Z}/N$）作用在多字母齐次多项式上；对变量定义实亏格权重与高亏格在理想中零化的形式空间。若满足充分大域条件 $n^4\le q$ 且 $(Nk\log q/\theta)^5 P^{3r}\le n$，则边 Hecke 算子 $Y$ 保持整格 $L$ 不变，且对任意精度 $m_0$，$Y(L)+p^{m_0}L$ 在 $L$ 中的余长整除 $p^l$，其中 $l\le (3c_{\mathrm{div}}+\theta m_0)|X||I|$（$c_{\mathrm{div}} = Nn(P^{-2r} + r^2/(kP))$）。
-\item \textbf{例外素数与缩放 Hecke 算子}：非平凡例外素数构成稀疏集合。对每个例外素数 $p < x_1$，其上方存在与复共轭互斥的全标记素理想集 $\Lambda$，使得标记之外的碰撞归零；定义整缩放 Hecke 算子
-\[ Y_{\mathfrak{l}} := p^{A_{\mathfrak{l}}} T_{\mathfrak{l},\mathfrak{r}}, \qquad A_{\mathfrak{l}} := a\cdot |\{\tau\in\Phi_a : \mathfrak{p}_\tau = \mathfrak{l}\}|, \qquad Y := \prod_{\mathfrak{l}\in\Lambda} Y_{\mathfrak{l}}. \]
-令 $j_p = \lceil 2mfa/p\rceil$，则 $Y^m$ 保持整源空间 $V_X^{\mathrm{int}}$，且 $V_X^{\mathrm{int}}/(Y^m V_X^{\mathrm{int}} + p^{j_p}V_X^{\mathrm{int}})$ 的余长整除 $p^c$（$c\le \mathrm{loss}(p)\dim_{\mathbb{C}} V_X$），进而复合提升在 $Y^m V_X^{\mathrm{int}} + p^{j_p}V_X^{\mathrm{int}}$ 上获得至少 $\gamma_p - 2\mathrm{loss}(p)$ 的 $p$-进赋值增益。
+\item \textbf{边 Hecke 算子初等因子}：设 $O$ 为包含非单位素元 $p$ 及满足 $w^2 = p$ 的元素 $w \in O$ 的特征 $0$ 赋值整环。设 $q = P^{N_0}$（$P = p^{e_0}\ge 5$，$N_0 \ge 2$ 为偶数）为局部环 $W$ 的剩余域阶，并带具有交替奇偶性的剩余特征 $p$ Frobenius 圈 $\iota_s$（$s\in\mathbb{Z}/N_0\mathbb{Z}$），作用在 $k_0$ 元 $n_0$ 次多字母齐次多项式上；对变量定义实亏损权重与高亏损在理想中零化的形式空间。设 $0 < r_0$、$2r_0 \le k_0$ 与 $0 < \theta_0 \le 1$，令 $\mathcal{X}_0, H_0, \mathcal{I}_0$ 为有限指标集且 $\mathcal{I}_0 \simeq \mathrm{Exp}(N_0,\allowbreak  k_0,\allowbreak  n_0) \times H_0$，设 $A$ 为 $\mathcal{X}_0 \to \mathcal{I}_0 \to O$ 上的边 Hecke 矩阵，并设 $f_0 : (\mathcal{X}_0 \to \mathcal{I}_0 \to O) \to_O M_0$ 在定义域 $\mathcal{X}_0 \to \mathcal{I}_0 \to O$ 上满足 $H_{\mathrm{edge}} \circ f_0 = f_0 \circ A$（像格记作 $\Lambda_0 := \mathrm{range}(f_0)$）。若满足充分大域条件 $n_0^4\le q$ 且 $(N_0 k_0\log q/\theta_0)^5 P^{3r_0}\le n_0$，则边算子 $H_{\mathrm{edge}}$ 保持整格 $\Lambda_0$ 不变，且对任意精度 $m_0 \in \mathbb{N}$，$H_{\mathrm{edge}}(\Lambda_0)+p^{m_0}\Lambda_0$ 在 $\Lambda_0$ 中的余长整除 $p^{l_{\mathrm{col}}}$，其中 $l_{\mathrm{col}}\le (3c_{\mathrm{div}}+\theta_0 m_0)|\mathcal{X}_0||\mathcal{I}_0|$ 且 $c_{\mathrm{div}} = N_0 n_0(P^{-2r_0} + r_0^2/(k_0 P))$。
+\item \textbf{例外素数与缩放 Hecke 算子}：对每个例外素数 $p < x_1$，其上方存在与复共轭互斥的全标记素理想集 $\Lambda_p^{\mathrm{mk}}$，使得标记之外的碰撞归零；定义整缩放 Hecke 算子
+\[ Y_{\mathfrak{l}} := p^{A_{\mathfrak{l}}} T_{\mathfrak{l},\mathfrak{r}}, \qquad A_{\mathfrak{l}} := a\cdot |\{\tau\in\Phi_a : \mathfrak{p}_\tau = \mathfrak{l}\}|, \qquad Y := \prod_{\mathfrak{l}\in\Lambda_p^{\mathrm{mk}}} Y_{\mathfrak{l}}. \]
+令 $j_p = \lceil 2mfa/p\rceil$，则 $Y^m$ 保持 $\mathcal{O}_\iota$-整源空间 $V_X(\mathcal{O}_\iota)$，$Y^m V_X(\mathcal{O}_\iota) + p^{j_p}V_X(\mathcal{O}_\iota)$ 在 $V_X(\mathcal{O}_\iota)$ 中的余长整除 $p^c$（$c\le \mathrm{loss}(p)\dim_{\mathbb{C}} V_X$），且复合提升在 $Y^m V_X(\mathcal{O}_\iota) + p^{j_p}V_X(\mathcal{O}_\iota)$ 上获得至少 $\gamma_p - 2\mathrm{loss}(p)$ 的 $p$-进赋值增益。
 
-\item \textbf{级素数 $N$ 处估值}：在 $p=N$ 处，对一切 $\varphi\in V_X^{\mathrm{ram}}$，带 $\pi_N$ 黏合极点的双重提升链恒等于某标量（其 $N$-进绝对值 $\le N^{mfb}$）乘以作用在 $\mathrm{Up}^{m/2}\varphi$ 上的直接提升链；后者每步至多损失 $fb$ 次幂，从而使 $\mathrm{Up}^{m/2}\varphi$ 落入整形式格的子模 $\mathcal{A}'\cap V_X^{\mathrm{int}}$ 在 $V_X^{\mathrm{int}}$ 中的余长整除 $N^e$（$e\le mfb\dim_{\mathbb{C}} V_X$），且其上复合提升的 $N$-进估值损失不超过 $2mfb$。
+\item \textbf{级素数 $N$ 处估值}：在 $p=N$ 处，对一切 $\varphi\in V_X^{\mathrm{ram}}$，带 $\pi_N$ 黏合极点的双重提升链恒等于某标量（其 $N$-进绝对值 $\le N^{mfb}$）乘以作用在 $\mathrm{Up}^{m/2}\varphi$ 上的直接提升链。原像子模 $\mathcal{A}'\cap V_X(\mathcal{O}_\iota)$ 在 $V_X(\mathcal{O}_\iota)$ 中的余长整除 $N^e$（$e\le mfb\dim_{\mathbb{C}} V_X$），且对一切满足 $\gcd(N, \mathrm{Nm}(\vartheta)) = 1$ 的扭转 $\vartheta$、一切链数据 $\Psi$ 与一切 $\varphi \in \mathcal{A}' \cap V_X(\mathcal{O}_\iota) \cap V_X^{\mathrm{ram}}$（此时 $\mathrm{Up}^{m/2}\varphi \in \mathcal{A}^{L_0}$）一致成立：直接提升链作用在 $\mathrm{Up}^{m/2}\varphi$ 上每步至多损失 $fb$ 次幂（$m$ 步共 $mfb$），从而复合提升 $\widetilde{\Theta}_{\vartheta,\Psi}(\varphi)$ 的总 $N$-进估值损失不超过 $2mfb$。
 \end{enumerate}
 \end{theorem*}
 
 \Needspace{5\baselineskip}
 \begin{proof}
 \begin{enumerate}
-\item \textbf{Stepanov--\penalty50\hspace{0pt}Schur--\penalty50\hspace{0pt}Pieri 三重结构}：首先建立基于阶数权重的 Gauss 滤过，考察非零多项式在根子群 $SL_2$ 交换剪切矩阵下的像；对 $w$-进加权极小项构造单变元辅助多项式并调用有限域曲线零点计数 \textbf{Stepanov 引理}（若对一切 $x\in\mathbb{F}_q$ 均有 $X^E\mid g(X+x)$ 且 $g\in\mathbb{F}_q[X]\setminus\{0\}$，则 $Eq\le \deg g$），迫使极点阶不超过 $q$ 倍零点阶，由此严格推知极端项沿单根的亏格非正。其次，利用 Schur 代数上的 $N$ 拷贝收缩构造群平均算子 $Av$；由于 Levi 子群不变性会将行列权不等的项清零，留存单拷贝行权与亏格之差不超过 $3kc$，从而在保持对偶配对模 $w^c$ 不变的同时一次性消除所有高亏格 Levi 平移项。再次，沿线性步进算子定义交错 Pieri 锥 $\Omega$，借助递减序列交错指示行列式证明其在多字母度切片中的体积占比满足
-\[ \left(\prod_{l=0}^{k-1}\frac{q^{l+1}-1}{q-1}\right)\mathrm{vol}\big(\Omega\cap \mathrm{Slab}(k,D)\big) = \mathrm{vol}\big(\mathrm{Slab}(k,D)\big)； \]
-结合多相打包与特征 $p$ 下 Iwahori 陪集的极端项抽取，即可消去上述乘积因子，并与 Borel 旗指数界共同给出有界亏格空间的精细维数上界。最后，由配对重排将边 Hecke 算子拆解为三段矩阵乘积，两端限制行列式由维数界控制，中间依托 $Av$ 构造模 $w^c$ 近逆并应用 Nakayama 引理，即证出余长上界。
+\item \textbf{Stepanov--\penalty50\hspace{0pt}Schur--\penalty50\hspace{0pt}Pieri 三重结构}：首先建立基于阶数权重的 Gauss 滤过，考察非零多项式在根子群 $\mathrm{SL}_2(W)$ 元素 $\bigl(\begin{smallmatrix}0 & 1\\ -1 & \pm r\end{smallmatrix}\bigr)$（$r$ 遍取 $q$ 个剩余类代表元）下的像；在 $O/(w^{l+1})$ 上对 $w$-进加权极小项构造单变元辅助多项式并调用 $O/(w^{l+1})$ 上的 \textbf{Stepanov 计数引理}（若非零多项式经全部 $q$ 个在 $O/(w^{l+1})$ 中互差为单位元的平移后均被 $X^E$ 整除，则 $Eq\le \deg g$），迫使 \textbf{$q \cdot (\text{零点阶}) \le \text{极点阶}$}，由此严格推知极端项沿单根的亏损 $= (\text{零点阶} - \text{极点阶}/q)/(q - 1) \le 0$。其次，记 $N_0 = 2\ell_0$、$c_0 = k_0^2 \log_p q$ 与 $c = 5 N_0 c_0$，利用 Schur 代数上的 $N_0$ 拷贝收缩构造群平均算子 $\mathrm{Av}$；由于 Levi 子群不变性会将行列权不等的项清零，留存项满足 $|\text{单拷贝行权}/P^{\ell_0} - \text{亏损}| \le 3k_0 c$，从而一次性消除所有高亏损 Levi 平移项，同时将对偶配对模 $w^c$ 缩放为 $\langle \mathrm{Av}(h),\allowbreak  h'\rangle \equiv p^{N_0 c_0}\langle h,\allowbreak  h'\rangle \pmod{w^c}$。再次，沿线性步进算子定义交错 Pieri 锥 $\Omega_0$，借助递减序列交错指示行列式证明其在多字母度切片 $\mathrm{Slab}(k_0, D_0)$ 中的体积占比满足
+\[ \left(\prod_{j_0=0}^{k_0-1}\frac{q^{j_0+1}-1}{q-1}\right)\mathrm{vol}\big(\Omega_0\cap \mathrm{Slab}(k_0,D_0)\big) = \mathrm{vol}\big(\mathrm{Slab}(k_0,D_0)\big)； \]
+结合多相打包与特征 $p$ 下 Iwahori 陪集的极端项抽取，即可消去上述乘积因子，并与 Borel 旗指数界共同给出有界亏损空间的精细维数上界。最后，由配对重排将边 Hecke 算子拆解为三段矩阵乘积，两端限制行列式由维数界控制，中间依托 $\mathrm{Av}$ 构造模 $w^c$ 近逆（为 $p^{2N_0 c_0}$ 缩放付出 $2c_{\mathrm{div}}$ 代价）并应用 Nakayama 引理，即证出余长上界。
 
-\item 在每个 $\mathfrak{l}\in\Lambda$ 上，诱导出 $\mathfrak{l}$ 或 $\bar{\mathfrak{l}}$ 的 $\Phi_a$ 元素在 $-p^{o_0(p)}$ 乘法下形成单循环轨道，并诱导出满足充分大域条件（取 $\theta=(m^2 f)^{-1}$）的 Frobenius 圈。通过对称幂同构应用（1）并沿 $m$ 次连乘累加余长，即得 $Y^m$ 的余长界；进而借助可交换 Hecke 多项式将 $(Y^m)u$ 推送穿越 $m$ 层提升核，以缩放因子 $p^{A_{\mathfrak{l}}}$ 刚好支付邻格对角化的局部损失，再结合 $p^{j_p}V_X^{\mathrm{int}}$ 上的平凡估计合并即证。
-\item 在 $p=N$ 处，利用 Fourier 分解与提升换位律将黏合双重提升化为 $\mathrm{Up}^{m/2}$ 后的直接提升，再统计最高权 Weyl 表末尾坐标总次数（均摊至多 $fa/k$），沿 $\mathrm{Up}$ 算子迭代传递余长即得 $N^e$ 上界及 $2mfb$ 估值控制。
+\item 在每个 $\mathfrak{l}\in\Lambda_p^{\mathrm{mk}}$ 上，诱导出 $\mathfrak{l}$ 或 $\bar{\mathfrak{l}}$ 的 $\Phi_a$ 元素在 $-p^{o_0(p)}$ 乘法下形成长为 $N_{\mathrm{cyc}} \le f$ 的单循环轨道（满足 $m \le o_0(p)N_{\mathrm{cyc}}$），并诱导出满足（1）中充分大域条件（取 $\theta_0=(m^2 f)^{-1}$）的 Frobenius 圈。将 $\Phi_a$ 处权为 $(a,0,\dots,0)$ 的 $\mathrm{GL}_k$ Weyl 表示等同为把 $a$ 次单项式映入 $V_X$ 的对称幂 $\mathrm{Sym}^a$，应用（1）并沿 $m$ 次连乘累加余长，即得 $Y^m$ 在 $V_X(\mathcal{O}_\iota)$ 中的余长界；进而借助可交换 Hecke 多项式将 $(Y^m)u$ 推送穿越 $m$ 层提升核，以缩放因子 $p^{A_{\mathfrak{l}}}$ 刚好支付邻格对角化的局部损失，再结合 $p^{j_p}V_X(\mathcal{O}_\iota)$ 上的平凡估计合并即证。
+\item 在 $p=N$ 处，利用 Fourier 分解与提升换位律将黏合双重提升化为 $\mathrm{Up}^{m/2}$ 后的直接提升，再统计最高权 Weyl 表末尾坐标总次数（均摊至多 $fa/k$），沿 $\mathrm{Up}$ 算子迭代传递余长即得 $\mathcal{A}' \cap V_X(\mathcal{O}_\iota)$ 在 $V_X(\mathcal{O}_\iota)$ 中的 $N^e$ 余长上界及 $\mathcal{A}' \cap V_X(\mathcal{O}_\iota) \cap V_X^{\mathrm{ram}}$ 上的 $2mfb$ 估值控制。
 \end{enumerate}
 \end{proof}
 
@@ -876,7 +889,7 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \begin{enumerate}
 \item 若 $\ell\ne N$ 且满足 $\chi_K(\ell)=1$ 或 $\ell\ge x_1$，必有 $\mathrm{err}(\ell)=0$；
 \item 对任意有限素数集 $U$，加权和满足 $\sum_{\ell\in U}\mathrm{err}(\ell)\log\ell \le \mathcal{E} = fa\log^3 b$；
-\item 对每个素数 $\ell$ 与嵌入 $\iota\mid\ell$，存在 $\mathcal{O}_\iota$-子模 $S_\ell \subset V_X^{\mathrm{int}}\cap V_X^{\mathrm{ram}}$ 使其在 $V_X^{\mathrm{int}}\cap V_X^{\mathrm{ram}}$ 中的余长整除 $\ell^j$（$j\le \mathrm{err}(\ell)\dim_{\mathbb{C}} V_X$），且对一切 $\varphi\in S_\ell$、一切满足 $\gcd(\ell, \mathrm{Nm}(\vartheta))=1$ 的扭转 $\vartheta$ 与链数据 $\Psi$，$\widetilde{\Theta}_{\vartheta,\Psi}(\varphi)$ 在 $\ell$ 处的局部范数至多为 $\ell^{\mathrm{err}(\ell)-\gamma_\ell}$。
+\item 对每个素数 $\ell$ 与嵌入 $\iota\mid\ell$，存在 $\mathcal{O}_\iota$-子模 $S_\ell \subset V_X(\mathcal{O}_\iota)\cap V_X^{\mathrm{ram}}$ 使其在 $V_X(\mathcal{O}_\iota)\cap V_X^{\mathrm{ram}}$ 中的余长整除 $\ell^j$（$j\le \mathrm{err}(\ell)\dim_{\mathbb{C}} V_X$），且对一切 $\varphi\in S_\ell$、一切满足 $\gcd(\ell, \mathrm{Nm}(\vartheta))=1$ 的扭转 $\vartheta$ 与链数据 $\Psi$，$\widetilde{\Theta}_{\vartheta,\Psi}(\varphi)$ 在 $\ell$ 处的 $g^{-1}$-扭转 $\iota$-进规范至多为 $\ell^{\mathrm{err}(\ell)-\gamma_\ell}$。
 \end{enumerate}
 \end{theorem*}
 
@@ -884,8 +897,8 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \begin{proof}
 \begin{enumerate}
 \item 直接由 $\mathrm{err}$ 的定义即得。
-\item 对于 $\ell\ne N$ 的非分裂小素数，非例外项的碰撞均已被 $\mathrm{loss}(\ell)$ 吸收，而例外项受定理 5.4(2) 控制；按调和级数和界累加 $\sum_{\ell<x_1}\mathrm{loss}(\ell)\log\ell$ 并加上 $\ell=N$ 项 $2mfb\log N$，由尺度不等式可知总和完全落入 $\mathcal{E}=fa\log^3 b$ 之内。
-\item 在分裂素数与 $\ell\ge x_1$（$\ell\ne N$）情形下 $\gamma_\ell = \mathrm{err}(\ell) = 0$，由命题 5.2(2) 给出的整性取全子模即成立；对小非分裂素数取 $S_\ell = (Y^m V_X^{\mathrm{int}} + \ell^{j_\ell}V_X^{\mathrm{int}})\cap V_X^{\mathrm{ram}}$，由定理 5.4(2) 与命题 5.1(3) 保证；对 $\ell=N$ 取 $S_N = \mathcal{A}'\cap V_X^{\mathrm{int}}\cap V_X^{\mathrm{ram}}$，由定理 5.4(3) 保证。
+\item 对于 $\ell\ne N$ 的非分裂小素数，非例外项的碰撞均已被 $\mathrm{loss}(\ell)$ 吸收，而例外项受定理 5.4(2) 控制。令 $\ell = N$ 对应 $c = 1$、$\ell \equiv \pm 1 \pmod m$ 对应 $c = (\ell \mp 1)/m$、其余素数对应 $c = \ell$，则每个整数 $c \in [1, \lfloor x_1 \rfloor]$ 至多服务 $\{N, c, mc-1, mc+1\}$ 中的 $4$ 个素数；从而按调和级数和界累加 $\sum_{\ell<x_1}\mathrm{loss}(\ell)\log\ell$ 并加上 $\ell=N$ 项 $2mfb\log N$，由尺度不等式可知总和完全落入 $\mathcal{E}=fa\log^3 b$ 之内。
+\item 在分裂素数与 $\ell\ge x_1$（$\ell\ne N$）情形下 $\gamma_\ell = \mathrm{err}(\ell) = 0$，由命题 5.2(2) 给出的整性取全子模 $S_\ell = V_X(\mathcal{O}_\iota) \cap V_X^{\mathrm{ram}}$ 即成立；对小非分裂素数 $\ell < x_1$（$\ell \neq N$，$\chi_K(\ell) \neq 1$）分两种情形：若 $\ell$ 为\textbf{例外素数}，取 $S_\ell = (Y^m V_X(\mathcal{O}_\iota) + \ell^{j_\ell}V_X(\mathcal{O}_\iota))\cap V_X^{\mathrm{ram}}$，由定理 5.4(2) 与命题 5.1(3) 保证；若 $\ell$ 为\textbf{非例外素数}，取全子模 $S_\ell = V_X(\mathcal{O}_\iota) \cap V_X^{\mathrm{ram}}$（余长 $1 = \ell^0$），因 $m$ 倍未抵消碰撞和已由命题 5.1(3) 控制在 $\mathrm{loss}(\ell)$ 之内；对 $\ell=N$ 取 $S_N = \mathcal{A}'\cap V_X(\mathcal{O}_\iota)\cap V_X^{\mathrm{ram}}$，由定理 5.4(3) 保证。
 \end{enumerate}
 \end{proof}
 
@@ -896,9 +909,9 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \leavevmode
 \begin{enumerate}
 \item 源空间 $V_X$ 由处处 $p$-进整且在一切 $\mathrm{Aut}(\mathbb{C})$ 共轭下 Weyl 平方范数不超过 $B_0 := \exp(\mathcal{E})/4^f$ 的向量张成。对每个分裂素点 $w\mid \pi_N$ 取阶为 $N-1$ 的单位标度元 $z_w$，则 $V_X^{\mathrm{ram}} = \mathrm{im}\prod_{w\mid\pi_N}(1-z_w)$；由此借助平行四边形法则推知 $\exp(\mathcal{E})$-短的整分歧源形式张成整个 $V_X^{\mathrm{ram}}$，且记 $D_X := \dim_{\mathbb{C}} V_X$，成立 $D_X - \dim_{\mathbb{C}} V_X^{\mathrm{ram}} \le b^{-8} D_X$（并由此直接得出 $D_X \le 2\dim_{\mathbb{C}} V_X^{\mathrm{ram}}$）。
-\item 若 $\varphi\in V_X^{\mathrm{ram}}$ 在一切共轭下平方范数不超过 $e^B$，则对平凡扭转与链数据 $\Psi$，复合提升满足
-\[ \|\sigma\circ(\widetilde{\Theta}_{1,\Psi}\varphi)\|_{\mathrm{Weyl}}^2 \le \exp\!\left(B + \mathcal{M} - m\cdot\mathrm{rem} + 2\sum_{p<x_1,\,\chi_K(p)\ne 1}\gamma_p\log p + \mathcal{E}\right), \]
-且施以良投影 $|\mathsf{G}|e_0 s$ 映入 $V_Y$ 时指数至多再增加 $x^{99}$。
+\item 若 $\varphi\in V_X^{\mathrm{ram}}$ 在一切共轭 $\sigma \in \mathrm{Aut}(\mathbb{C})$ 下对任意有限阿代尔群元 $g \in U(X_0)(\mathbb{A}_{E^+,\mathrm{fin}})$ 的逐点 Weyl 平方范数不超过 $e^B$，则对平凡扭转与链数据 $\Psi$，复合提升对一切 $y \in U(Y_m)(\mathbb{A}_{E^+,\mathrm{fin}})$ 满足逐点上界
+\[ \|\sigma\circ(\widetilde{\Theta}_{1,\Psi}\varphi)(y)\|_{\mathrm{Weyl}}^2 \le \exp\!\left(B + \mathcal{M} - m\cdot\mathrm{rem} + 2\sum_{p<x_1,\,\chi_K(p)\ne 1}\gamma_p\log p + \mathcal{E}\right). \]
+此外，对 $U(Y_0)$ 上任意满足 $\|\sigma\circ(\Theta_1 z)(y)\|_{\mathrm{Weyl}}^2 \le e^B$（逐点于一切 $y \in U(Y_m)(\mathbb{A}_{E^+,\mathrm{fin}})$）的主级形式 $z$，在 $U(Y_0)$ 上施以良投影平移 $|\mathsf{G}|e_0 s$ 并对 $U(Y_m)$ 上至多 $\exp(x^{30})$ 个双陪集属类求和，即得类之和平方范数上界 $\|\Theta_1(|\mathsf{G}|e_0 s\, z)\|_\sigma^2 \le \exp(x^{99} + B)$。
 
 \end{enumerate}
 \end{proposition*}
@@ -906,30 +919,36 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \Needspace{5\baselineskip}
 \begin{proof}
 \begin{enumerate}
-\item 由于 $X_0$ 上主级自由，可用短格基与单位根求值向量将 $V_X$ 展开为双陪集 $\delta$-形式之和，从而得出 $B_0$-短张成。每个因子 $(1-z_w)$ 保持整体整性，且由 $\|u-v\|^2\le 2\|u\|^2+2\|v\|^2$ 至多将范数平方放大 $4$ 倍；跨越 $f$ 个素点共放大 $4^f$ 倍，正好将 $B_0$ 还原为 $\exp(\mathcal{E})$。另一方面，$z_w$-不动子空间对应相对指标至少 $N-1$ 的自由级，故 $\dim\ker(1-z_w)\le \frac{1}{N-1}\dim_{\mathbb{C}} V_X$；沿 $f$ 个素点累加并利用 $f/(N-1)\le b^{-8}\le 1/2$，即得 $\dim_{\mathbb{C}} V_X \le 2\dim_{\mathbb{C}} V_X^{\mathrm{ram}}$。
-\item 记单步射流对数尺寸 $s_\infty(l):=\log(l!)+l\log(M/\Omega)$、主素数均值 $s_{\mathrm{main}}:=a(\log a - \bar{\kappa}_{\log} + c_1)$（其中 $\bar{\kappa}_{\log}:=\frac{1}{f}\sum_{\tau\in\Phi}\log\kappa(\tau)$）。利用 $\log\Omega = -1 - c_1 + \log(2\pi/\mathrm{rd}_E)$ 与 Stirling 上界 $\log(a!)\le a\log a - a + 1 + \frac{1}{2}\log a$，线性项 $-a$ 与 $+a$、以及分析常数 $+a c_1$ 与 $-a c_1$ 精确抵消，给出
+\item 由于 $X_0$ 上主级自由，可用短格基与单位根求值向量将 $V_X$ 展开为双陪集 $\delta$-形式（即支集仅落在单个 $K_0$-双陪集上的向量）之和，从而得出 $B_0$-短张成。每个因子 $(1-z_w)$ 保持整体整性，且由 $\|u-v\|^2\le 2\|u\|^2+2\|v\|^2$ 至多将范数平方放大 $4$ 倍；跨越 $f$ 个素点共放大 $4^f$ 倍，正好将 $B_0$ 还原为 $\exp(\mathcal{E})$。另一方面，$z_w$-不动子空间对应相对指标至少 $N-1$ 的自由级，故 $\dim\ker(1-z_w)\le \frac{1}{N-1}D_X$；沿 $f$ 个素点累加并利用 $f/(N-1)\le b^{-8}$ 得 $D_X - \dim_{\mathbb{C}} V_X^{\mathrm{ram}} \le b^{-8} D_X$，再由 $b^{-8} \le 1/2$ 即得 $\dim_{\mathbb{C}} V_X \le 2\dim_{\mathbb{C}} V_X^{\mathrm{ram}}$。
+\item 记单步射流对数尺寸 $s_\infty(l):=\log(l!)+l\log(M/\Omega)$、主素数均值 $s_{\mathrm{main}}:=a(\log a - \bar{\kappa}_{\log} + c_1)$（其中 $\bar{\kappa}_{\log}:=\frac{1}{f}\sum_{\tau\in\Phi}\log\kappa(\tau)$，$\bar{\kappa} := \exp(\bar{\kappa}_{\log})$）。利用 $\log\Omega = -1 - c_1 + \log(2\pi/\mathrm{rd}_E)$ 与 Stirling 上界 $\log(a!)\le a\log a - a + 1 + \frac{1}{2}\log a$，线性项 $-a$ 与 $+a$、以及分析常数 $+a c_1$ 与 $-a c_1$ 精确抵消，给出
 \[ s_\infty(a) - s_{\mathrm{main}} \le a\!\left(\bar{\kappa}_{\log} + \log\frac{M\mathrm{rd}_E}{2\pi}\right) + 1 + \frac{1}{2}\log a. \]
-记 $\bar{\kappa} := \exp(\bar{\kappa}_{\log})$。同时，$X_m\to Y_m$ 限制算子中的因子 $\prod_\tau\tau(\bar{\pi}_N)^{-n_\tau}$ 在每个 $\tau\in\Phi_a$ 上贡献 $-a\log N$（整体偏移至多 $fm\Delta/2$）。结合条件 $N \ge N_- = \bar{\kappa}^m(M\mathrm{rd}_E/2\pi)^{m-1}b^{-15/2}$，主指数项 $ma\bar{\kappa}_{\log} + (m-1)a\log(M\mathrm{rd}_E/2\pi)$ 与 $-a\log N$ 对消，在每个 $\tau\in\Phi_a$ 上仅留下一份 $a\log(M\mathrm{rd}_E/2\pi) + \frac{15}{2}a\log b$（再计入 Stirling 低阶误差后至多 $32a\log b$），对全体 $\tau\in\Phi_a$ 求和即得：
+同时，$X_m\to Y_m$ 限制算子中的因子 $\prod_\tau\tau(\bar{\pi}_N)^{-n_\tau}$ 在每个 $\tau\in\Phi_a$ 上贡献 $-a\log N$（整体对数偏移 $(fm\Delta/2)\log N$ 吸收于 $\mathcal{E}$）。结合条件 $N \ge N_- = \bar{\kappa}^m(M\mathrm{rd}_E/2\pi)^{m-1}b^{-15/2}$，主指数项 $ma\bar{\kappa}_{\log} + (m-1)a\log(M\mathrm{rd}_E/2\pi)$ 与 $-a\log N$ 对消，在每个 $\tau\in\Phi_a$ 上仅留下一份 $a\log(M\mathrm{rd}_E/2\pi) + \frac{15}{2}a\log b$（再计入 Stirling 低阶误差后至多 $32a\log b$），对全体 $\tau\in\Phi_a$ 求和即得：
 
 \[ |\Phi_a|\Big(m\big(s_\infty(a)-s_{\mathrm{main}}\big) - a\log N\Big) \le 32\,f a\log b. \]
 再借助素数和恒等重排
 
 \[ \mathcal{M}-m\cdot\mathrm{rem}+2\sum_{p<x_1,\,\chi_K(p)\ne 1}\gamma_p\log p = m|\Phi_a|s_{\mathrm{main}} + mk\sum_{\tau\in\Phi} s_\infty(\kappa(\tau)), \]
-将 $m$ 步核射流增长、杨图行长和、双陪集类数界 $\exp(x^{30})^m$ 与链系数和界 $\exp(x^{60})$ 统一收入 $\mathcal{E}$ 中，即证复合提升的阿基米德界；施加良投影 $|\mathsf{G}|e_0 s$ 至多再增加 $x^{99}$。
+将 $m$ 步核射流增长、杨图行长和、双陪集类数界 $\exp(x^{30})^m$ 与链系数和界 $\exp(x^{60})$ 统一收入 $\mathcal{E}$ 中，即证 $\widetilde{\Theta}_{1,\Psi}\varphi$ 的逐点阿基米德界；对 $U(Y_0)$ 上的主级形式 $z$，下链 $\Theta_1$ 关于 $U(Y_m)$ 上的第一分块右平移呈 $\mathsf{G}$-等变性，故按 $|\sigma(e_0(t))| \le 1$ 展开 $|\mathsf{G}|e_0 s$ 至多将逐点范数乘以 $|\mathsf{G}|^2$，再对 $U(Y_m)$ 上至多 $\exp(x^{30})$ 个双陪集属类求和至多放大 $\exp(x^{30})|\mathsf{G}|^4 \le \exp(x^{99})$ 倍。
 
 \end{enumerate}
 \end{proof}
 
 \Needspace{5\baselineskip}
 \begin{proof}[定理 A 的完整闭合证明]
-由定理 5.3，$\Theta_\vartheta(\mathcal{P}_s^{(0)}\varphi) = |\mathsf{G}|e_0 s\,\widetilde{\Theta}_{\vartheta,\Psi}(\varphi)$（对所有 $\varphi\in V_X^{\mathrm{ram}}$）；两端乘以逆增益因子 $c_B = \prod_\ell \ell^{-\lfloor\gamma_\ell-\mathrm{err}(\ell)\rfloor}$ 即得
-\[ \Theta_\vartheta(\mathcal{P}_s\varphi) = c_B|\mathsf{G}|e_0 s\,\widetilde{\Theta}_{\vartheta,\Psi}(\varphi). \]
+对 $\varphi \in V_X^{\mathrm{ram}}$，记 $z := \mathcal{P}(c_{\mathrm{ss}}^{-1}\varphi)$（其位于 $U(Y_0)$ 上且具有主级 $J_M$）。由下链 $\Theta_\vartheta$ 关于 $U(Y_m)$ 第一分块右平移 $\iota_{\mathrm{blk}}$ 的 $\mathsf{G}$-等变性与定理 5.3（$\Theta_\vartheta(z) = \widetilde{\Theta}_{\vartheta,\Psi}\varphi$），成立交织恒等式
+\[
+\begin{aligned}
+\Theta_\vartheta\big(\mathcal{P}_s^{(0)}\varphi\big)(g) &= \Theta_\vartheta\big(|\mathsf{G}|e_0 s\, z\big)(g) = \sum_{t \in \mathsf{G}} |\mathsf{G}|e_0(t)\,(\Theta_\vartheta z)\big(g\cdot\iota_{\mathrm{blk}}(ts)\big) \\ &= \sum_{t \in \mathsf{G}} |\mathsf{G}|e_0(t)\,(\widetilde{\Theta}_{\vartheta,\Psi}\varphi)\big(g\cdot\iota_{\mathrm{blk}}(ts)\big),
+\end{aligned}
+\]
+两端乘以逆增益因子 $c_B = \prod_\ell \ell^{-\lfloor\gamma_\ell-\mathrm{err}(\ell)\rfloor}$ 即得 $\Theta_\vartheta(\mathcal{P}_s\varphi) = c_B\,\Theta_\vartheta(\mathcal{P}_s^{(0)}\varphi)$。
+
 \begin{enumerate}
 \item \textbf{短整张成（定理 A(1)）}：对命题 5.6(1) 所给出的张成族中任一 $\exp(\mathcal{E})$-短整分歧源形式 $\varphi$，取 $\vartheta=1$ 代入命题 5.6(2)（取 $B=\mathcal{E}$）。因 $N\ge x_1$ 保证 $\gamma_N=0$，有
 \[ \log(c_B^2) = -2\sum_{\ell}\lfloor\gamma_\ell-\mathrm{err}(\ell)\rfloor\log\ell \le -2\sum_{p<x_1,\,\chi_K(p)\ne 1}\gamma_p\log p + 2\mathcal{E} + 2b, \]
-于是增益对数和 $2\sum \gamma_p\log p$ 精确抵消，总指数至多为 $\mathcal{M}-m\cdot\mathrm{rem} + 4\mathcal{E} + 2b + x^{99} \le \mathcal{M}-m\cdot\mathrm{rem} + \mathcal{L}$。这表明 $\mathcal{P}_s\varphi$ 在一切自同构 $\sigma\in\mathrm{Aut}(\mathbb{C})$ 下平方范数均不超过 $\exp(\mathcal{M}-m\cdot\mathrm{rem}+\mathcal{L})$。
+于是增益对数和 $2\sum \gamma_p\log p$ 精确抵消；将命题 5.6(2) 后半部分应用于 $z = \mathcal{P}(c_{\mathrm{ss}}^{-1}\varphi)$（其提升 $\Theta_1(z) = \widetilde{\Theta}_{1,\Psi}\varphi$ 满足命题 5.6(2) 的逐点共轭界），即得类之和平方范数总指数至多为 $\mathcal{M}-m\cdot\mathrm{rem} + 4\mathcal{E} + 2b + x^{99} \le \mathcal{M}-m\cdot\mathrm{rem} + \mathcal{L}$。这表明在一切自同构 $\sigma\in\mathrm{Aut}(\mathbb{C})$ 下皆有 $\|\Theta_1(\mathcal{P}_s\varphi)\|_\sigma^2 \le \exp(\mathcal{M}-m\cdot\mathrm{rem}+\mathcal{L})$。
 
-\item \textbf{整性与指标界（定理 A(2)）}：对任意素数 $\ell$ 与嵌入 $\iota\mid\ell$，在定理 5.5 给出的余长子模 $S_\ell$ 上，对一切满足 $\gcd(\ell,\mathrm{Nm}(\vartheta))=1$ 的扭转 $\vartheta$，乘以 $c_B$ 带来的 $\ell$-进绝对值 $\ell^{\lfloor\gamma_\ell-\mathrm{err}(\ell)\rfloor}$ 与 $\ell^{\mathrm{err}(\ell)-\gamma_\ell}$ 相乘至多为 $1$；再经由整群代数元 $|\mathsf{G}|e_0 s$ 保持局部整性，故 $\mathcal{P}_s(S_\ell)$ 属于扭转格中的整向量。利用余长的前推与拉回性质（命题 3.2）及 $\dim_{\mathbb{C}} V_X \le 2\dim_{\mathbb{C}} V_X^{\mathrm{ram}}$（命题 5.6(1)），单个平移处的对数指标界至多为 $\dim_{\mathbb{C}}(V_X)\cdot\mathcal{E} \le 2\dim_{\mathbb{C}}(V_X^{\mathrm{ram}})\cdot\mathcal{E}$；对有限族按所属平移 $s\in S$ 分块相加，总指标至多 $|S|\dim_{\mathbb{C}}(V_X^{\mathrm{ram}})\cdot 2\mathcal{E}$。
+\item \textbf{整性与指标界（定理 A(2)）}：固定素数 $\ell$ 与嵌入 $\iota\mid\ell$，并注意到 $V_X^{\mathrm{int}} \subseteq V_X(\mathcal{O}_\iota) \cap V_X^{\mathrm{ram}}$。在定理 5.5 给出的余长子模 $S_\ell \subset V_X(\mathcal{O}_\iota) \cap V_X^{\mathrm{ram}}$ 上，对一切满足 $\gcd(\ell,\mathrm{Nm}(\vartheta))=1$ 的扭转 $\vartheta$，乘以 $c_B$ 带来的 $\ell$-进绝对值 $\ell^{\lfloor\gamma_\ell-\mathrm{err}(\ell)\rfloor}$ 与 $\ell^{\mathrm{err}(\ell)-\gamma_\ell}$ 相乘至多为 $1$；再因交织恒等式中的系数 $|\mathsf{G}|e_0(t)$ 为代数整数且 $g^{-1}$-扭转 $\iota$-进规范在整第一分块右平移 $\iota_{\mathrm{blk}}(ts)$ 下不变，故 $\mathcal{P}_s(S_\ell)$ 落入扭转格中的 $\iota$-整向量。利用余长的前推与拉回性质（命题 3.2）、包含关系 $V_X^{\mathrm{int}} \subseteq V_X(\mathcal{O}_\iota) \cap V_X^{\mathrm{ram}}$ 以及 $\dim_{\mathbb{C}} V_X \le 2\dim_{\mathbb{C}} V_X^{\mathrm{ram}}$（命题 5.6(1)），单个平移处的对数指标界至多为 $\dim_{\mathbb{C}}(V_X)\cdot\mathcal{E} \le 2\dim_{\mathbb{C}}(V_X^{\mathrm{ram}})\cdot\mathcal{E}$；对有限族按所属平移 $s\in S$ 分块相加，总指标至多 $|S|\dim_{\mathbb{C}}(V_X^{\mathrm{ram}})\cdot 2\mathcal{E}$。
 \end{enumerate}
 \end{proof}
 
@@ -948,8 +967,8 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \Needspace{5\baselineskip}
 \begin{proof}
 \begin{enumerate}
-\item 记 $G^M$ 为在 $M$ 上方选定主级素点集 $\mathcal{S}_M$ 处取 $1$ 的限制阿代尔酉群。由远离 $\mathcal{S}_M$ 的分裂素点双陪集生成的球面 Hecke 代数在所有符号差空间 $V$ 上同步作用，并与集中于 $\mathcal{S}_M$ 的 $\mathbb{C}[\mathsf{G}]$ 作用及中心幂等元 $e_0 = \sum_c e_c$ 完全交换。
-\item 对每个良族 $c$，其在 $p_0,p_1$ 上方各至少有一个分裂素点 $x$ 指派了本原不可约多项式 $c_x$，相应的 Green 中心幂等元给出 $GL_r(\mathbb{F}_x)$ 上的尖点特征，从而整体试验函数在分裂素点 $x$ 处超尖点。因为无穷素点权间隔 $\Delta = 2r^8$ 满足大谱隙阈值，调用 Arthur--\penalty50\hspace{0pt}Selberg 简单迹比较公式（仅余椭圆轨道与与符号差无关的离散系列稳定特征和），对一切跨空间 Hecke 算子 $T$ 得出
+\item 记 $G^M$ 为在 $M$ 上方选定主级素点集 $W_M$ 处取 $1$ 的限制阿代尔酉群。由远离 $W_M$ 的分裂素点双陪集生成的球面 Hecke 代数在所有符号差空间 $V$ 上同步作用，并与集中于 $W_M$ 的 $\mathbb{C}[\mathsf{G}]$ 作用及良形式中心幂等元 $e_0 = \sum_c e_c$ 完全交换。
+\item 对每个良族 $c$，其在 $p_0,p_1$ 上方各至少有一个分裂素点 $x$ 指派了本原不可约多项式 $c_x$，相应的 Green 中心幂等元给出 $\mathrm{GL}_r(\mathbb{F}_x)$ 上的尖点特征，从而整体试验函数在分裂素点 $x$ 处超尖点。因为无穷素点权间隔 $\Delta = 2r^8$ 满足大谱隙阈值，调用 Arthur--\penalty50\hspace{0pt}Selberg 简单迹比较公式（仅余椭圆轨道与与符号差无关的离散系列稳定特征和），对一切跨空间 Hecke 算子 $T$ 得出
 \[ \mathrm{Tr}\!\big(T\mid V_{\mathrm{good}}(Y_0)\big) = \sum_{c}\mathrm{Tr}\!\big(\rho_{Y_0}(T e_c)\big) = \sum_{c}\mathrm{Tr}\!\big(\rho_{W_m}(T e_c)\big) = \mathrm{Tr}\!\big(T\mid V_{\mathrm{good}}(W_m)\big). \]
 \item 由牛顿恒等式，两空间上任意 Hecke 算子与 Rallis 内积算子均具有完全相同的特征多项式与行列式；再用跨空间 Lagrange 插值算子投影至各个联合特征系统 $q$，即证 $Y_0$ 与 $W_m$ 的良形式空间重数逐一相等，从而 $d_T = \dim_{\mathbb{C}} V_{\mathrm{good}}(W_m) \le \dim_{\mathbb{C}} V_{\mathrm{prin}}(W_m)$。
 \item 在全正定紧群 $U(W_m)$ 上，因主级 $J_M$ 的素因子 $p_0,p_1 \ge b^{10}$ 远超 $E$ 中单位根阶数 $q_1$，所有双陪集稳定子群均为平凡群（自由级），故 $\dim_{\mathbb{C}} V_{\mathrm{prin}}(W_m)$ 精确等于类数 $[K_0:J_M]\cdot\mathrm{mass}_r = |\mathsf{G}|\cdot\mathrm{mass}_r$ 乘以无穷素点 Weyl 维数之积 $\mathrm{deg}$。
@@ -958,26 +977,26 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 
 \needspace{4.5\baselineskip}
 \subsection{6.2 大谱隙离散系列与截断 Bessel 填充系统}
-在不定实酉群 $G_1 = U(k+\varrho,\varrho+1)$ 上，为构造有理 Poincaré 级数所需的截断实核，必须在大谱隙下保证其矩阵系数同时满足周期非零下界与尾部衰减。
+在不定实酉群 $G_1 = U(k+\varrho,\varrho+1)$（总秩 $d_0 := k + 2\varrho + 1 = r$）上，为构造有理 Poincaré 级数所需的截断实核，必须在大谱隙下保证其矩阵系数同时满足周期非零下界与尾部衰减。
 
 \Needspace{5\baselineskip}
-\begin{proposition*}[6.2（Laplace 周期估计、截断 Bessel 核与 Sobolev 配对填充）]
-设倍化 Harish-Chandra 参量具有大谱隙 $\Delta = 2r^8$（$h = r^7$）。
+\begin{proposition*}[6.2（Laplace 周期估计、截断 Bessel 核与截断 Bessel 系统）]
+设 $d_1 := r$（$G_1$ 的秩），$d_2 := k$（$U(X_0)$ 的秩），并记 $N_{\mathrm{dim}} := (d_1 + d_2)^2 = (r + k)^2$。设倍化 Harish-Chandra 参量 $l = 2\lambda$ 的分量满足 $|l_i| \le L$ 及大谱隙条件 $500 r^3 + r^7$（其中 $r^7 \ge 10^{30}(N_{\mathrm{dim}}\log\beta)^3$）。记 $\mu := \lambda + \rho - 2\rho_c$ 为最低 $K$-型权，对任意实权向量 $w$ 与阈值 $t_0 \in \mathbb{Z}$，记 $P_{t_0}$ 为向指标集 $\{i : w_i \ge t_0\}$ 上的对角正交投影，并记 $Q_w(X) := \sum_{t_0 \in \mathbb{Z}}\|[P_{t_0},\allowbreak  X]\|_F^2$ 为权隙二次型。
 \begin{enumerate}
-\item Flensted-Jensen 最低 $K$-型矩阵系数 $c_l(g)$ 沿非紧块 $g_{\mathrm{nc}}$ 满足衰减 $\|c_l(g)\|\le (1+\|g_{\mathrm{nc}}\|_F^2)^{-h/4}$；在单位元小邻域经约化指数映射 $\hat{g}$ 与紧群平均展开为权隙高斯型 $Q_w(X) = \sum_{t\in\mathbb{Z}}\|[P_t,X]\|_F^2$ 的误差得到控制后，存在实数 $\rho_0\in[0,1]$ 使
-\[ \left\|\frac{c_l(g)}{\exp(\mathrm{Tr}(\mu\log g))} - \rho_0\right\| \le \frac{\rho_0}{10} + e^{-100T}. \]
-\item 借助对立实节点交错二次型构造位置稳定子群 $R$（用以消去一阶虚相位梯度），积分核 $\theta(s)$ 满足锥面不等式 $\|\theta(s)\|\le 2\mathrm{Re}\theta(s) + 6\beta^{-50N}G(s)$，再经大小球覆盖得 Laplace 周期积分下界
-\[ \nu(B_{\mathrm{big}})\le \beta^{20(\dim n+\dim m)^2}\left\|\int_R \theta(s)\,d\nu(s)\right\|. \]
-\item 记 $n := \varrho + 1$。在每个无穷素点 $v\in\Phi$ 上均存在由位置群平均算子诱导的 $L^2(\mathfrak{U}\backslash G_1)$ 正交归一 Bessel 向量系统 $W$；将其乘以半径 $R_{\mathrm{cut}} = b^{6n+2}$ 处的连续分段线性截断函数 $\max(0,\min(1,2-2t/R_{\mathrm{cut}}))$ 后所得截断系统 $W_\flat$，在每个素点处的尾部 $L^2$ 误差至多为 $b^{-r^3 f}\sqrt{|I|}$（并在全局二阶矩中引致不超过 $b^{-40}\mathcal{D}_{\mathrm{id}}$ 的截断损耗），且满足 Schur 卷积 $L^2$ 界与开胞腔 $\mathfrak{g}(Z) = |\det Z|^2 - N^2|D_\varrho(Z)|^2 > 0$ 上 Gram 截面的 Sobolev 迹不等式，保证截断配对核具备紧支集且其 Hilbert--\penalty50\hspace{0pt}Schmidt 积分范数受控。
+\item Flensted-Jensen 最低 $K$-型矩阵系数 $c_l(g)$ 沿非紧块 $g_{\mathrm{nc}}$ 满足衰减 $\|c_l(g)\|\le (1+\|g_{\mathrm{nc}}\|_F^2)^{-r^7/4}$；进一步，对任意 $\delta > 0$ 与满足 $\delta T_0 \le 10^{-12}$ 的 $T_0 \ge \max(1, d_0^2, d_0^2\log(d_0 + L + 1))$，只要 $\|g - 1\|_F \le \delta$，经约化指数映射 $\hat{g} := \exp(-u)\exp(\log g)\exp(-v)$（其中 $\exp(-u), \exp(-v)$ 为分块对角三角因子）与紧群平均展开后，存在实数 $\rho_0\in[0,1]$ 使
+\[ \left\|\frac{c_l(g)}{\exp(\mathrm{Tr}(\mu\log g))} - \rho_0\right\| \le \frac{\rho_0}{10} + e^{-100 T_0}. \]
+\item 设 $\beta \ge \max(10^{12}, d_1 + d_2 + L)$，并设 $R_{\mathrm{loc}}$ 为配备右不变测度 $\mu_R$ 及群同态 $j = (j_1,\allowbreak  j_2) : R_{\mathrm{loc}} \to U(\varepsilon_1) \times U(\varepsilon_2)$（映入秩 $d_1, d_2$ 酉群）的定位稳定子群，其利用对立实节点交错二次型构造（用以消去一阶虚相位梯度）。在 $R_{\mathrm{loc}}$ 上记 $G(s) := (2/\|j_1(s) \oplus j_2(s)\|)^{9 N_{\mathrm{dim}}}$ 与 $B_{\mathrm{big}} := \{s \in R_{\mathrm{loc}} : \|j_1(s)\| \le \beta + 1,\allowbreak \; \|j_2(s)\| \le \beta + 1\}$，则 Laplace 被积核 $\theta(s)$ 满足锥面不等式 $\|\theta(s)\|\le 2\mathrm{Re}\theta(s) + 6\beta^{-50 N_{\mathrm{dim}}}G(s)$，再经大小球覆盖得 Laplace 周期积分下界
+\[ \mu_R(B_{\mathrm{big}})\le \beta^{20(d_1+d_2)^2}\left\|\int_{R_{\mathrm{loc}}} \theta(s)\,d\mu_R(s)\right\|. \]
+\item 记 $n := \varrho + 1$。在每个无穷素点 $v\in\Phi$ 上均存在由定位群平均算子诱导的 $L^2(\mathfrak{U}\backslash G_1; \mathbb{C}^I)$ 正交归一 Bessel 向量系统 $W$（其中 $I$ 为有限维取值空间 $\mathbb{C}^I$ 的正交归一 Schur 矩阵基指标集）。定义相对 Bessel 子群 $S_{\mathrm{Bes}} = \mathfrak{U}H$ 的 Bessel 长度 $\ell_{\mathrm{Bes}}(y) := \inf_{s \in S_{\mathrm{Bes}}}(\|sy\| + 1)$。将 $W$ 乘以半径 $R_{\mathrm{cut}} = b^{6n+2}$ 处的连续分段线性截断函数 $\max(0,\allowbreak \min(1,\allowbreak 2-2\ell_{\mathrm{Bes}}(y)/R_{\mathrm{cut}}))$ 后所得截断系统 $W_\flat$，在每个素点处的尾部 $L^2$ 误差至多为 $b^{-r^3 f}\sqrt{|I|}$（并在第 6.3 节全局二阶矩中引致不超过 $b^{-40}\mathcal{D}_{\mathrm{id}}$ 的截断损耗），且满足 Schur 卷积 $L^2$ 界与开胞腔 $\mathfrak{g}_{\mathbb{R}}(Z) := |\det Z|^2 - |D_\varrho(Z)|^2 > 0$（$D_\varrho(Z)$ 为 $Z$ 的 $\varrho\times\varrho$ 顺序主子式）上 Gram 截面的 Sobolev 迹不等式，保证截断配对核具备紧支集且其 Hilbert--\penalty50\hspace{0pt}Schmidt 积分范数受控。
 \end{enumerate}
 \end{proposition*}
 
 \Needspace{5\baselineskip}
 \begin{proof}
 \begin{enumerate}
-\item 由酉等式 $g\,\mathrm{diag}(\varepsilon)\,g^H = \mathrm{diag}(\varepsilon)$ 直接导出 $2\mathrm{Re}(g-1)_{ii} = 2\sum_j \|(g_{\mathrm{nc}})_{ij}\|^2 - \sum_j \|(g-1)_{ij}\|^2$，再经极分解与陡峭权传递即得非紧幂次衰减。在极大紧群 $K$ 上利用 Schur 补可得权主子式乘积满足 $|\text{乘积}|^2 \le \exp(-\frac{1}{2}Q_w(k))$；而在单位元邻域内对 $\det(1+P(e^X-1)P)$ 作 Cauchy 二阶展开并用紧致对角微调抵消双曲实扰动后，余下比值 $\rho_0$ 便稳稳落入 $[0,1]$。
-\item 令对立节点多项式插值向量配以交错符号二次型构成不动旗，使线性相位互相抵消；于半径 $(200\beta^5)^{-1}$ 小球上成立 $\|\theta(s)\|\ge 1/4$ 而大球覆盖数至多 $\beta^{16N}$，负端尾积由 $\beta^{-50N}G(s)$ 吸收，从而得出周期下界。
-\item 因 $R$ 上的不可约表示酉共轭于标准 Schur 表示，Schur 引理确保积分核自卷积比例于恒等算子，归一化后即得 $L^2(\mathfrak{U}\backslash G_1)$ 正交归一性；结合长度下界与（1）中的非紧衰减控制 $R_{\mathrm{cut}}=b^{6n+2}$ 外尾部，再利用光滑立方体均值引理与左/\penalty50\hspace{0pt}右正则微分等价的 Schur 卷积性质将开胞腔点值转化为导数 $L^2$ 积分，即得全部填充数据。
+\item 由酉等式 $g\,\mathrm{diag}(\varepsilon)\,g^H = \mathrm{diag}(\varepsilon)$ 直接导出 $2\mathrm{Re}(g-1)_{ii} = 2\sum_j \|(g_{\mathrm{nc}})_{ij}\|^2 - \sum_j \|(g-1)_{ij}\|^2$，再经极分解与 $500 r^3 + r^7$ 谱隙传递即得非紧幂次衰减。在极大紧群 $K$ 上利用 Schur 补可得权主子式乘积满足 $|\prod_{t_0}\det_{P_{t_0}}(k)|^2 \le \exp(-\frac{1}{2}Q_w(k))$。在单位元小邻域内，Flensted-Jensen 积分的分块对角三角（幂幺）不变性将 $g = \exp(Z)$ 替换为 $\hat{g} = \exp(-u)\exp(Z)\exp(-v)$；借助指数级数、矩阵对数积分与 Schwarz 引理将 $\log\det(1 + P(e^{A_1}e^{A_2}e^{A_3}-1))$ 展开至二阶，对各权投影相乘并在 $K$ 上平均，即分离出高斯因子 $\rho_0 = \exp(-\frac{1}{4}Q_{-\lambda^\rho}(\log g)) \in (0,\allowbreak  1]$（因 $Q_{-\lambda^\rho} \ge 0$）。
+\item 令对立节点多项式插值向量配以交错符号二次型构成不动旗，使线性相位互相抵消；于半径 $(200\beta^5)^{-1}$ 小球上成立 $\|\theta(s)\|\ge 1/4$ 而大球 $B_{\mathrm{big}}$ 的覆盖数至多 $\beta^{16 N_{\mathrm{dim}}}$，负端尾积由 $\beta^{-50 N_{\mathrm{dim}}}G(s)$ 吸收，从而得出周期下界。
+\item 因 $R_{\mathrm{loc}}$ 上的不可约表示酉共轭于酉 Schur 矩阵表示，Schur 引理确保积分核自卷积比例于恒等算子，归一化后即得 $L^2(\mathfrak{U}\backslash G_1; \mathbb{C}^I)$ 正交归一性；结合长度下界与（1）中的非紧衰减控制 $R_{\mathrm{cut}}=b^{6n+2}$ 外尾部，再利用光滑立方体均值引理与左/\penalty50\hspace{0pt}右不变微分算子的 Schur 卷积性质将开胞腔点值转化为导数 $L^2$ 积分，即得截断 Bessel 核的全部估计。
 \end{enumerate}
 \end{proof}
 
@@ -985,13 +1004,13 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \subsection{6.3 Petersson 展开、轨道攀升与余项压制}
 \Needspace{5\baselineskip}
 \begin{theorem*}[6.3（Petersson 正交展开与 Bruhat/\penalty50\hspace{0pt}Bessel 轨道攀升分类）]
-令 $P := (\mathrm{vol}(J_M)\nu)^{-1/2}\mathcal{P} : V_X \to V_Y$（$\nu$ 为有理幺幂商群的统一余体积）。对任意平移 $s\in\mathsf{G}$，成立振幅块二阶矩恒等式
+令 $P := (\mathrm{vol}(J_M)\nu)^{-1/2}\mathcal{P} : V_X \to V_Y$（$\nu$ 为有理幺幂商群的统一余体积）。记 $\mathcal{C}$ 为 $U(X_0)$ 上级 $J_M$ 的有限双陪集类集合，$\Gamma(c, s, c')$（$c, c' \in \mathcal{C}$）为在平移 $s \in \mathsf{G}$ 下连接类 $c$ 与 $c'$ 的有理陪集代表元，$\beta_c$ 为类截断权函数，并记 $W(y)_i$（$i \in I_{\mathrm{Bes}} := I$）为 $G_\infty := \prod_{v \in \Phi} G_{1,v}$ 上正交归一 Bessel 系统的坐标分量。对任意平移 $s\in\mathsf{G}$，成立振幅块二阶矩恒等式
 \[ \|P^* s P\|_{\mathrm{HS}}^2 = \frac{1}{\nu^2}\sum_{c,c'\in\mathcal{C}}\left\|\sum_{\gamma\in\Gamma(c,s,c')} A_\gamma\right\|_F^2, \qquad A_\gamma(i,j) := \int_{G_\infty}\beta_c(y)\beta_{c'}(\gamma^{-1}y)W(y)_i\overline{W(\gamma^{-1}y)_j}\,dy. \]
-按有理元 $\gamma$ 作用在双曲--\penalty50\hspace{0pt}正交标架 $(e_1,\dots,e_\varrho,z_N)$ 上的内积矩阵 $Z(\gamma)$ 及判别式 $\mathfrak{g}(\gamma) := |\delta_n|^2 - N^2|\delta_{n-1}|^2$，所有满足特征相容性（非相容块的振幅和自动为零）的项依胞腔秩 $j$ 彻底分类：
+记 $z_N$ 为范数 $-N$ 的正交标架向量，$z^+$ 为范数 $+N$ 的辅助向量。按有理元 $\gamma$ 作用在双曲--\penalty50\hspace{0pt}正交标架 $(e_1,\dots,e_\varrho,z_N)$ 上的内积矩阵 $Z(\gamma)$（顺序主子式为 $\delta_1, \dots, \delta_n$）及判别式 $\mathfrak{g}(\gamma) := |\delta_n|^2 - N^2|\delta_{n-1}|^2$（将 $z_N$ 缩放为单位负范数后在各无穷素点 $v$ 处即给出 $\mathfrak{g}_{\mathbb{R}}(Z_v)$），所有满足特征相容性（非相容块的振幅和自动为零）的项依胞腔秩 $j \in \{0, \dots, n\}$ 彻底分类：
 
 \begin{enumerate}
-\item 若 $\mathfrak{g}(\gamma)\ne 0$，则必有 $\delta_1,\dots,\delta_{n-1}\ne 0$ 且 $\gamma$ 具满胞腔秩 $j=n=\varrho+1$（\textbf{开胞腔项}），并诱导正定链结等距子模 $\mathrm{link}(\gamma)\subset (X_0\perp E z^+)^{\oplus 2}$；
-\item 若 $\mathfrak{g}(\gamma)=0$，则由最高层向下降落至唯一临界秩 $j = n - 1 - \mathrm{rk}(A\cap\gamma A)\le \varrho$；特别地，当 $j=0$ 时，$\gamma$ 落入有理 Bessel 子群的标量陪集 $\zeta\cdot S_{\mathrm{Bes}}$（$\zeta\in\mu(E)$），其总振幅精确给出源空间上的酉表示算子 $r_\psi(s)$。
+\item 若 $\mathfrak{g}(\gamma)\ne 0$，则 $\mathfrak{g}(\gamma)$ 全正，必有 $\delta_n = \det Z(\gamma)\ne 0$ 且 $\gamma$ 具满胞腔秩 $j=n=\varrho+1$（\textbf{开胞腔项}），并诱导子空间 $\mathrm{link}(\gamma)\subset (X_0\perp E z_N)^{\oplus 2}$，该子空间经交换两个 $z_N$-坐标并将 $z_N$ 替换为（范数为 $+N$ 的）$z^+$ 后，恰为正定空间 $X_0\perp E z^+$ 上某个等距 $\Upsilon_\gamma$ 的图像；
+\item 若 $\mathfrak{g}(\gamma)=0$，记 $A := \mathrm{span}_E(e_1, \dots, e_\varrho, z_N)$ 与 $A_{\le j} := \mathrm{span}_E(e_1, \dots, e_j)$，则由最高层向下降落至唯一临界秩 $j = n - 1 - \mathrm{rk}(A\cap\gamma A)\le \varrho$；特别地，当 $j=0$ 时，$\gamma$ 落入 Bessel 子群 $S_{\mathrm{Bes}} = \mathfrak{U}H$ 的标量陪集 $\zeta\cdot S_{\mathrm{Bes}}$（$\zeta\in\mu(E)$），其中 $\zeta = 1$ 的项（$\gamma \in S_{\mathrm{Bes}}$，支集落在 $s \in \bar{R}_0$ 上）合成源空间上的酉算子 $r_\psi(s)$，其余 $\zeta \neq 1$ 的标量陪集则单独控制。
 \end{enumerate}
 \end{theorem*}
 
@@ -999,58 +1018,55 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \begin{proof}
 \begin{enumerate}
 \item 将 $V_X$ 等距同构于 $\ell^2(\mathcal{C}\times I_{\mathrm{Bes}})$，并将 $\mathcal{P}$ 写为截断 Bessel 核的 Poincaré 级数。利用有理幺幂商群按类的分解将一重无穷求和与商空间积分合并，直接得到 Petersson 展开的振幅和公式。
-\item 在分类时，若 $\mathfrak{g}(\gamma)=0$ 且特征相容，正交补保积性在双曲顶层给出公共单位模长特征对 $(\zeta,1)$，顺特征相容链向下递归至严格直和分解 $A = A_{\le j}\oplus (A\cap\gamma A)$ 处止步；当 $j=0$ 时整个全各向同性旗稳定，特征乘子迫入 $\mu(E)$ 并由其和集合成酉表示 $r_\psi(s)$。
+\item 在分类时，若 $\mathfrak{g}(\gamma)=0$ 且特征相容，正交补保积性在双曲顶层给出公共单位模长特征对 $(\zeta,1)$，顺特征相容链向下递归至严格直和分解 $A = A_{\le j}\oplus (A\cap\gamma A)$ 处止步；当 $j=0$ 时整个全各向同性旗稳定，特征乘子迫入 $\mu(E)$，其中 $\zeta = 1$ 的项合成酉表示 $r_\psi(s)$，而 $\zeta \neq 1$ 的标量陪集至多贡献 $M^f |\bar{R}_0|$ 个陪集。
 \end{enumerate}
 \end{proof}
 
-记剔除标量 Bessel 核心后的一切剩余项集合为 $\Gamma^*$，以截断核 $W_\flat$ 替代 $W$ 带来的全局二阶矩截断损耗至多为 $b^{-40}\mathcal{D}_{\mathrm{id}}$（其中 $\bar{R}_0$ 为离散系列 Bessel 子群 $R_0$ 在 $\mathsf{G}$ 中的像，$\mathcal{D}_{\mathrm{id}} := |\bar{R}_0| D_X$，$\mathcal{D}_{\mathrm{main}} := D_X^2/(\mathrm{deg}\cdot\mathrm{mass}_r)$）。
+记剔除标量 Bessel 核心后的一切剩余项集合为 $\Gamma^*$，以截断核 $W_\flat$ 替代 $W$ 带来的全局二阶矩截断损耗至多为 $b^{-40}\mathcal{D}_{\mathrm{id}}$（其中 $\bar{R}_0$ 为 Bessel 子群 $R_0 = S_{\mathrm{Bes}}$ 在 $\mathsf{G}$ 中的像，$\mathcal{D}_{\mathrm{id}} := |\bar{R}_0| D_X$，$\mathcal{D}_{\mathrm{main}} := D_X^2/(\mathrm{deg}\cdot\mathrm{mass}_r)$）。
 
 \Needspace{5\baselineskip}
 \begin{proposition*}[6.4（非开胞腔退化余项的 Siegel 引理压制）]
 记非零判别式同链结纤维的开胞腔二阶矩为 $\mathcal{M}_2^{\mathrm{link}}(\Omega)$。
 \begin{enumerate}
 \item 对任意平移子集 $\Omega\subseteq\mathsf{G}$，截断余项集 $\Gamma^*$ 的二阶矩至多为 $\mathcal{M}_2^{\mathrm{link}}(\Omega)/\nu^2 + b^{-kf}\mathcal{D}_{\mathrm{id}}$；
-\item 若 $\Omega$ 上每个 $s$ 的标架相遇范数（在 $M$ 上方所有发生标架正交交会的素点绝对范数之积）满足 $\nu_{\mathrm{meet}}(s) \ge z > 0$，则 $\mathcal{M}_2^{\mathrm{link}}(\Omega) \le (b^{2f}/z)^k \mathcal{D}_{\mathrm{main}}\nu^2$。
+\item 若 $\Omega$ 上每个 $s$ 的标架相遇范数（在 $M$ 上方所有选定素点 $W_M$ 及其复共轭素点中，模其使得标架与其在 $s$ 下像的张成空间具有非平凡交的素点绝对范数之积）满足 $\nu_{\mathrm{meet}}(s) \ge z$（对某个 $z \in \mathbb{Z}_{>0}$），则 $\mathcal{M}_2^{\mathrm{link}}(\Omega) \le (b^{2f}/z)^k \mathcal{D}_{\mathrm{main}}\nu^2$。
 \end{enumerate}
 \end{proposition*}
 
 \Needspace{5\baselineskip}
 \begin{proof}
 \begin{enumerate}
-\item 每个近邻双边轨道可由其标架对应的像矩阵唯一选取代表元，借 Schur 检验与命题 6.2(3) 的开胞腔（或低秩退化主子式）积分界将单轨道平方根贡献控于 $\tau^2 (D_j/(n_p G^k))^{1/2}$。
-\item 若同一块内存在共享标架项，利用第 $j$ 主子式构造全各向同性分量为零且满足 $5\sum |\mathrm{emb}_v(y_{X_0,i})|^2\le 1$ 的极短共享向量；与类列格的 $1$-分离性冲突迫使同块近邻项之差落入低维公共子空间。在数域 $E$ 上建立定量 Bombieri--\penalty50\hspace{0pt}Vaaler Siegel 引理与高维球堆积 zeta 界：
-\[ \left(\prod_{i=1}^s \|X_i\|\right)^{2f} \le (8fs\,\mathrm{rd}_E)^{fs} d(T), \qquad \sum_{\mathrm{codim}\,T=s} d(T)^{-(k+1)} \le (200 f k\,\mathrm{rd}_E)^{f(k+1)s}. \]
-\item 对同块内任意一对近邻项 $(\gamma,\gamma')$，提取公共链结余秩 $i$ 处由同余强加的 $(2/M)^{2if}$ 因子与同链结相遇范数因子，分别导出判别式平方增益
-\[ d^2 \le \left(\frac{2}{M}\right)^{2if} G_j G_{j'}, \qquad d^2 \le \nu_{\mathrm{meet}}(s)^{-2} G_j G_{j'} \]
-（并由此锁定 $i\le n^3$）。按链结纤维展开平方和，一切异纤维交叉项与 $\mathfrak{g}=0$ 低秩项借助上述因子使 $G_j^{k/2}G_{j'}^{k/2}$ 被抵消并额外赚得至少 $b^{-kf}$ 衰减；而在高相遇范数集上直接以 $\nu_{\mathrm{meet}}(s)^{-2}$ 吸收同余级规格即得（2）。
-
+\item 令 $\tau := b^{kf/4}$，当 $j = n$ 时定义胞腔秩二阶矩 $D_j := \mathcal{D}_{\mathrm{main}}$，当 $j < n$ 时定义 $D_j := \tau^{-16}\mathcal{D}_{\mathrm{id}}$，令配对计数尺度 $n_p := |\bar{R}_0|\,|\mathcal{C}|\,N^{-kf}$，并记 $G$（分别地，$G_j, G_{j'}$）为轨道（分别地，胞腔秩为 $j, j'$ 的项）的级规范因子。每个近邻双边轨道可由其标架对应的像矩阵唯一选取代表元，借 Schur 检验与命题 6.2(3) 的开胞腔（或低秩退化主子式）积分界将单轨道平方根贡献控于 $\tau^2 (D_j/(n_p G^k))^{1/2}$。
+\item 若同一块内存在共享标架项，利用第 $j$ 主子式构造沿 $e_a^*$（$1 \le a \le \varrho$）对偶坐标为零且 $X_0$-坐标 $y_{X_0, i}$ 满足 $5\sum_i |\mathrm{emb}_v(y_{X_0,i})|^2\le 1$ 的极短共享向量 $y$；与类列格的 $1$-分离性冲突迫使同块近邻项之差落入余维数为 $d_{\mathrm{cod}}$、子格判别式为 $d(T_0)$ 的低维公共子空间 $T_0$。在数域 $E$ 上建立定量 Bombieri--\penalty50\hspace{0pt}Vaaler Siegel 引理（产生切割向量 $X_1, \dots, X_{d_{\mathrm{cod}}}$）与高维球堆积 zeta 界：
+\[ \left(\prod_{i=1}^{d_{\mathrm{cod}}} \|X_i\|\right)^{2f} \le (8 f d_{\mathrm{cod}}\,\mathrm{rd}_E)^{f d_{\mathrm{cod}}} d(T_0), \qquad \sum_{\mathrm{codim}\,T_0=d_{\mathrm{cod}}} d(T_0)^{-(k+1)} \le (200 f k\,\mathrm{rd}_E)^{f(k+1)d_{\mathrm{cod}}}. \]
+\item 对同块内任意一对配对判别式为 $d$、链结余秩为 $i$ 的近邻项 $(\gamma,\gamma')$，提取余秩 $i$ 处由同余强加的 $(2/M)^{2if}$ 因子导出 $d^2 \le (2/M)^{2if} G_j G_{j'}$，此外对开胞腔（$j = j' = n$）同链结（$i = 0$）配对提取同链结相遇范数因子导出 $d^2 \le \nu_{\mathrm{meet}}(s)^{-2} G_n^2$（同时公共格余秩满足 $l \le n^3$，其中链结余秩满足 $18i \le n^3$）。按链结纤维展开平方和，一切异纤维交叉项与 $\mathfrak{g}=0$ 低秩项借助上述因子使 $G_j^{k/2}G_{j'}^{k/2}$ 被抵消并额外赚得至少 $b^{-kf}$ 衰减；而在高相遇范数集上直接以 $\nu_{\mathrm{meet}}(s)^{-2}$ 吸收同余级规格即得（2）。
 \end{enumerate}
 \end{proof}
 
 \needspace{4.5\baselineskip}
 \subsection{6.4 Kloosterman/\penalty50\hspace{0pt}Poisson 整体大筛法与坏型稀有性}
-称 $s\in\mathsf{G}$ 为\textbf{开元素}，若 $p_0$ 上方至少存在一个选定素点 $w$ 使 $s$ 在 $w$ 处标架内积矩阵的前 $n-1$ 阶顺序主子式全非零（此时必有 $\mathfrak{g}(\gamma)\ne 0$）。
+称 $s\in\mathsf{G}$ 为\textbf{开元素}，若 $p_0$ 上方至少存在一个选定素点 $w$ 使 $s$ 在 $w$ 处标架内积矩阵的前 $n-1$ 阶顺序主子式全非零（这迫使 $s$ 上方一切有理提升 $\gamma$ 的真顺序主子式 $\delta_1(\gamma), \dots, \delta_{n-1}(\gamma)$ 皆非零---\penalty50\hspace{0pt}---\penalty50\hspace{0pt}使 $\gamma$ 落入 Bruhat 大胞腔---\penalty50\hspace{0pt}---\penalty50\hspace{0pt}并将 $s$ 排除于全部标量陪集 $\zeta \bar{R}_0$ 之外；具有 $\mathfrak{g}(\gamma) = 0$ 的开元素项由命题 6.4(1) 消除）。称 $\mathbb{C}[\mathsf{G}]$ 中的非良标签元组（落入 $1 - e_{p_i}$ 者）为\textbf{坏型}。
 
 \Needspace{5\baselineskip}
 \begin{theorem*}[6.5（整体大筛法、二阶矩上界与坏型稀有性）]
 \leavevmode
 \begin{enumerate}
-\item \textbf{开元素同链结能量界}：对 $p_0$ 上方素点子集 $S_g$ 处固定非零标架向量族 $D$ 的稳定子群 $H(S_g,D)$，其开元素部分的同链结二阶矩满足
-\[ \mathcal{M}_2^{\mathrm{link}}\big(\{s\in H(S_g,D) : s\text{ 为开元素}\}\big) \le \left(1 + \frac{1}{b^4}\right)b^{-6k|S_g|}\mathcal{D}_{\mathrm{main}}\nu^2. \]
+\item \textbf{开元素同链结能量界}：对 $p_0$ 上方素点子集 $S_g$ 中每个 $w \in S_g$ 均将非零标架向量族 $\mathcal{F}_D = (D_w)_{w \in S_g}$ 模 $w$ 或模 $\bar{w}$ 固定的稳定子群 $H(S_g,\mathcal{F}_D)$，其开元素部分的同链结二阶矩满足
+\[ \mathcal{M}_2^{\mathrm{link}}\big(\{s\in H(S_g,\mathcal{F}_D) : s\text{ 为开元素}\}\big) \le \left(1 + \frac{1}{b^4}\right)b^{-6k|S_g|}\mathcal{D}_{\mathrm{main}}\nu^2. \]
 \item \textbf{整群二阶矩界}：$\sum_{s\in\mathsf{G}}\|P^* s P\|_{\mathrm{HS}}^2 \le (1 + 9b^{-4})\mathcal{D}_{\mathrm{main}}$。
-\item \textbf{坏型稀有性}：在主级素数 $p_0, p_1$ 上，中心幂等元 $e_0$ 在 $p_i$ 处的分量 $e_{p_i}$（要求 $f$ 个选定素点皆容许且至少一处为本原不可约多项式）满足 $\mathrm{Re}((1-e_{p_i})(1)) \le \frac{1}{2b^8}$。
+\item \textbf{坏型稀有性}：在主级素数 $p_0, p_1$ 上，良形式中心幂等元 $e_0$ 在 $p_i$ 处的分量 $e_{p_i}$（要求 $f$ 个选定素点皆容许且至少一处为本原不可约多项式）满足 $\mathrm{Re}((1-e_{p_i})(1)) \le \frac{1}{2b^8}$。
 \end{enumerate}
 \end{theorem*}
 
 \Needspace{5\baselineskip}
 \begin{proof}
 \begin{enumerate}
-\item 在包含 $\mathcal{S}_M$ 的共轭稳定有限素点集 $T$ 上，将带固定向量中继群的有限轨道积分精确等同于广义 Kloosterman 和；结合第 6.2 节无穷素点带限截断 Bessel 核构造的实筛法系统，利用实 Schur 乘积定理（正半定矩阵 Hadamard 积仍正半定）将有限 Kloosterman 筛法与实筛法逐分量乘合为整体筛法系统。执行单侧 Poisson 求和并结合数域高度有界点集计数和界控制非零频率项，得到主项乘以 $\prod_v (1+b^{-10})/d(w_v)$ 加指数级微弱余项的整体筛法不等式。进而在双标架滤子群塔上比对两套长度规格，按正交直和块劈裂二次曲面并以 Heisenberg Plancherel 公式控制 Fourier 平方范数；计算固定向量稳定子群的 Haar 测度与质量积分比，每个 $w\in S_g$ 均使筛法质量缩小至少 $b^{6k}$ 倍。最后用数域酉群 Weil--\penalty50\hspace{0pt}Siegel 质量上界把开元素同链结振幅平方和接轨至筛法左端（仅产生 $(1+b^{-6})$ 平滑误差），合并即得（1）。
-\item 在全体 $(S_g,D)$ 上取使 $M(S_g,\allowbreak D) := (b^{6k})^{|S_g|}\sum_{s\in H(S_g,D)}\|P^* s P\|_{\mathrm{HS}}^2$ 达最大的配对。若 $S_g$ 取遍 $p_0$ 上方全部 $f$ 个素点，则 $\nu_{\mathrm{meet}}(s)\ge p_0^f\ge b^{10f}$，将求和拆为标量陪集（基数 $\le M^f|\bar{R}_0|$，逐点 $\le 2D_X$）与由命题 6.4(2) 压制的补集，总和不超过 $\mathcal{D}_{\mathrm{main}}$。若尚存未固定素点 $w\notin S_g$，由 $(S_g,D)$ 的极大性可知额外固定任意非零向量只保留至多 $b^{-6k}$ 比例的质量；在 $\Gamma = H(S_g,D)$ 上选取与未固定空间及截断标架相匹配的有限域矩阵 $A_0, A_1 \in M_{n_0\times m_0}(\mathbb{F}_q)$，并对正定型函数 $\Theta(s):=\|P^* s P\|_{\mathrm{HS}}^2$ 应用有限域奇异子式计数引理：
+\item 在包含 $W_M$ 的共轭稳定有限素点集 $T$ 上，将带固定向量稳定子群的有限轨道积分精确等同于广义 Kloosterman 和；结合第 6.2 节无穷素点带限截断 Bessel 核构造的实筛法系统，利用 Schur 乘积定理（正半定矩阵 Hadamard 积仍正半定）将有限 Kloosterman 筛法与实筛法逐分量乘合为整体筛法系统。执行单侧 Poisson 求和并结合数域高度有界点集计数和界控制非零频率项，得到主项乘以 $\prod_v (1+b^{-10})/d(w_v)$（其中 $w_v$ 为 $v \in \Phi$ 处的局部离散系列权）加指数级微弱余项的整体筛法不等式。进而在双标架滤子群塔上比对两套长度规格，按正交直和块劈裂二次曲面并以 Heisenberg Plancherel 公式控制 Fourier 平方范数；计算固定向量稳定子群的 Haar 测度与质量积分比，每个 $w\in S_g$ 均使筛法质量缩小至少 $b^{6k}$ 倍。最后用数域酉群 Weil--\penalty50\hspace{0pt}Siegel 质量上界把开元素同链结振幅平方和接轨至筛法左端（仅产生 $(1+b^{-6})$ 平滑误差），合并即得（1）。
+\item 在全体 $(S_g,\mathcal{F}_D)$ 上取使 $M(S_g,\allowbreak \mathcal{F}_D) := (b^{6k})^{|S_g|}\sum_{s\in H(S_g,\mathcal{F}_D)}\|P^* s P\|_{\mathrm{HS}}^2$ 达最大的配对。若 $S_g$ 取遍 $p_0$ 上方全部 $f$ 个素点，则 $\nu_{\mathrm{meet}}(s)\ge p_0^f\ge b^{10f}$，将求和拆为标量陪集（基数 $\le M^f|\bar{R}_0|$，逐点 $\le 2D_X$）与由命题 6.4(2) 压制的补集，总和不超过 $b^{-6kf}\mathcal{D}_{\mathrm{main}}$，从而 $M(S_g,\allowbreak  \mathcal{F}_D) \le \mathcal{D}_{\mathrm{main}}$。若尚存未固定素点 $w\notin S_g$，由 $(S_g,\mathcal{F}_D)$ 的极大性可知额外模 $w$ 或 $\bar{w}$ 固定任意非零向量只保留至多 $b^{-6k}$ 比例的质量；取 $q := p_0$、$n_0 := r$、$m_0 \in \{0, \dots, n-1\}$，在 $\Gamma = H(S_g,\mathcal{F}_D)$ 上选取与未固定空间及截断标架相匹配的有限域标架投影矩阵 $A_0, A_1 \in M_{n_0\times m_0}(\mathbb{F}_q)$，记约化同态 $\pi : \Gamma \to \mathrm{GL}_{n_0}(\mathbb{F}_q)$（$\pi(s) = s_w$），并设 $Y \ge 0$ 为对一切 $v \in \mathbb{F}_q^{m_0}\setminus\{0\}$ 一致控制两个稳定子和 $\sum_{\pi(s)A_0 v = A_0 v} \Theta(s)$ 与 $\sum_{\pi(s)^{-\top}A_1 v = A_1 v} \Theta(s)$ 的上界；对正定型函数 $\Theta(s):=\|P^* s P\|_{\mathrm{HS}}^2$ 应用有限域奇异子式计数引理：
 \[ q\sum_{\det(A_1^\top \pi(s) A_0)=0} \Theta(s) \le 2\sum_{s\in\Gamma}\Theta(s) + q^{m_0 + n_0/2} Y \]
-（其中 $Y$ 为有限域张量内积均值与稳定子迹质量上界，借由有限域加法特征正交性与张量 Hilbert 空间内积均值界导出），得出全部非开元素质量至多占 $\Gamma$ 总质量的 $b^{-4}$ 份额。联合（1）与命题 6.4(1) 得 $(1-b^{-4})M(S_g,\allowbreak D)\le (1+4b^{-4})\mathcal{D}_{\mathrm{main}}$，从而 $M(\varnothing,\allowbreak \cdot)\le M(S_g,\allowbreak D)\le (1+9b^{-4})\mathcal{D}_{\mathrm{main}}$。
+（借由有限域加法特征正交性与张量 Hilbert 空间内积均值界导出），得出全部非开元素质量至多占 $\Gamma$ 总质量的 $b^{-4}$ 份额。联合（1）与命题 6.4(1) 得 $(1-b^{-4})M(S_g,\allowbreak \mathcal{F}_D)\le (1+4b^{-4})\mathcal{D}_{\mathrm{main}}$，从而 $M(\varnothing,\allowbreak \cdot)\le M(S_g,\allowbreak \mathcal{F}_D)\le (1+9b^{-4})\mathcal{D}_{\mathrm{main}}$。
 
-\item 在 $\mathbb{F}_q$ 上，非容许 $r$ 次首一多项式至多有 $(1+q_2+r)q^{r-1}$ 个，而本原不可约多项式至少有 $\varphi(q^r-1)/r$ 个；由每个正规标签诱导的 Green 中心幂等元单位元系数下界 $(1-r/q)/q^r$，应用布尔并界即得 $\mathrm{Re}((1-e_{p_i})(1)) \le f(1+q_2+2r)/p_i + e^{-9\log b} \le \frac{1}{2b^8}$。
+\item 在 $\mathbb{F}_q$（$q = p_i$，$i \in \{0, 1\}$）上，非容许 $r$ 次首一多项式至多有 $(1+q_2+r)q^{r-1}$ 个，而本原不可约多项式至少有 $\varphi(q^r-1)/r$ 个；由每个正规标签诱导的 Green 中心幂等元单位元系数下界 $(1-r/q)/q^r$，应用布尔并界即得 $\mathrm{Re}((1-e_{p_i})(1)) \le f(1+q_2+2r)/p_i + e^{-9\log b} \le \frac{1}{2b^8}$。
 \end{enumerate}
 \end{proof}
 
@@ -1090,7 +1106,7 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 
 \needspace{6\baselineskip}
 \section{7. 定理 C 的证明：链行列式、单步比较算子与伽罗瓦同余}
-本节证明\textbf{定理 C}：对满足 $n\ge (1-4/b^2)d_T$ 的线性无关族 $y_1,\dots,y_n\in V_Y$（具备余体积界 $\mathrm{cov}(y)\le c$ 与指标界 $\mathrm{ind}(y)\le \delta$），成立 $d_T(\mathcal{M}-3\mathcal{L}) \le c + 2\delta$。记单步提升为 $\Theta_{\vartheta,j}^{\mathrm{good}} : V_{\mathrm{good}}(W_j) \to V_j^{\mathrm{form}}$（全正定目标秩 $r+t=6r$），链行列式 $Z_{\mathrm{ch}}(\vartheta) := \det(\Theta_\vartheta^*\Theta_\vartheta)$，单步行列式 $Z_j(\vartheta) := \det((\Theta_{\vartheta,j}^{\mathrm{good}})^*\Theta_{\vartheta,j}^{\mathrm{good}})$。
+本节证明\textbf{定理 C}：对满足 $n\ge (1-4/b^2)d_T$ 的线性无关族 $y_1,\dots,y_n\in V_Y$（具备余体积界 $\mathrm{cov}(y)\le c$ 与指标界 $\mathrm{ind}(y)\le \delta$），成立 $d_T(\mathcal{M}-3\mathcal{L}) \le c + 2\delta$。记单步提升为 $\Theta_{\vartheta,j}^{\mathrm{good}} : V_{\mathrm{good}}(W_j) \to V_j^{\mathrm{form}}$（映入秩 $r+t=6r$ 的全正定空间 $V_j$ 上的形式空间 $V_j^{\mathrm{form}}$，因 $t = 5r$），链行列式 $Z_{\mathrm{ch}}(\vartheta) := \det(\Theta_\vartheta^*\Theta_\vartheta)$，单步行列式 $Z_j(\vartheta) := \det((\Theta_{\vartheta,j}^{\mathrm{good}})^*\Theta_{\vartheta,j}^{\mathrm{good}})$。
 
 \needspace{4.5\baselineskip}
 \subsection{7.1 Siegel--\penalty50\hspace{0pt}Weil 交换恒等式、链行列式分解与补全基}
@@ -1098,9 +1114,9 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \begin{theorem*}[7.1（链行列式乘法分解与辅助补全基）]
 \leavevmode
 \begin{enumerate}
-\item \textbf{Siegel--\penalty50\hspace{0pt}Weil 交换与方块恒等式}：设 Hermitian 空间 $W, V, V'$ 满足秩分解 $|n|=|b|+|a|$、$|a|=|b|+2e$ 及负符号和条件与陡峭权界。对任意给定的实 Schwartz 向量 $v$，存在与模 $\mathfrak{m}$ 及特征 $\nu$ 无关的常数 $C>0$ 与实向量 $x$，使对一切驯顺分歧无穷权特征 $\nu$ 存在 $c\ne 0$ 满足 $|c|^2 = C\cdot(\prod_{w\in\mathfrak{m}} q_w^{e^2})\prod_{z=1}^e |L^{\mathfrak{m}}(z,\allowbreak \nu)|^2$，且模 $\mathfrak{m}$ 匹配数据的 Theta 积分与 $U(V')$ 积分相差常数倍 $c$。将其应用至直和 $W = U_1\oplus U_2$，得上路 $U_1\to A\to U_2$ 与下路 $U_1\to A'\to U_2$ 的模匹配交换方块恒等式。
-\item \textbf{链行列式分解}：存在与扭转无关的整数 $e\in\mathbb{Z}$，使得对一切 $m$-重扭转 $\vartheta$ 均有 $Z_{\mathrm{ch}}(\vartheta)>0$、$Z_j(\vartheta)>0$，且
-\[ \frac{Z_{\mathrm{ch}}(1)}{Z_{\mathrm{ch}}(\vartheta)} = \left(\mathrm{Nm}(\vartheta)^{e/2}\prod_{1\le i<j\le m} R_{i,j}(\vartheta)\right)^{-d_T} \prod_{j=1}^m \frac{Z_j(1)}{Z_j(\vartheta)}, \]
+\item \textbf{Siegel--\penalty50\hspace{0pt}Weil 交换与方块恒等式}：设 Hermitian 空间 $W, V, V'$ 满足秩分解 $\mathrm{rk}(W)=\mathrm{rk}(V)+\mathrm{rk}(V')$、$\mathrm{rk}(V)=\mathrm{rk}(V')+2k_{\mathrm{ex}}$（$k_{\mathrm{ex}} \in \mathbb{Z}_{\ge 0}$）、负符号和条件 $q(W) = q(V) + q(V')$ 及 Weil 域权界 $2q(W) + 2 \le \mathrm{rk}(W) \le 2\mu_\tau + 2q(W)$（$\forall \tau \in \Phi$），其中 $q(\cdot)$ 表示负号计数。对任意给定的实 Schwartz 向量 $v$，存在与模 $\mathfrak{m}$ 及特征 $\nu$ 无关的常数 $C>0$ 与实向量 $x$，使对一切驯顺分歧无穷权特征 $\nu$ 存在 $c\ne 0$ 满足 $|c|^2 = C\cdot(\prod_{w\in\mathfrak{m}} q_w^{k_{\mathrm{ex}}^2})\prod_{z=1}^{k_{\mathrm{ex}}} |L^{\mathfrak{m}}(z,\allowbreak \nu)|^2$，且模 $\mathfrak{m}$ 匹配数据的 Theta 积分与 $U(V')$ 积分相差常数倍 $c$。将其应用至直和 $W = U_1\oplus U_2$，得上路 $U_1\to A\to U_2$ 与下路 $U_1\to A'\to U_2$ 的模匹配交换方块恒等式，比例常数为 $\kappa/c$（其中 $\kappa \in \mathbb{C}$ 与扭转无关，先验可能为零，下文将借 $\Theta_1$ 单射性证其非零）。
+\item \textbf{链行列式分解}：存在与扭转无关的整数 $e\in\mathbb{Z}$，使得对一切 $m$-重扭转 $\vartheta$ 均有 $Z_{\mathrm{ch}}(\vartheta)>0$、$Z_j(\vartheta^j)>0$，且
+\[ \frac{Z_{\mathrm{ch}}(1)}{Z_{\mathrm{ch}}(\vartheta)} = \left(\mathrm{Nm}(\vartheta)^{e/2}\prod_{1\le i<j\le m} R_{i,j}(\vartheta)\right)^{-d_T} \prod_{j=1}^m \frac{Z_j(1)}{Z_j(\vartheta^j)}, \]
 其中 $R_{i,j}(\vartheta)$ 为至多 $t$ 个分歧对在 $\vartheta^{j-i}$ 处的 Hecke $L$-值比之积。
 
 \item \textbf{辅助补全基存在性}：存在与扭转无关的整数 $e'\in\mathbb{Z}$ 与非零函数 $\gamma$（$\gamma(1)=1$、$|\gamma(\vartheta)| = \mathrm{Nm}(\vartheta)^{e'/2}\prod_{0\le i,j<m} \widetilde{R}_{i,j}(\vartheta)$，每项至多含 $t$ 个分歧 $L$-值比），使满足“$\ell\nmid\mathrm{Nm}(\vartheta)$ 处 $\gamma(\vartheta)\Theta_\vartheta z$ 整且 $\|\Theta_1 z\|_\sigma^2\le \exp(2x_1^2 b^2)$”的辅助形式张成全空间 $V_Y$。
@@ -1110,27 +1126,30 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \Needspace{5\baselineskip}
 \begin{proof}
 \begin{enumerate}
-\item 在大三元组情形下，经等秩双曲平面上的 Eisenstein 级数极点留数确立基础恒等式，再借实光滑 Witt 扩张与沿双曲平面逐级降维将其传递至一般空间对；以半局部截面提升模 $\mathfrak{m}$ 匹配条件并以伴随坐标转译即证。应用极化将显式行列式多项式匹配为测试实向量并在直和 $U_1\oplus U_2$ 上展开，便得二维方块恒等式。
-\item 首先因 $6r>2r$ 落入 Weil 绝对收敛域且模 $\pi_M Q$ 块数据精密，Rallis 内积公式与命题 6.1 导出 $Z_j(\vartheta) = (A_j c_Q)^{d_T}\det(\mathcal{R}_{\mathrm{good}}(Y_0,\allowbreak \vartheta^j,\allowbreak j))$（其中 $A_j\ne 0$ 与扭转无关，$c_Q$ 为模因子），且单步提升单射、提升像在同余级之外被 Hecke 多项式在提升根处零化。将链 $\Theta_\vartheta$ 排布于三角阵底边，在计算 $\Theta_\vartheta^*\Theta_\vartheta$ 时反复调用（1）中的方块恒等式，逐一将位置 $(i,j)$（$1\le i<j\le m$）处的交叉转置提升逐步移回第一列，从而释放出 $R_{i,j}(\vartheta)$ 并导出算子恒等式
-\[ \Theta_\vartheta^*\Theta_\vartheta = \big(c(\vartheta) c_Q^m\big)\prod_{j=1}^m \mathcal{R}_{\mathrm{good}}(Y_0,\vartheta^j,j). \]
-两边取行列式，模因子幂次 $c_Q^{m d_T}$ 与全部 Rallis 行列式在替换为 $\prod_j Z_j(\vartheta)$ 时精确对消，除以 $\vartheta=1$ 处即得（2）。
+\item 在大三元组情形下，经等秩双曲平面上的 Eisenstein 级数极点留数确立基础恒等式，再借实光滑 Witt 扩张与沿双曲平面逐级降维将其传递至一般空间对；以半局部截面提升模 $\mathfrak{m}$ 匹配条件并以伴随坐标转译即证。应用极化将显式行列式多项式匹配为测试实向量并在直和 $U_1\oplus U_2$ 上展开，便得比例常数为 $\kappa/c$ 的二维方块恒等式。
+\item 首先因 $6r>2r$ 落入 Weil 绝对收敛域且模 $\pi_M Q$ 块数据精密，Rallis 内积公式与命题 6.1 导出 $Z_j(\vartheta^j) = (A_j c_Q)^{d_T}\det(\mathcal{R}_{\mathrm{good}}(Y_0,\allowbreak \vartheta^j,\allowbreak j))$（其中 $A_j\ne 0$ 与扭转无关，$c_Q$ 为 $\vartheta$ 支集 $Q$-素点处对所有幂次 $\vartheta^j$ 公共的模扭转因子，而 $\mathcal{R}_{\mathrm{good}}(Y_0, \vartheta^j, j)$ 为 $\vartheta^j$ 处第 $j$ 步提升在 $V_{\mathrm{good}}(Y_0)$ 上的 Rallis 内积算子），且单步提升单射（保证 $\kappa \neq 0$）、提升像在同余级之外被 Hecke 多项式在提升根处零化。将链 $\Theta_\vartheta$ 排布于三角阵底边，在计算 $\Theta_\vartheta^*\Theta_\vartheta$ 时反复调用（1）中的方块恒等式，逐一将位置 $(i,j)$（$1\le i<j\le m$）处的交叉转置提升逐步移回第一列，从而释放出 $R_{i,j}(\vartheta)$ 并导出算子恒等式
+\[ \Theta_\vartheta^*\Theta_\vartheta = \big(c(\vartheta) c_Q^m\big)\prod_{j=1}^m \mathcal{R}_{\mathrm{good}}(Y_0,\vartheta^j,j), \]
+其中 $c(\vartheta) \neq 0$ 累积全部非对角交换的方块常数。两边取行列式，模因子幂次 $c_Q^{m d_T}$ 与全部 Rallis 行列式在替换为 $\prod_j Z_j(\vartheta^j)$ 时精确对消，除以 $\vartheta=1$ 处即得（2）。
 
-\item 从带深同余级 $J(\pi_M^{\lfloor b\rfloor})$ 的对称空间 $\widetilde{Y}_0^0 = Y_0\oplus\langle 1\rangle$ 出发：深级自由使短整形式张成全空间，借大谱隙 Laplace 周期下界证向 $Y_0$ 的限制映射满射。在两个 $m\times m$ 网格上建立连接第一与最后全正定路径的单调路径，沿 $m^2$ 个单位方格逐次翻转转移周期：非对角翻转直接用方块恒等式（1），对角翻转则经两次跷跷板退入公共子空间反转 $1$ 维直线核后作方块交换，每次仅析出一个分歧比因子 $\widetilde{R}_{i,j}(\vartheta)$。在全正定末端路径上利用 $GL(n+1)\to GL(n)$ 整分支对偶配对保持 $\ell\nmid\mathrm{Nm}(\vartheta)$ 整性与 $\vartheta=1$ 处 $\exp(x^{202}b^2)$ 短界；最后施以满射良投影，至多放大 $\exp(x^{99})$ 并进一步收紧为 $\exp(2x_1^2 b^2)$，即证张成性。
+\item 从带深同余级 $J(\pi_M^b)$ 的对称空间 $\widetilde{Y}_0^0 = Y_0\oplus\langle 1\rangle$ 出发：深级自由使短整形式张成全空间，借大谱隙 Laplace 周期下界证向 $Y_0$ 的限制映射满射。在两个 $m\times m$ 网格上建立连接第一与最后全正定路径的单调路径，沿 $m^2$ 个单位方格逐次翻转转移周期（以与 $e$ 不同的记号指标化该 $m^2$ 个方格转折）：非对角翻转直接用方块恒等式（1），对角翻转则经两次跷跷板退入公共子空间反转 $1$ 维直线核后作方块交换，每次仅析出一个分歧比因子 $\widetilde{R}_{i,j}(\vartheta)$。在全正定末端路径上利用 $\mathrm{GL}(n+1)\to \mathrm{GL}(n)$ 整分支对偶配对保持 $\ell\nmid\mathrm{Nm}(\vartheta)$ 整性与 $\vartheta=1$ 处 $\exp(x^{202}b^2)$ 短界；最后施以满射良投影，至多放大 $\exp(x^{99})$ 并进一步收紧为 $\exp(2x_1^2 b^2)$，即证张成性。
 \end{enumerate}
 \end{proof}
 
 \needspace{4.5\baselineskip}
 \subsection{7.2 单步比较算子、伪提升消去与 $-\mathrm{dir}$ 高度注入}
-记分母预算为 $\mathcal{B}_{\mathrm{den}} := \frac{\mathcal{E}}{mk} = \frac{f a \log^3 b}{mk}$，从而 $k\log b\cdot\mathcal{B}_{\mathrm{den}} = \frac{\mathcal{L}}{m}$；记单方向主差为 $\mathrm{dir} := \sum_{\tau\in\Phi}(s_\infty(\kappa(\tau)) - s_{\mathrm{fin}}(\kappa(\tau),\allowbreak \tau))$，从而 $\mathcal{M} = mk\cdot\mathrm{dir}$。
+记分母预算为 $\mathcal{B}_{\mathrm{den}} := \frac{\mathcal{E}}{mk} = \frac{f a \log^3 b}{mk}$，从而 $k\log b\cdot\mathcal{B}_{\mathrm{den}} = \frac{\mathcal{L}}{m}$，并回顾第 4.1 节的 $\mathrm{dir} := \sum_{\tau\in\Phi}(s_\infty(\kappa(\tau)) - s_{\mathrm{fin}}(\kappa(\tau),\allowbreak \tau)) = \mathcal{M}/(mk)$。令 $\varpi := \pi_M$（选定素点集 $W_M$ 之积），并定义有限群阶整数
+
+\[ N_{\mathrm{grp}} := \prod_{w \in W_M} |\mathrm{GL}_{rt}(\mathbb{F}_w)| = |\mathrm{GL}_{rt}(\mathbb{F}_{p_0})|^f |\mathrm{GL}_{rt}(\mathbb{F}_{p_1})|^f \]
+（它特别地是全部秩 $\le 2n_m$ 类自同构群阶的公倍数，且对 $1 \le a \le rt$ 被 $p_i^a - 1$ 整除）。
 
 \Needspace{5\baselineskip}
 \begin{theorem*}[7.2（比较算子、伪提升正交消去与单步提升高度界）]
-对每个 $1\le j\le m$，记 $V_j = V''\oplus V^\circ$（其中 $V^\circ$ 带深级 $J(\varpi^2)$ 与 Weyl 模权 $\mu^-$），定义\textbf{比较算子} $U_\vartheta := n_{\mathrm{Aut}}\mathrm{hk}^2\,\mathcal{G}_j(\vartheta)\circ\mathcal{G}_j(\vartheta)^*$（其中 $\mathcal{G}_j(\vartheta)$ 为 $V''\oplus V^\circ$ 黏合映射，$n_{\mathrm{Aut}}$ 为全部类自同构群阶的公倍数，$\mathrm{hk}$ 为 $\mu^-$ 的钩长数）。则：
+对每个 $1\le j\le m$，分解 $V_j = V''\oplus V^\circ$（其中 $V''$ 携带第一因子分块与 Weyl 权 $\mu^+$，而 $V^\circ$ 携带深同余级 $J(\varpi^2)$ 与 Weyl 模权 $\mu^-$），定义\textbf{比较算子} $U_\vartheta := N_{\mathrm{grp}}\mathrm{hk}^2\,\mathcal{G}_j(\vartheta)\circ\mathcal{G}_j(\vartheta)^*$（其中 $\mathcal{G}_j(\vartheta)$ 为将 $V^\circ$ 上的形式元组映入 $V_j = V''\oplus V^\circ$ 上形式的黏合映射，$\mathrm{hk}$ 为 $\mu^-$ 的钩长乘积）。则：
 \begin{enumerate}
 \item $U_\vartheta$ 在一切 $\ell\nmid\mathrm{Nm}(\vartheta)$ 的素数处保持整性，且 $U_1$ 使任意共轭平方范数放大至多 $\exp(3fmb\log^2 b)^2$ 倍；
 \item 对于任意落入真提升像空间内的形式 $z\in\mathrm{range}(\Theta_{\vartheta,j}^{\mathrm{good}})$，$U_\vartheta z$ 均正交于全体\textbf{伪提升}（即落在 $e_0$ 像与提升 Hecke 多项式核交集中却正交于 $\mathrm{range}(\Theta_{\vartheta,j}^{\mathrm{good}})$ 的形式）；
-\item 存在与扭转无关的常数 $C\ne 0$，使 $Z_j(\vartheta)\det(\mathrm{pr} U_\vartheta) = C\big(\mathcal{L}_j(\vartheta)/\mathcal{L}_j(1)\big)^{d_T}$（其中 $\mathrm{pr}$ 为到真提升像的正交投影，$\mathcal{L}_j(\vartheta)$ 为临界 Hecke $L$-值乘积）；
-\item 对满足正则族假设（在 $\iota\mid\ell$ 上分歧 $L$-值逆比高度 $\le x_1$，且存在清除真提升像正交投影分母的算子 $\Lambda$ 使 $|\iota(\det\Lambda)|\ge\exp(-d_T r\beta_\ell)$ 且 $\sum\beta_\ell\le \mathcal{B}_{\mathrm{den}}$）的 $m$-重扭转族 $\theta$，成立单步行列式比高度界：
+\item 存在与扭转无关的常数 $C\ne 0$，使 $Z_j(\vartheta)\det(\mathrm{pr} U_\vartheta) = C\big(\mathcal{L}_j(\vartheta)/\mathcal{L}_j(1)\big)^{d_T}$，其中 $\mathrm{pr}$ 为到真提升像 $\mathrm{range}(\Theta_{\vartheta,j}^{\mathrm{good}})$ 的正交投影，而 $\mathcal{L}_j(\vartheta)$ 为省去素点集 $W_M \cup Q$（$Q$ 为 $\vartheta$ 的支集模）的三配对临界 Hecke $L$-值乘积；
+\item 对满足如下\textbf{正则族假设}的 $m$-重扭转族 $\theta$---\penalty50\hspace{0pt}---\penalty50\hspace{0pt}即： (i) 对一切素数 $\ell$ 与 $\iota \mid \ell$ 满足 $\gcd(\ell, \mathrm{Nm}(\theta\iota)) = 1$； (ii) 对一切 $1 \le j \le m$、分歧对 $p$ 与符号 $s \in \{\pm 1\}$，有 $\mathrm{ht}\big(\iota \mapsto r_p((\theta\iota)^{sj})^{-1}\big) \le x_1$； (iii) 对每个 $1 \le j \le m$，存在满足“对任意有限素数集 $U$ 皆有 $\sum_{\ell \in U} \beta_\ell \le \mathcal{B}_{\mathrm{den}}$”的 $\beta_\ell \ge 0$，使得在每个 $\iota \mid \ell$ 上都存在 $Z = \mathrm{range}(\Theta_{(\theta\iota)^j, j}^{\mathrm{good}})$ 上的算子 $\Lambda$，满足 $|\iota(\det\Lambda)| \ge \exp(-d_T r \beta_\ell)$ 且在正交于伪提升的 $\iota$-整形式上清除 $\mathrm{pr}_Z$ 的分母； (iv) 对第 $j$ 步的每个主对 $p$ 与 $\ell$-测试形式 $\Xi, \Xi'$，有 $|\iota(\langle \mathrm{pr}_{\mathbb{C}\varphi_\iota}\Xi,\allowbreak \, \mathrm{pr}_{\mathbb{C}\varphi_\iota}\Xi'\rangle)| \le \exp(\beta_\ell)$（其中 $\varphi_\iota$ 为由 $(\theta\iota)^j$ 扭转的秩一 Theta 提升）---\penalty50\hspace{0pt}---\penalty50\hspace{0pt} 成立单步行列式比高度界：
 \[ \mathrm{ht}\!\left(\iota \mapsto \frac{Z_j(1)}{Z_j((\theta\iota)^j)}\right) \le d_T\, k\big(\log b\cdot\mathcal{B}_{\mathrm{den}} - \mathrm{dir}\big). \]
 \end{enumerate}
 \end{theorem*}
@@ -1138,12 +1157,12 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \Needspace{5\baselineskip}
 \begin{proof}
 \begin{enumerate}
-\item 在 Weyl 模 $\mu^-$ 下构造整紧标架 $\{f_a\}$，将 $U_\vartheta$ 展开为纯秩一自伴算子之和 $\sum_a n_{\mathrm{Aut}}\langle \mathcal{G}_j(\vartheta)(f_a),\allowbreak \cdot\rangle\,\mathcal{G}_j(\vartheta)(f_a)$：因 $n_{\mathrm{Aut}}$ 吸收类求和内积中的全部类自同构分母且紧标架 $\ell$-整，故对 $\ell\nmid\mathrm{Nm}(\vartheta)$ 保整；在 $\vartheta=1$ 处控制标架基数与 $\mathrm{hk}^2$ 不超过 $\exp(2fmb\log^2 b)$，结合 Cauchy--\penalty50\hspace{0pt}Schwarz 即得范数放大界。
-\item 在较低空间上对 $\mathcal{G}_j(\vartheta)^*$ 的核与 $V''$ 作双曲平面逐级分解：任意伪提升 $\Xi$ 先在塔底由 $e_0$ 隐含的超平面行剪切元消去全部同余级之外的真空下降；再沿双曲平面归纳向上攀升，利用各向同性零项消去与 $q$-二项式小根引理迫使向更大空间的下降持续归零，直达覆盖 $V''$ 的塔顶，从而导出伪提升在 $U(V^\circ)$ 上的类之和周期全为零，即其与 $\mathcal{G}_j(\vartheta)(\Theta^\circ y)$ 正交。对任意真提升 $z\in\mathrm{range}(\Theta_{\vartheta,j}^{\mathrm{good}})$，结合（3）中 $\mathcal{G}_j(\vartheta)^*\circ\Theta_{\vartheta,j}^{\mathrm{good}} = \tau_{j,\vartheta}^{-1}\Theta^\circ$，可知 $U_\vartheta z$ 成为 $\mathcal{G}_j(\vartheta)(\Theta^\circ y)$ 的标量倍，从而正交于全部伪提升。
-\item 先对模 $\varpi^2 Q$ 处带扭转平方核的类之和连续两次应用定理 7.1(1) 分离出与扭转无关的承载形式 $\varphi^\circ$，再执行第三次交换将第一因子级数和转化为 $\varphi^\circ$ 与显式核积分（同样与扭转无关），并通过局部峰值承载函数逼近证明基准提升 $\Theta^\circ$ 单射且 $\tau_{j,\vartheta}\ne 0$，累积临界 Hecke $L$-值乘积 $\mathcal{L}_j(\vartheta)$ 即得锁定公式。
-\item 于是 $Z_j(1)/Z_j(\vartheta) = \frac{\det(\mathrm{pr} U_\vartheta)}{\det(\mathrm{pr} U_1)}\cdot \big(\frac{\mathcal{L}_j(\vartheta)}{\mathcal{L}_j(1)}\big)^{-d_T}$。对前因子，阿基米德侧因 $U_1 z$ 正交于伪提升故正交投影不增大范数，给出 $|\sigma(\det(\mathrm{pr} U_1))|\le \exp(d_T\cdot 3fmb\log^2 b)$；$\ell$-进侧利用清除算子 $\Lambda$ 将 $\Lambda\mathrm{pr} U_\vartheta$ 的特征值压回整环，给出 $|\iota(\det(\mathrm{pr} U_\vartheta))|\le \exp(d_T r\beta_\ell)$，故前因子高度不超过 $d_T(3fmb\log^2 b + r\,\mathcal{B}_{\mathrm{den}})$。对后因子，临界点拆为 $k/2$ 个主对（平方贡献 $k$ 个主对）与 $5m$ 个分歧对（平方贡献 $10m$ 个分歧对，高度 $\le 10m x_1$）。对每个主对 $p=(\nu,z)$ 构造从 $U(1)$ 到秩 $2z$ 全正定空间的秩一 Theta 提升 $\varphi_\vartheta$，由 Rallis 公式将主对逆比 $r_p(\xi_\iota^j)^{-1}$ 分解为四项乘积：
+\item 在 Weyl 模 $\mu^-$ 下构造整紧标架 $\{f_a\}$，将 $U_\vartheta$ 展开为纯秩一自伴算子之和 $\sum_a N_{\mathrm{grp}}\langle \mathcal{G}_j(\vartheta)(f_a),\allowbreak \cdot\rangle\,\mathcal{G}_j(\vartheta)(f_a)$：因 $N_{\mathrm{grp}}$ 吸收类求和内积中的全部类自同构分母且紧标架 $\ell$-整，故对 $\ell\nmid\mathrm{Nm}(\vartheta)$ 保整；在 $\vartheta=1$ 处控制标架基数与 $\mathrm{hk}^2$ 不超过 $\exp(2fmb\log^2 b)$，结合 Cauchy--\penalty50\hspace{0pt}Schwarz 即得范数放大界。
+\item 在较低空间上对 $\mathcal{G}_j(\vartheta)^*$ 的核与 $V''$ 作双曲平面逐级分解：任意伪提升 $\Xi$ 先在塔底由 $e_0$ 隐含的超平面行剪切元消去全部同余级之外的真空下降；再沿双曲平面归纳向上攀升，利用各向同性零项消去与 $q_w$-二项式小根引理（多项式在连续 $q_w$-幂次平移处零化迫使更高层下降归零）迫使向更大空间的下降持续归零，直达覆盖 $V''$ 的塔顶，从而导出伪提升在 $U(V^\circ)$ 上的类之和周期全为零，即其与 $\mathcal{G}_j(\vartheta)(\Theta^\circ y)$ 正交（其中 $\Theta^\circ$ 为从 $W_j$ 到 $V^\circ$ 上元组的与扭转无关的基准周期提升）。对任意真提升 $z\in\mathrm{range}(\Theta_{\vartheta,j}^{\mathrm{good}})$，结合（3）中 $\mathcal{G}_j(\vartheta)^*\circ\Theta_{\vartheta,j}^{\mathrm{good}} = \tau_{j,\vartheta}^{-1}\Theta^\circ$（$\tau_{j,\vartheta} \neq 0$），可知 $U_\vartheta z$ 成为 $\mathcal{G}_j(\vartheta)(\Theta^\circ y)$ 的标量倍，从而正交于全部伪提升。
+\item 先对模 $\varpi^2 Q$ 处带扭转平方核的类之和连续两次应用定理 7.1(1) 分离出与扭转无关的承载形式 $\varphi^\circ$，再执行第三次交换将第一因子级数和转化为 $\varphi^\circ$ 与显式核积分（同样与扭转无关），并通过局部峰值承载函数逼近证明基准提升 $\Theta^\circ$ 单射且 $\tau_{j,\vartheta}\ne 0$，累积三配对临界 Hecke $L$-值乘积 $\mathcal{L}_j(\vartheta)$ 即得锁定公式。
+\item 令 $\xi_\iota := \theta\iota$，并记 $Q$ 为 $\xi_\iota^j$ 的分歧支集模。由（3）得 $Z_j(1)/Z_j(\vartheta) = \frac{\det(\mathrm{pr} U_\vartheta)}{\det(\mathrm{pr} U_1)}\cdot \big(\frac{\mathcal{L}_j(\vartheta)}{\mathcal{L}_j(1)}\big)^{-d_T}$。对前因子，阿基米德侧因 $U_1 z$ 正交于伪提升故正交投影不增大范数，给出 $|\sigma(\det(\mathrm{pr} U_1))|\le \exp(d_T\cdot 3fmb\log^2 b)$；$\ell$-进侧（在 $\vartheta = \xi_\iota^j$ 处求值）利用清除算子 $\Lambda$ 将 $\Lambda\mathrm{pr} U_\vartheta$ 的特征值压回整环，给出 $|\iota(\det(\mathrm{pr} U_\vartheta))|\le \exp(d_T r\beta_\ell)$，故前因子高度不超过 $d_T(3fmb\log^2 b + r\,\mathcal{B}_{\mathrm{den}})$。对后因子，临界点拆为 $k/2$ 个主对（平方贡献 $k$ 个主对）与 $5m$ 个分歧对（平方贡献 $10m$ 个分歧对，高度 $\le 10m x_1$）。对每个主对 $p=(\nu,z)$ 构造 $\nu\xi_\iota^j$ 从 $U(1)$ 到秩 $2z$ 全正定空间的秩一 Theta 提升 $\varphi_\iota$，并记 $\rho_\iota := r_{q_2}(\xi_\iota^j)$ 为辅助秩 $4$ 分歧对之比；由 Rallis 公式将主对逆比 $r_p(\xi_\iota^j)^{-1}$ 分解为四项乘积：
 \[ r_p(\xi_\iota^j)^{-1} = \mathrm{Nm}(Q)^{2z-1}\cdot \left(\|\varphi_1\|^2 \cdot \big\langle \mathrm{pr}_{\mathbb{C}\varphi_\iota}\Xi,\, \mathrm{pr}_{\mathbb{C}\varphi_\iota}\Xi' \big\rangle \cdot \rho_\iota^{-2} \cdot \frac{\rho_\iota^2}{\langle \Xi,\varphi_\iota\rangle\langle\varphi_\iota,\Xi'\rangle}\right). \]
-第 $1$ 项借助命题 5.2(2) 与第 5.4 节的阿基米德射流尺寸渐近估计给出 $-\sum_\sigma s_\infty(\kappa(\sigma))$，第 $4$ 项在测试形式 $\Xi,\Xi'$ 处调用命题 5.2(3) 的十二拷贝最优下界给出 $+\sum_\sigma s_{\mathrm{fin}}(\kappa(\sigma),\allowbreak \sigma)$，两者相减精确注入 $-\mathrm{dir}$；连同第 $2,3$ 项误差，后因子单次幂高度不超过 $10m x_1 + k(6\,\mathcal{B}_{\mathrm{den}}-\mathrm{dir})$。取 $d_T$ 次幂并与前因子高度相加，再由尺度不等式 $3fmb\log^2 b + (r+6k)\mathcal{B}_{\mathrm{den}} + 10m x_1 \le k\log b\cdot\mathcal{B}_{\mathrm{den}}$ 吸收误差，即证。
+第 $1$ 项借助命题 5.2(2) 与第 5.4 节的阿基米德射流尺寸渐近估计给出 $-\sum_\sigma s_\infty(\kappa(\sigma))$，第 $4$ 项在精密测试形式 $\Xi,\Xi'$ 处调用命题 5.2(3) 的十二拷贝精密下界给出 $+\sum_\sigma s_{\mathrm{fin}}(\kappa(\sigma),\allowbreak \sigma)$，两者相减精确注入 $-\mathrm{dir}$；连同第 $2,3$ 项误差，后因子单次幂高度不超过 $10m x_1 + k(6\,\mathcal{B}_{\mathrm{den}}-\mathrm{dir})$。取 $d_T$ 次幂并与前因子高度相加，再由尺度不等式 $3fmb\log^2 b + (r+6k)\mathcal{B}_{\mathrm{den}} + 10m x_1 \le k\log b\cdot\mathcal{B}_{\mathrm{den}}$ 吸收误差，即证。
 
 \end{enumerate}
 \end{proof}
@@ -1152,48 +1171,55 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \subsection{7.3 伽罗瓦表示、一阶同余与正则扭转族存在性}
 \Needspace{5\baselineskip}
 \begin{proposition*}[7.3（附加共轭自对偶表示与主直和项迹分裂）]
-对 $W_m$ 上每个良特征系统及每个秩一主对，均存在与扭转 $\vartheta$ 无关的共轭自对偶 $\ell$-进主直和项伽罗瓦表示 $R$（具大剩余像、受控 $p_0,p_1$ 惯性，且记低跳跃阈值 $\eta := (\Delta/2)^2 + 1 = r^{16} + 1$，其 Hodge--\penalty50\hspace{0pt}Tate 跳跃落入 $[-\eta,\eta]$ 或特征远窗口，低跳跃个数 $\le rm/k$），使得一切具提升 Hecke 多项式的提升特征形式对应的正规化表示均满足反分圆幂次主直和项迹分解：
-\[ \mathrm{tr}\big(\rho_{\mathrm{norm}}(g)\big) = \mathrm{tr}\big(\vartheta^{-1}(g)\,R(g)\big) + \sum_{e=0}^{t-1} \chi_{\mathrm{cyc},\ell}(g)^{-e}. \]
+记低跳跃阈值 $\eta := (\Delta/2)^2 + 1 = r^{16} + 1$。考虑以下两类情形之一：(a) 在第 $j$ 步（$1 \le j \le m$）的 $W_m$ 上良特征系统，其源秩为 $r' = r$ 且秩差为 $t' = t = 5r$；或 (b) 秩一主对 $p = (\nu, z)$（$m < z \le r$，从 $U(1)$ 提升至 $U(2z)$），其源秩为 $r' = 1$ 且秩差为 $t' = 2z - 1$。在每种情形下，均存在与扭转 $\vartheta$ 无关的秩 $r'$ 共轭自对偶 $\ell$-进主直和项伽罗瓦表示 $R$（具大剩余像、受控 $p_0,p_1$ 惯性，其低 Hodge--\penalty50\hspace{0pt}Tate 跳跃落入环带 $[\Delta/4, 2m\Delta]$、高跳跃落入由 $\Delta = 2r^8$ 隔开的宽 $4t$ 特征远窗口，且小跳跃 $|u| \le 2(\Delta/2)^2 = 2r^{16}$ 个数至多为 $r'm/k$），使得一切被提升 Hecke 多项式零化的提升特征形式对应的正规化表示 $\rho_{\mathrm{norm}}$ 均满足反分圆幂次主直和项迹分解：
+\[ \mathrm{tr}\big(\rho_{\mathrm{norm}}(g)\big) = \mathrm{tr}\big(\vartheta^{-1}(g)\,R(g)\big) + \sum_{e=0}^{t'-1} \chi_{\mathrm{cyc},\ell}(g)^{-e}, \]
+其中 $\chi_{\mathrm{cyc},\ell}^{-1}$ 为逆分圆特征。
+
 \end{proposition*}
 
 \Needspace{5\baselineskip}
 \begin{proof}
 \begin{enumerate}
-\item 良形式空间按 $\mathsf{G}$ 的 Green 特征标签切分；对满足无平方因子且在 $p_0,p_1$ 上方各含本原不可约多项式的提升设置标签，构造对应秩 $r$ 共轭自对偶 $\ell$-进伽罗瓦表示。
-\item 逐点核验单步提升与主对的权偏移均落入由 $\Delta=2r^8$ 隔开的低窗口 $[-\eta,\eta]$ 与半径 $t$ 的远窗口中，且低跳跃个数不超过 $rm/k$；从而经基变换与特征多项式零化，将提升形式的高秩表示裂解为不变主直和项 $R$ 扭以 $\vartheta^{-1}$ 加上连续 $t$ 个分圆特征幂次直和。
+\item 良形式空间按 $\mathsf{G}$ 的 Green 特征标签切分；对带有在 $p_0, p_1$ 上方各含一个本原不可约多项式的无平方因子（位于 $W_j$ 上的 $r$ 次）标签的提升，构造对应秩 $r$ 共轭自对偶 $\ell$-进伽罗瓦表示（而对秩一主对，$R$ 的秩为 $1$）。
+\item 逐点核验单步提升与主对的权偏移均落入由 $\Delta=2r^8$ 隔开的低环带 $[\Delta/4, 2m\Delta]$ 与宽 $4t$ 的远窗口中（$\eta = (\Delta/2)^2 + 1 = r^{16} + 1$），且小跳跃 $|u| \le 2r^{16}$ 个数不超过 $r'm/k$；从而经基变换与特征多项式零化，将提升形式的高秩表示裂解为不变主直和项 $R$ 扭以 $\vartheta^{-1}$ 加上连续 $t'$ 个逆分圆特征 $\chi_{\mathrm{cyc},\ell}^{-1}$ 幂次直和。
 \end{enumerate}
 \end{proof}
 
+定义局部清除指数 $\beta_{\mathrm{clr}}(\ell) := \mathrm{loc}_\ell + (1 + 2t)\eta_{\mathrm{tw}}(\ell) + e_{\mathrm{err},\ell} + v_\ell(N_{\mathrm{grp}})$，其中 $\mathrm{loc}_\ell$ 控制全体 $v \mid \ell$ 上的单位秩局部晶态亏损之和，$\eta_{\mathrm{tw}}(\ell) := (4f + 3)r v_\ell(N_{\mathrm{grp}}) + 2^{-\ell}$，而 $e_{\mathrm{err},\ell}$ 汇集奇类、级与特征同余误差项（在按 $\log\ell$ 求和后仅呈 $x$ 的多项式量级）。
+
 \Needspace{5\baselineskip}
 \begin{theorem*}[7.4（Amitsur--\penalty50\hspace{0pt}Fitting--\penalty50\hspace{0pt}Ribet 分母桥梁与 Taylor--\penalty50\hspace{0pt}Wiles 绑定）]
-若命题 7.3 中提升表示经 $\vartheta$ 扭转后的可除晶态 Selmer 群（模去特定局部亏损）长度皆至多 $\eta_{\mathrm{tw}}(\ell)$，则对正交于伪提升的形式，存在投影像 $Z$ 上保持 Hecke 本征且行列式下界满足 $|\iota(\det\Lambda)|\ge \exp(-d_T r\,\beta_{\mathrm{clr}}(\ell)\log\ell)$ 的算子 $\Lambda$，能同时清除正交投影分母并保持与全整数形式内积的 $\ell$-进整性。
+固定素数 $\ell$、嵌入 $\iota \mid \ell$ 与支集落在与 $\ell p_0 p_1 N$ 互素的辅助模 $Q$ 上（位于素范数素点且 $Q \cap \bar{Q} = \varnothing$）的扭转 $\vartheta$，并设其满足分歧上界 $\sum_{w \in Q} v_\ell(\vartheta^{-1}(\gamma_w) - 1) \le \eta_{\mathrm{tw}}(\ell)$（其中 $\gamma_w$ 为 $w$ 处的惯性/\penalty50\hspace{0pt}驯顺生成元）。设 $Z \subseteq V^{\mathrm{form}}$ 由命题 7.3 中的秩 $r'$ 主直和项 $R$ 之提升张成，且其扭转 $\vartheta^{-1} R$ 的全可除晶态 Selmer 群（即在某惯性标量元 $\gamma$ 处零化的上循环）长度皆至多 $\eta_{\mathrm{tw}}(\ell)$。则存在投影像 $Z$ 上 Hecke 等变的算子 $\Lambda \in \mathrm{End}_{\mathbb{C}}(Z)$，其行列式下界满足
+\[ |\iota(\det\Lambda)| \ge \exp\!\big(-(\dim_{\mathbb{C}} Z)\, r'\,\beta_{\mathrm{clr}}(\ell)\log\ell\big), \]
+能同时清除正交投影 $\mathrm{pr}_Z$ 在正交于伪提升的 $\iota$-整形式上于 $\iota$ 处的分母，并使与在 $\ell$ 上方一切素点均整的形式之内积在 $\iota$ 处保持 $\ell$-进整性。
+
 \end{theorem*}
 
 \Needspace{5\baselineskip}
 \begin{proof}
 \begin{enumerate}
-\item 若在正交于伪提升的整形式上出现大投影分母，则真提升像 $Z$ 与非弱提升正交补在模 $\ell^M$ 下产生一阶同余。在辅助 Taylor--\penalty50\hspace{0pt}Wiles 素点 $w_j$ 处，利用 Amitsur 分块矩阵特征多项式公式与 Cayley--\penalty50\hspace{0pt}Hamilton 定理把矩阵模特征多项式压入系数环；沿线性序指标集在 $\mathcal{O}[X_j][G]$ 中引入绑定关系
-\[ \tau_j - 1 - X_j(\varphi_j-1)H_j(\varphi_j), \]
+\item 若在正交于伪提升的整形式上出现大投影分母，则真提升像 $Z$ 与弱提升的正交补之间在同余级模 $\ell^\nu$ 下产生一阶同余。在辅助 Taylor--\penalty50\hspace{0pt}Wiles 素点 $w_j$（$j \in J$）处，利用 Amitsur 分块矩阵特征多项式公式与 Cayley--\penalty50\hspace{0pt}Hamilton 定理把矩阵模特征多项式压入 $\ell$-进系数环 $\mathcal{O}$；沿线性序指标集在多项式群环 $\mathcal{O}[X_j][G]$ 中引入绑定关系（其中 $\tau_j$ 为驯顺/\penalty50\hspace{0pt}惯性提升，$\varphi_j$ 为 $w_j$ 处的 Frobenius，$H_j$ 为特征多项式因子）
+\[ \tau_j - 1 - X_j(\varphi_j - 1)H_j(\varphi_j), \]
 由分块对角格与 Fitting 理想三角代价导出 Ribet 元素：其在绑定关系下零化一切 $\det(1-ug)$，且首项 $\prod_j X_j$ 的赋值由主直和项与特征串上循环长度之和控制。
 
-\item 为防止分圆特征串产生无法先验控阶的偶上同调类进入界中，依 Chebotarev 密度定理选取 Taylor--\penalty50\hspace{0pt}Wiles 三角素点，逐级令前序偶类在下一辅助素点处被已知幂零化；同时在自守侧调用 Tadić 球面酉对偶链引理，将弱提升 Hecke 多项式分解为连续根链乘以整数因子，据此构造局部形变范数算子乘积在模 $\ell^\nu/(2n!)$ 下零化绑定理想并在弱提升上作标量作用。最终联合特征根分离界与类自同构整因子 $n_{\mathrm{Aut}}$ 即构造出清除算子 $\Lambda$。
+\item 为防止逆分圆特征串产生无法先验控阶的偶上同调类进入界中，依 Chebotarev 密度定理逐次选取 Taylor--\penalty50\hspace{0pt}Wiles 三角素点，使每个前序偶类在下一辅助素点处被已知幂零化；同时在自守侧调用 Tadić 球面酉对偶链引理，将弱提升 Hecke 多项式分解为连续根链乘以整数因子，据此构造局部形变范数算子乘积在模 $\ell^\nu/(2\cdot \tilde{n}!)$ 下零化绑定理想并在弱提升上作标量作用（其中 $\tilde{n} := \dim V_j$ 为提升秩，且对特征根分离标量 $n_0$ 与有限群阶因子 $N_{\mathrm{grp}} := \prod_{w \in W_M}|\mathrm{GL}_{rt}(\mathbb{F}_w)|$，在 $\mathcal{O}_{\overline{\mathbb{Q}}_\ell}$ 中成立 $(2\cdot\tilde{n}!)\,(n_0 N_{\mathrm{grp}}^2)^{|J|+1} \mid \ell^\nu$）。最终联合特征根分离界与上述群阶因子 $N_{\mathrm{grp}}$ 即构造出清除算子 $\Lambda$。
 \end{enumerate}
 \end{proof}
 
 \Needspace{5\baselineskip}
 \begin{theorem*}[7.5（反分圆扭转降 Selmer 群与正则扭转族存在性）]
-对一切容许数据，存在正则 $m$-重扭转族 $\theta$，使其在每个嵌入 $\iota\mid\ell$ 上均满足 $\gcd(\ell,\mathrm{Nm}(\theta\iota))=1$、分歧 $L$-值逆比高度至多 $x_1$，且存在满足 $\sum_{\ell\in U}\beta_\ell \le \mathcal{B}_{\mathrm{den}} = \frac{\mathcal{E}}{mk}$ 的清除界函数 $\beta$（对每个 $1\le j\le m$ 清除投影分母）。
+对一切容许数据，存在正则 $m$-重扭转族 $\theta$，使其在每个素数 $\ell$ 与嵌入 $\iota\mid\ell$ 上均满足 $\gcd(\ell,\mathrm{Nm}(\theta\iota))=1$、分歧 $L$-值逆比高度至多 $x_1$，且清除界函数 $\beta_\ell := \big(\beta_{\mathrm{clr}}(\ell) + v_\ell(h_{U(1), J_M})\big)\log\ell$（其中 $h_{U(1), J_M}$ 为主级 $J_M$ 处的 $U(1)$ 类数，用于控制秩一主对内积）对任意有限素数集 $U$ 均满足 $\sum_{\ell\in U}\beta_\ell \le \mathcal{B}_{\mathrm{den}} = \frac{\mathcal{E}}{mk}$（对每个 $1\le j\le m$ 清除投影分母）。
 \end{theorem*}
 
 \Needspace{5\baselineskip}
 \begin{proof}
 固定素数 $\ell$ 与命题 7.3 给出的有限族主直和项。
 \begin{enumerate}
-\item \textbf{倾斜与 Selmer 下降}：对有限长度模上的求值映射建立倾斜引理（排除少数剩余类后，线性组合核长不超过交核长）；利用共轭素点互反律与 Greenberg--\penalty50\hspace{0pt}Wiles 计数，只要绑定 Selmer 群总长度仍超阈值，必可添入新分裂辅助素点并选定斜率使总长度至少减 $1$，有限步后将全部数据的绑定 Selmer 群压短。
-\item \textbf{Katz Stickelberger 系统与奇类界}：对任意分歧临界对 $(\nu,z)$，由秩一提升（$z\ge 2$）与 $U(2)$ 行列式周期（$z=1$）实现为整群环测度并转为 Stickelberger 系统；为防止所选 $\ell$-幂次单位根落入多项式深零点，利用 Gauss 赋值与调和级数发散性逐坐标避开零点重数；基域自身的奇上同调类由 Mazur--\penalty50\hspace{0pt}Wiles 与 Greither 显式界一致控住，从而得出反分圆扭转存在性：所有 $m$ 个幂次的扭转后可除晶态 Selmer 群长度与分歧 $L$-值逆比赋值均不超过 $\eta_{\mathrm{tw}}(\ell) = (4f+3)r v_\ell(n_{\mathrm{Aut}}) + 2^{-\ell}$。
-\item \textbf{Kisin 模大权晶态亏格}：对素点 $v\mid\ell$（此时权可达 $b\gg\ell$），借助局部 Tate 对偶将模 $\ell^m$ 映射的剩余长度转为对偶格晶态上循环模去杯积正交子模的亏格。在 $A_{\inf}$ 的 Kummer 图册上构造局部化 Kisin 模；在 $\ell\in\{p_0,p_1\}$ 驯顺情形直接得多项式界；在 $\ell\ll b$ 大权情形，因为定理 3.1 的 Behrend 稀疏性 $\mathrm{Sparse}$ 保证沿 Frobenius 轨道永不连续出现三个间距受控的 $b$-素点字母，回溯有限步内必存在长间隙截断点使延拓格极点阶迅速衰减，配合低窗口负跳跃个数 $\le rm/k$ 导出局部晶态亏格至多
-\[ 4f\cdot 10^6\left(\frac{m}{k}\right)\!\left(b v_\ell(M) + v_\ell\!\left((2b)!\prod_{a\in(b-30h_2^3,\,b+30h_2^3]}a^{h_2^3}\right)\right) \qquad (h_2 := r^8). \]
-\item \textbf{整体预算核验}：对 $\log\ell$ 加权求和，局部晶态亏格总贡献至多 $4\cdot 10^6 e^{180} f(m/k) b\log b$，而扭转误差、奇类界、类数与自同构阶贡献均仅多项式级，由 $x\ge(\log b)^{100}$ 验证总和不超过 $\mathcal{E}/(mk) = \mathcal{B}_{\mathrm{den}}$。逐 $\iota$ 选取即得正则族 $\theta$。
+\item \textbf{倾斜与 Selmer 下降}：对有限长度模上的求值映射建立倾斜引理（排除少数剩余类后，线性组合核长不超过交核长）；利用共轭素点互反律与 Greenberg--\penalty50\hspace{0pt}Wiles 计数，只要拴系 Selmer 群总长度仍超阈值，必可添入新分裂辅助素点并选定斜率使总长度至少减 $1$，有限步后将全部数据的拴系 Selmer 群压短。
+\item \textbf{Katz Stickelberger 系统与奇类界}：对任意分歧临界对 $(\nu,z)$，由秩一提升（$z\ge 2$）与 $U(2)$ 行列式周期（$z=1$）实现为整群环测度并转为 Stickelberger 系统；为防止所选 $\ell$-幂次单位根落入多项式深零点，利用 Gauss 赋值与调和级数发散性逐坐标避开零点重数；基域自身的奇上同调类由 Mazur--\penalty50\hspace{0pt}Wiles 与 Greither 显式界一致控住，从而得出反分圆扭转存在性：所有 $m$ 个幂次的扭转后可除晶态 Selmer 群长度与分歧 $L$-值比的 $\iota$-进赋值 $v_\iota(r_p)$（等价地 $-v_\iota(r_p^{-1})$，即 $|\iota(r_p^{-1})| \le \ell^{\eta_{\mathrm{tw}}(\ell)}$）均不超过 $\eta_{\mathrm{tw}}(\ell) = (4f+3)r v_\ell(N_{\mathrm{grp}}) + 2^{-\ell}$。
+\item \textbf{Kisin 模大权晶态亏损}：在素点 $v\mid\ell$（此时权可达 $b\gg\ell$）处，借助局部 Tate 对偶将模 $\ell^{m_0}$ 映射的剩余长度转为对偶格晶态上循环模去杯积正交子模的亏损。在 $A_{\inf}$ 的 Kummer 图册上构造局部化 Kisin 模；在 $\ell\in\{p_0,p_1\}$ 驯顺情形直接得多项式界；在 $\ell\ll b$ 大权情形，因为定理 3.1 的 Behrend 稀疏性 $\mathrm{Sparse}$ 保证沿 Frobenius 轨道永不连续出现三个间距受控的 $b$-素点字母，回溯有限步内必存在长间隙截断点使延拓格极点阶迅速衰减，配合 Tate 对偶在 $[-\eta, \eta]$ 内全部低跳跃个数 $\le \lfloor r'm/k\rfloor$（其中负跳跃满足 $u \le -h_2/2$），导出全部 $v \mid \ell$ 上\textbf{单位源秩 $r'$ 的}局部晶态亏损之和至多为
+\[ \mathrm{loc}_\ell := 4f\cdot 10^6\left(\frac{m}{k}\right)\!\left(b v_\ell(M) + v_\ell\!\left((2b)!\prod_{u_0\in\mathbb{Z}_{>0}\cap (b-30h_2^3,\,b+30h_2^3]}u_0^{h_2^3}\right)\right) \qquad (h_2 := r^8). \]
+\item \textbf{整体预算核验}：在任意有限素数集 $U$ 上对 $\log\ell$ 加权求和，局部晶态亏损总贡献至多 $4\cdot 10^6 e^{180} f(m/k) b\log b$，而扭转误差、奇类界、类数 $h_{U(1), J_M}$ 与群阶 $N_{\mathrm{grp}}$ 贡献均仅受控于 $x$ 的多项式幂次（如 $x^{999}$、$x^{4000}$ 与 $x^{30}$），由 $x\ge(\log b)^{100}$ 验证 $\sum_{\ell\in U}\beta_\ell \le \mathcal{E}/(mk) = \mathcal{B}_{\mathrm{den}}$。应用定理 7.4 并逐 $\iota$ 选取即得正则族 $\theta$。
 \end{enumerate}
 \end{proof}
 
@@ -1220,10 +1246,10 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \begin{enumerate}
 \item J. Arthur, L. Clozel, \emph{Simple Algebras, Base Change, and the Advanced Theory of the Trace Formula}, Ann. of Math. Stud. 120, Princeton Univ. Press, 1989.
 \item K. Bannai, S. Kobayashi, Algebraic theta functions and the $p$-adic interpolation of Eisenstein--\penalty50\hspace{0pt}Kronecker numbers, \emph{Duke Math. J.} 153 (2010), 229--\penalty50\hspace{0pt}295.
-\item K. Bannai, S. Kobayashi, T. Yasuda, The radius of convergence of the $p$-adic sigma function, \emph{Math. Ann.} 368 (2017), 1005--\penalty50\hspace{0pt}1029.
+\item K. Bannai, S. Kobayashi, S. Yasuda, The radius of convergence of the $p$-adic sigma function, \emph{Math. Z.} 286 (2017), 751--\penalty50\hspace{0pt}781.
 \item T. Barnet-Lamb, T. Gee, D. Geraghty, R. Taylor, Potential automorphy and change of weight, \emph{Ann. of Math.} 179 (2014), 501--\penalty50\hspace{0pt}609.
 \item F. A. Behrend, On sets of integers which contain no three terms in arithmetical progression, \emph{Proc. Nat. Acad. Sci. U.S.A.} 32 (1946), 331--\penalty50\hspace{0pt}332.
-\item D. Benson, S. Doty, Schur--\penalty50\hspace{0pt}Weyl duality over finite fields, \emph{J. Algebra} 322 (2009), 2639--\penalty50\hspace{0pt}2660.
+\item D. Benson, S. Doty, Schur--\penalty50\hspace{0pt}Weyl duality over finite fields, \emph{Arch. Math.} 93 (2009), 425--\penalty50\hspace{0pt}435.
 \item M. Bertolini, H. Darmon, Heegner points on Mumford--\penalty50\hspace{0pt}Tate curves, \emph{Invent. Math.} 126 (1996), 413--\penalty50\hspace{0pt}456.
 \item B. Bhatt, P. Scholze, Prismatic $F$-crystals and crystalline Galois representations, \emph{Camb. J. Math.} 11 (2023), 507--\penalty50\hspace{0pt}562.
 \item E. Bombieri, Counting points on curves over finite fields (d'après S. A. Stepanov), \emph{Sém. Bourbaki}, Exp. 430, 1973.
@@ -1250,7 +1276,7 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \item J.-P. Labesse, Changement de base CM et séries discrètes, in \emph{On the Stabilization of the Trace Formula}, Int. Press, 2011, 429--\penalty50\hspace{0pt}470.
 \item E. Landau, Über einen Satz von Tschebyschef, \emph{Math. Ann.} 61 (1905), 527--\penalty50\hspace{0pt}550.
 \item J.-S. Li, Non-vanishing theorems for the cohomology of certain arithmetic quotients, \emph{J. Reine Angew. Math.} 428 (1992), 177--\penalty50\hspace{0pt}217.
-\item Y. Liu, Arithmetic theta lifting and $L$-derivatives for unitary groups, I, \emph{Algebra Number Theory} 5 (2011), 849--\penalty50\hspace{0pt}921.
+\item Y. Liu, Relative trace formulae toward Bessel and Fourier--\penalty50\hspace{0pt}Jacobi periods on unitary groups, \emph{Manuscripta Math.} 145 (2014), 1--\penalty50\hspace{0pt}69.
 \item B. Mazur, A. Wiles, Class fields of abelian extensions of $\mathbb{Q}$, \emph{Invent. Math.} 76 (1984), 179--\penalty50\hspace{0pt}330.
 \item P. Michel, D. Ramakrishnan, L. Yang, \emph{Bessel periods on $U(2,1) \times U(1,1)$}, preprint (2023).
 \item H. L. Montgomery, R. C. Vaughan, \emph{Multiplicative Number Theory I. Classical Theory}, Cambridge Univ. Press, 2007.

@@ -8,7 +8,7 @@
 > - **What Is Actually Verified:** The **only** certain and established fact in this project is that the underlying **Lean 4 formal verification** (from [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)) compiles and passes the **Lean kernel verifier** (using only the three standard axioms: `propext`, `Classical.choice`, `Quot.sound`).
 
 > **Language / 语言**: [English](./README.md) | [简体中文](./README.zh-CN.md)  
-> **Release**: `sdyy1990/riemann-hypothesis` **v1.1** (Compact 2-Part `amsart` Public Edition — incorporates Issue #1 authorship & per-page unverified-LLM disclaimers, Issue #3 mathematical clarifications Q1–Q12 & §§5.1–5.2 rewrite, and PR #2 `\mathrm` GitHub MathJax standardization)  
+> **Release**: `sdyy1990/riemann-hypothesis` **v1.1** (Compact 2-Part `amsart` Public Edition — incorporates Issue #1 authorship & per-page unverified-LLM disclaimers, Issue #3 mathematical clarifications Q1–Q12 & §§5.1–5.2 rewrite, PR #2 `\mathrm` GitHub MathJax standardization, and the Round 3 full §§1–7 multi-agent dual audit)  
 > **Author & Maintainer (Unofficial Exposition)**: Ye Yu (`yeyu.space`), using Gemini in Antigravity ([`LICENSE`](./LICENSE), MIT)
 
 > **Unofficial Exposition Notice**: This repository is an **independent, unofficial natural-language exposition and correspondence guide** reconstructed from [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) (derived from the 2026-11-20 Lean 4 formalization by Levent Alpöge & Claude, [alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)). It has **not** been authored, reviewed, or endorsed by the upstream formalization authors.
@@ -23,12 +23,12 @@ This repository provides a clean, self-contained **two-part** natural-language e
 
 ### Part 1 — Pure Natural-Language, Self-Contained Proofs (§§1–7 + References)
 
-Part 1 is written strictly in standard mathematical prose with **zero Lean 4 identifiers, file paths, or tactic terminology**, presenting an end-to-end proof from the main theorems (§1) through analytic reduction (§2), admissible cyclotomic CM data and twisted-lattice heights (§3), the master inequality closure (§4), and complete proofs of Theorems A, B, and C (§§5–7) with 47 classical references:
+Part 1 is written strictly in standard mathematical prose with **zero Lean 4 identifiers, file paths, or tactic terminology**, presenting an end-to-end proof from the main theorems (§1) through analytic reduction (§2), admissible cyclotomic CM data and twisted-lattice heights (§3), the master inequality closure (§4), and complete proofs of Theorems A, B, and C (§§5–7) with 49 classical references:
 
 | Language | Markdown Source | Typeset PDF (`amsart`, A4) | LaTeX Source | Current Size |
 |---|---|---|---|---|
-| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 46 pages / 453,437 bytes |
-| **Simplified Chinese** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 40 pages / 672,644 bytes |
+| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 50 pages / 491,558 bytes |
+| **Simplified Chinese** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 43 pages / 715,357 bytes |
 
 ### Part 2 — Lean 4 Correspondence, `src/Lib` Index & Verification Companion
 
@@ -36,7 +36,7 @@ Part 2 bridges Part 1 line-by-line to the streamlined human-readable Lean 4 refa
 
 | Document | Markdown Source | Typeset PDF (`amsart`, A4) | LaTeX Source | Current Size |
 |---|---|---|---|---|
-| **English Companion** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 57 pages / 334,827 bytes |
+| **English Companion** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 57 pages / 336,026 bytes |
 
 Contents of Part 2:
 - **§1 Global Mathematical Notation to Lean 4 Dictionary**: Maps every symbol, parameter, space, operator, and analytic budget in Part 1 to its exact Lean 4 identifier and defining module.
@@ -49,13 +49,15 @@ Contents of Part 2:
 
 | File | Role |
 |---|---|
-| [`AUDIT_NOTES.md`](./AUDIT_NOTES.md) | Dual adversarial peer-review audit log (external reviewer `35a915d1-1720-472e-a259-ef7f61db1547` + internal `gemini-4-neon-xhigh` auditor) and Round-1 closure verification record |
+| [`AUDIT_NOTES.md`](./AUDIT_NOTES.md) | Dual adversarial peer-review audit log (Rounds 1–3, including the full §§1–7 multi-agent dual audit against `lsernau/grh-lean`) |
 | [`latex/build_amsart.py`](./latex/build_amsart.py) | Unified Markdown-to-`amsart` LaTeX/PDF compiler (`zh`, `en`, `corr`, `all`) |
 | [`run_option_a.sh`](./run_option_a.sh) | Reproducible cloud script for independent `con-leche --compare` kernel replay |
 | [`option_a_verify.log`](./option_a_verify.log) | Redacted execution log of the 2026-11-21 Option A cloud `con-leche --compare` kernel replay |
 | [`grh_source_verify.log`](./grh_source_verify.log) | Redacted execution log of the 2026-11-27 full from-source `lake build` (803 `.olean`s), `PrintAxioms`, and `leanchecker Main` replay of `lsernau/grh-lean/grh` |
 | [`analyze_dag.py`](./analyze_dag.py) | Streaming dependency-DAG analyzer for the upstream 175,187-module Lean 4 source archive |
 | [`LICENSE`](./LICENSE) | MIT License (plus informational third-party license/copyright notes) |
+
+- **v1.1 §§1–7 Multi-Agent Dual Audit**: All sections (§§1–7), all 49 bibliography entries, and the Lean 4 companion underwent a full multi-agent dual adversarial AI/LLM audit against `lsernau/grh-lean` (details in [`AUDIT_NOTES.md`](./AUDIT_NOTES.md) and [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md); not human-audited).
 
 ---
 
