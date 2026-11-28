@@ -1,7 +1,7 @@
 # The Generalized Riemann Hypothesis: A Self-Contained Natural-Language Proof
 
-> **Upstream Authors**: Levent Alpöge & Claude (2026-11-20 Lean 4 formalization)  
-> **Exposition & Compilation**: Ye Yu (`yeyu.space`), using Gemini in antigravity ([`LICENSE`](./LICENSE), MIT)  
+> **Author (Unofficial Exposition)**: Ye Yu (`yeyu.space`), using Gemini in Antigravity ([`LICENSE`](./LICENSE), MIT)  
+> **Source Basis (Upstream Formalization)**: Reconstructed from [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean), derived from the 2026-11-20 Lean 4 formalization by Levent Alpöge & Claude ([alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)). **Notice**: This is an independent, unofficial exposition and has not been authored, reviewed, or endorsed by the upstream formalization authors.  
 > **Companion Part 2 (Lean 4 Correspondence, Library Index & Verification)**: [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) ([`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf))  
 > **Personal-Project Disclosure**: Ye Yu is currently an employee of Google; however, this exposition was generated using a personal account on public versions of the Gemini 4 family, independently in a personal capacity (using Antigravity) with no proprietary internal resources and no Google endorsement.
 

@@ -2,7 +2,9 @@
 
 > **Language / 语言**：[English](./README.md) | [简体中文](./README.zh-CN.md)  
 > **发布版本**：`sdyy1990/riemann-hypothesis` **v1.0**（紧凑双部分 `amsart` 公开版）  
-> **作者与维护者**：Ye Yu（`yeyu.space`，using Gemini in antigravity，基于 [`LICENSE`](./LICENSE) MIT 协议开源）
+> **作者与维护者（非官方导读整理）**：Ye Yu（`yeyu.space`，using Gemini in Antigravity，基于 [`LICENSE`](./LICENSE) MIT 协议开源）
+
+> **非官方解读声明（Unofficial Exposition Notice）**：本仓库系基于精简可读版 Lean 4 形式化仓库 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)（源自 Levent Alpöge 与 Claude 于 2026-11-20 发布的原始 Lean 4 形式化证明，[alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)）独立整理的**非官方自然语言导读与对照手册**，未经原形式化证明作者撰写、审阅或背书。
 
 > **个人项目声明（Personal-Project Disclosure）**：Ye Yu 目前就职于 Google；但本自然语言证明与形式化对照仓库系作者使用个人账号、通过公开版本的 Gemini 4 系列模型生成与整理（Ye Yu is currently an employee of Google; however, this exposition and correspondence repository was generated using a personal account on public versions of the Gemini 4 family.）。本项目在个人身份下于 Antigravity 独立完成，不代表 Google 的立场、工作成果或官方背书，亦未使用任何 Google 内部非公开资源。
 
@@ -18,8 +20,8 @@
 
 | 语言版本 | Markdown 源码 | `amsart` 排版 PDF（A4） | LaTeX 源码 | 当前页数与体积 |
 |---|---|---|---|---|
-| **简体中文** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 38 页 / 617,747 字节 |
-| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 43 页 / 411,986 字节 |
+| **简体中文** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 38 页 / 619,560 字节 |
+| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 43 页 / 412,506 字节 |
 
 ### 第二部分：Lean 4 形式化对照、`src/Lib` 十六大领域索引与验证记录
 
@@ -27,7 +29,7 @@
 
 | 文档 | Markdown 源码 | `amsart` 排版 PDF（A4） | LaTeX 源码 | 当前页数与体积 |
 |---|---|---|---|---|
-| **英文技术对照手册** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 56 页 / 323,828 字节 |
+| **英文技术对照手册** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 56 页 / 323,849 字节 |
 
 第二部分核心内容包括：
 - **第 1 节 · 全局数学符号—Lean 4 对照词典**：将第一部分每个符号、参数、空间、算子与分析预算精确映射至 `src/` 中的 Lean 标识符与定义文件。

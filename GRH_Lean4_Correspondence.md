@@ -2,6 +2,7 @@
 
 > **Language**: English (paired technical correspondence companion to Part 1: [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) ([`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf)) and [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) ([`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf)))  
 > **Author & Maintainer**: Ye Yu, yeyu.space, using Gemini in antigravity  
+> **Notice**: This is an independent, unofficial companion and has not been authored, reviewed, or endorsed by the upstream formalization authors.  
 > **Personal-Project Disclosure**: Ye Yu is currently an employee of Google; however, this repository and its expositions, correspondence manual, scripts, and PDFs were generated independently in a personal capacity using a personal account on public versions of the Gemini 4 model family (in Antigravity). It does not represent the views, work, or official endorsement of Google, and uses no proprietary internal resources.  
 > **Source Basis**: Streamlined, human-readable Lean 4 formalization [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) (released 2026-11-25; **803** `.lean` files / **299,902** effective lines of code, comprising **495** files / **177,492** lines in `src/Lib` and **308** files / **122,410** lines in `src/Statements.lean`, `src/Main.lean`, and the **306** files of `src/New/`), derived from the original 2026-11-20 Lean 4 formalization by Levent Alpöge and Claude ([alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)).
 

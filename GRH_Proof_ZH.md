@@ -1,7 +1,7 @@
 # 广义黎曼猜想：自包含自然语言证明
 
-> **原作者（形式化证明）**：Levent Alpöge 与 Claude（2026-11-20 Lean 4 形式化）  
-> **自然语言整编与排版**：Ye Yu（`yeyu.space`，using Gemini in antigravity，[`LICENSE`](./LICENSE) MIT）  
+> **作者（非官方自然语言导读与整理）**：Ye Yu（`yeyu.space`，using Gemini in Antigravity，[`LICENSE`](./LICENSE) MIT）  
+> **原始形式化依据**：整理自精简可读版 Lean 4 形式化仓库 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)，源自 Levent Alpöge 与 Claude 于 2026-11-20 发布的原始 Lean 4 形式化证明（[alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)）。**声明**：本文系独立的非官方自然语言解读，未经原形式化证明作者撰写、审阅或背书。  
 > **配套第二部分（Lean 4 对照、基础库索引与校验记录）**：[`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md)（[`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf)）  
 > **个人项目声明**：Ye Yu 目前就职于 Google；但本自然语言证明系作者使用个人账号、通过公开版本的 Gemini 4 系列模型在 Antigravity 独立生成与整理，不代表 Google 的立场、工作成果或官方背书，亦未使用任何 Google 内部非公开资源。
 

@@ -1450,23 +1450,26 @@ def get_target_configs() -> Dict[str, TargetConfig]:
             is_zh=True,
             title="广义黎曼猜想（GRH）自然语言证明",
             short_title="广义黎曼猜想（GRH）自然语言证明",
-            authors=["Levent Alp\\\"oge", "Claude"],
+            short_author="广义黎曼猜想自然语言证明导读",
+            authors=["Ye Yu"],
             thanks=(
-                r"自然语言证明整编、导读与 \LaTeX{} 排版：Ye Yu（\texttt{yeyu.space}，using Gemini in Antigravity），"
-                r"基于精简可读版 Lean~4 形式化仓库 \texttt{lsernau/grh-lean}。"
+                r"非官方自然语言证明导读、整编与 \LaTeX{} 排版：Ye Yu（\texttt{yeyu.space}，using Gemini in Antigravity），"
+                r"基于精简可读版 Lean~4 形式化仓库 \texttt{lsernau/grh-lean}（源自 Levent Alp\"oge 与 Claude 2026-11-20 的原始 Lean~4 形式化证明，"
+                r"\texttt{alpo.ge/remark.pdf}）。声明：本文系独立的非官方自然语言解读，未经原形式化证明作者撰写、审阅或背书。"
                 r"个人项目声明：Ye Yu 目前就职于 Google；但本仓库及其证明文本、脚本与 PDF 均系作者以个人身份、"
                 r"通过个人账号在公开版本的 Gemini~4 系列模型（Antigravity）上独立生成，"
                 r"不代表 Google 的立场、工作成果或官方背书，亦未使用任何 Google 内部专有资源。\spacefactor=3000\relax"
             ),
             abstract=(
-                r"本文基于精简可读版 Lean~4 形式化仓库 \texttt{lsernau/grh-lean}，给出黎曼猜想（RH）与全体 Dirichlet $L$-函数广义黎曼猜想（GRH）"
-                r"的纯数学自然语言证明。证明首先将临界带零点问题归约为单侧加权素数幂余项判准，继而在分圆 CM 域与全正定酉群的迭代 Theta 提升链上构建目标扭转格，"
+                r"本文系基于精简可读版 Lean~4 形式化仓库 \texttt{lsernau/grh-lean}（源自 Levent Alp\"oge 与 Claude 2026-11-20 的原始形式化证明）"
+                r"独立整理的非官方纯数学自然语言证明导读，给出黎曼猜想（RH）与全体 Dirichlet $L$-函数广义黎曼猜想（GRH）的自包含纯数学阐述。"
+                r"证明首先将临界带零点问题归约为单侧加权素数幂余项判准，继而在分圆 CM 域与全正定酉群的迭代 Theta 提升链上构建目标扭转格，"
                 r"通过 Poincaré 级数、迭代跷跷板恒等式、CM 形式群 Frobenius 同余与整体大筛法（定理~A 与定理~B）给出上界，"
                 r"再结合链行列式分解、单步比较算子消去伪提升与 Ribet/Taylor--Wiles/Selmer/Breuil--Kisin 正则扭转族（定理~C）给出下界。"
                 r"两界对消主高度项导出主不等式 $(*)$，进而确立单侧余项幂次衰减与半平面非零定理，最终经函数方程对称性完成 RH 与 GRH 的闭合。"
             ),
             pdftitle="广义黎曼猜想（GRH）自然语言证明",
-            pdfauthor="Levent Alpoge and Claude; exposition by Ye Yu",
+            pdfauthor="Ye Yu",
         ),
         "en": TargetConfig(
             name="en",
@@ -1476,19 +1479,22 @@ def get_target_configs() -> Dict[str, TargetConfig]:
             is_zh=False,
             title="Generalized Riemann Hypothesis (GRH): A Self-Contained Natural-Language Proof",
             short_title="Generalized Riemann Hypothesis (GRH)",
-            authors=["Levent Alp\\\"oge", "Claude"],
+            short_author="Ye Yu",
+            authors=["Ye Yu"],
             thanks=(
-                r"Natural-language exposition and \LaTeX{} typesetting by Ye Yu (\texttt{yeyu.space}, using Gemini in Antigravity) "
-                r"from \texttt{lsernau/grh-lean} (Lean~4). "
+                r"Unofficial natural-language exposition and \LaTeX{} typesetting by Ye Yu (\texttt{yeyu.space}, using Gemini in Antigravity), "
+                r"reconstructed from the streamlined Lean~4 formalization \texttt{lsernau/grh-lean} (derived from the 2026-11-20 Lean~4 formalization "
+                r"by Levent Alp\"oge and Claude, \texttt{alpo.ge/remark.pdf}). Notice: this is an independent, unofficial exposition and has not been "
+                r"authored, reviewed, or endorsed by the upstream formalization authors. "
                 r"Personal-project disclosure: Ye Yu is currently an employee of Google; however, this repository and its expositions, "
                 r"scripts, and PDFs were generated independently in a personal capacity using a personal account on public versions "
                 r"of the Gemini~4 model family (in Antigravity). It represents no views, work, or official endorsement of Google, "
                 r"and uses no proprietary internal resources."
             ),
             abstract=(
-                r"Based on the streamlined Lean~4 formalization \texttt{lsernau/grh-lean}, this monograph presents a self-contained "
-                r"pure-mathematics natural-language proof of the Riemann Hypothesis (RH) and the Generalized Riemann Hypothesis (GRH) "
-                r"for all Dirichlet $L$-functions. After reducing critical-line zeros to a one-sided weighted prime-power remainder criterion, "
+                r"This unofficial monograph presents an independent, self-contained natural-language exposition of the proof of the Riemann Hypothesis (RH) "
+                r"and the Generalized Riemann Hypothesis (GRH) for all Dirichlet $L$-functions, reconstructed from the streamlined Lean~4 formalization "
+                r"\texttt{lsernau/grh-lean} (derived from the 2026-11-20 formalization by Levent Alp\"oge and Claude). After reducing critical-line zeros to a one-sided weighted prime-power remainder criterion, "
                 r"the argument constructs a twisted lattice on target algebraic modular forms over iterated theta-lift chains on definite "
                 r"unitary groups. Upper bounds from Poincar\'e series, the iterated seesaw identity, formal-group Frobenius congruences, "
                 r"and the large sieve (Theorems~A and~B) are matched against lower bounds from chain determinant factorization, false-lift "
@@ -1497,7 +1503,7 @@ def get_target_configs() -> Dict[str, TargetConfig]:
                 r"prime-remainder bound, right half-plane nonvanishing, and both RH and GRH."
             ),
             pdftitle="Generalized Riemann Hypothesis (GRH): A Self-Contained Natural-Language Proof",
-            pdfauthor="Levent Alpoge and Claude; exposition by Ye Yu",
+            pdfauthor="Ye Yu",
         ),
         "corr": TargetConfig(
             name="corr",
@@ -1512,7 +1518,8 @@ def get_target_configs() -> Dict[str, TargetConfig]:
             thanks=(
                 r"Prepared by Ye Yu (\texttt{yeyu.space}, using Gemini in Antigravity), based on the streamlined Lean~4 formalization "
                 r"\texttt{lsernau/grh-lean} (2026-11-25) derived from the original 2026-11-20 formalization by Levent Alp\"oge and Claude "
-                r"(\texttt{alpo.ge/remark.pdf}). "
+                r"(\texttt{alpo.ge/remark.pdf}). Notice: this companion is an independent, unofficial reference and has not been authored, "
+                r"reviewed, or endorsed by the upstream formalization authors. "
                 r"Personal-project disclosure: Ye Yu is currently an employee of Google; however, this repository and its expositions, "
                 r"correspondence manual, scripts, and PDFs were generated independently in a personal capacity using a personal account "
                 r"on public versions of the Gemini~4 model family (in Antigravity). It does not represent the views, work, or official "
@@ -1528,7 +1535,7 @@ def get_target_configs() -> Dict[str, TargetConfig]:
                 r"three-file trusted statement boundary and independent \texttt{con-leche} kernel replay."
             ),
             pdftitle="Generalized Riemann Hypothesis in Lean 4: Notation Dictionary, Theorem Correspondence, and Background Library Overview",
-            pdfauthor="Ye Yu (using Gemini in Antigravity); based on Levent Alpoge, Claude, and lsernau/grh-lean",
+            pdfauthor="Ye Yu",
         ),
     }
 

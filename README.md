@@ -2,7 +2,9 @@
 
 > **Language / 语言**: [English](./README.md) | [简体中文](./README.zh-CN.md)  
 > **Release**: `sdyy1990/riemann-hypothesis` **v1.0** (Compact 2-Part `amsart` Public Edition)  
-> **Author & Maintainer**: Ye Yu (`yeyu.space`), using Gemini in antigravity ([`LICENSE`](./LICENSE), MIT)
+> **Author & Maintainer (Unofficial Exposition)**: Ye Yu (`yeyu.space`), using Gemini in Antigravity ([`LICENSE`](./LICENSE), MIT)
+
+> **Unofficial Exposition Notice**: This repository is an **independent, unofficial natural-language exposition and correspondence guide** reconstructed from [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) (derived from the 2026-11-20 Lean 4 formalization by Levent Alpöge & Claude, [alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)). It has **not** been authored, reviewed, or endorsed by the upstream formalization authors.
 
 > **Personal-Project Disclosure**: Ye Yu is currently an employee of Google; however, this exposition and correspondence repository was generated using a personal account on public versions of the Gemini 4 family. Prepared independently in a personal capacity (using Antigravity), it does not represent the views, work, or official endorsement of Google, and uses no proprietary internal resources.
 
@@ -18,8 +20,8 @@ Part 1 is written strictly in standard mathematical prose with **zero Lean 4 ide
 
 | Language | Markdown Source | Typeset PDF (`amsart`, A4) | LaTeX Source | Current Size |
 |---|---|---|---|---|
-| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 43 pages / 411,986 bytes |
-| **Simplified Chinese** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 38 pages / 617,747 bytes |
+| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 43 pages / 412,506 bytes |
+| **Simplified Chinese** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 38 pages / 619,560 bytes |
 
 ### Part 2 — Lean 4 Correspondence, `src/Lib` Index & Verification Companion
 
@@ -27,7 +29,7 @@ Part 2 bridges Part 1 line-by-line to the streamlined human-readable Lean 4 refa
 
 | Document | Markdown Source | Typeset PDF (`amsart`, A4) | LaTeX Source | Current Size |
 |---|---|---|---|---|
-| **English Companion** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 56 pages / 323,828 bytes |
+| **English Companion** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 56 pages / 323,849 bytes |
 
 Contents of Part 2:
 - **§1 Global Mathematical Notation to Lean 4 Dictionary**: Maps every symbol, parameter, space, operator, and analytic budget in Part 1 to its exact Lean 4 identifier and defining module.
