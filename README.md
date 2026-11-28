@@ -8,6 +8,7 @@
 > - **What Is Actually Verified:** The **only** certain and established fact in this project is that the underlying **Lean 4 formal verification** (from [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)) compiles and passes the **Lean kernel verifier** (using only the three standard axioms: `propext`, `Classical.choice`, `Quot.sound`).
 
 > **Language / 语言**: [English](./README.md) | [简体中文](./README.zh-CN.md)  
+> **Visual Walkthrough Videos (LLM-Generated, Unverified)**: [YouTube (EN)](https://youtu.be/vcHAl3cDcGI) | [Bilibili (中文 / 双语字幕)](https://b23.tv/vpTFcJD)  
 > **Release**: `sdyy1990/riemann-hypothesis` **v1.1** (Compact 2-Part `amsart` Public Edition — incorporates Issue #1 authorship & per-page unverified-LLM disclaimers, Issue #3 mathematical clarifications Q1–Q12 & §§5.1–5.2 rewrite, PR #2 `\mathrm` GitHub MathJax standardization, and the Round 3 full §§1–7 multi-agent dual audit)  
 > **Author & Maintainer (Unofficial Exposition)**: Ye Yu (`yeyu.space`), using Gemini in Antigravity ([`LICENSE`](./LICENSE), MIT)
 
@@ -44,6 +45,17 @@ Contents of Part 2:
 - **§3 Background Library Overview (`src/Lib`)**: Technical index of all **16** foundational domains (**495** files / **177,492** effective LOC, including the zero-axiom `Lib/Speed` configuration).
 - **§4 Trusted Computing Base (TCB) & Verification**: Three-file statement boundary (`src/Statements.lean`, `src/Main.lean`, `src/New/Main.lean`) and independent `con-leche` kernel replay records.
 - **§5 Attribution, Credits & Personal-Project Disclosure**.
+
+### Companion Visual Walkthrough Videos (~10 min)
+
+An unofficial, 3Blue1Brown-style Manim animated overview of the proof architecture (analytic reduction, cyclotomic CM arena, and the three-pillar cancellation):
+
+| Platform / Edition | Link | Format & Notes |
+|---|---|---|
+| **YouTube (English)** | [Watch on YouTube (`youtu.be/vcHAl3cDcGI`)](https://youtu.be/vcHAl3cDcGI) | English voiceover & subtitles (~10 min) |
+| **Bilibili (简体中文 + 双语字幕)** | [【硬核可视化】广义黎曼猜想 Lean 4 证明全拆解 (`b23.tv/vpTFcJD`)](https://b23.tv/vpTFcJD) | Chinese voiceover with burned-in bilingual subtitles (~10 min) |
+
+> **Video Disclaimer**: Like all natural-language expositions in this repository, these videos were **generated with Gemini 4 in Antigravity and have not been verified by a mathematician** (the currently published cut was rendered against `v1.0`, prior to the `v1.1` §§1–7 audit and `METHODOLOGY_AND_EXPLORATIONS` addition; please refer to the `v1.1` PDFs and upstream Lean 4 source for the latest details).
 
 ### Supporting Reproducible & Audit Files
 

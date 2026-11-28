@@ -8,6 +8,7 @@
 > - **唯一具有确定性的部分**：整个项目中**唯一确定且经严格机器验证的事实**，仅限于底层 **Lean 4 形式化证明代码**（来自 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)）已成功编译并通过 **Lean 内核验证器**（仅依赖三条标准公理：`propext`、`Classical.choice`、`Quot.sound`）。
 
 > **Language / 语言**：[English](./README.md) | [简体中文](./README.zh-CN.md)  
+> **可视化讲解视频（LLM 生成，未经验证）**：[哔哩哔哩 · 【硬核可视化】广义黎曼猜想 Lean 4 证明全拆解](https://b23.tv/vpTFcJD) | [YouTube（英文版）](https://youtu.be/vcHAl3cDcGI)  
 > **发布版本**：`sdyy1990/riemann-hypothesis` **v1.1**（紧凑双部分 `amsart` 公开版——包含 Issue #1 作者署名与逐页未经验证 LLM 免责标识、Issue #3 数学澄清 Q1–Q12 与第 5.1–5.2 节重写、PR #2 GitHub MathJax `\mathrm` 标准化，以及第 1–7 节全量多智能体双审校记录）  
 > **作者与维护者（非官方导读整理）**：Ye Yu（`yeyu.space`，using Gemini in Antigravity，基于 [`LICENSE`](./LICENSE) MIT 协议开源）
 
@@ -44,6 +45,17 @@
 - **第 3 节 · 背景基础库总览（`src/Lib`）**：系统梳理十六大数学基础领域（**495** 个文件 / **177,492** 行有效代码，含零公理配置模块 `Lib/Speed`）。
 - **第 4 节 · 可信计算基（TCB）与内核校验**：说明极小三文件定理边界（`src/Statements.lean`、`src/Main.lean`、`src/New/Main.lean`）及独立 `con-leche` 内核重放记录。
 - **第 5 节 · 三层署名、致谢与个人项目声明**。
+
+### 配套可视化讲解视频（约 10 分钟）
+
+以 3Blue1Brown 风格 Manim 动画直观拆解证明的整体骨架（解析归约、分圆 CM 域竞技场与三大支柱主项对消）：
+
+| 平台 / 语言版本 | 视频链接 | 形式与说明 |
+|---|---|---|
+| **哔哩哔哩（简体中文 + 双语字幕）** | [【硬核可视化】广义黎曼猜想 Lean 4 证明全拆解（`b23.tv/vpTFcJD`）](https://b23.tv/vpTFcJD) | 中文配音 + 烧录中英双语字幕（约 10 分钟） |
+| **YouTube（English）** | [Watch on YouTube（`youtu.be/vcHAl3cDcGI`）](https://youtu.be/vcHAl3cDcGI) | 英文配音 + 英文字幕（约 10 分钟） |
+
+> **视频免责与版本说明**：与本仓库所有自然语言文本一样，以上讲解视频均**由 Antigravity 中的 Gemini 4 生成，未经数学专业人员审校**，不保证表述无误；当前已发布版本基于 `v1.0` 制作（早于 `v1.1` 第 1–7 节全量审校与方法论/压缩探索文档补充），最新细节请以 `v1.1` PDF 与上游 Lean 4 源码为准。
 
 ### 配套可复现构建与审计文件
 
