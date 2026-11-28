@@ -1,5 +1,12 @@
 # Adversarial Peer-Review Audit & Closure Notes
 
+> [!CAUTION]
+> **IMPORTANT DISCLAIMER — AI/LLM-Executed Checks Only, Not Human Mathematical Verification:**
+> - **No Advanced Mathematical Training:** The repository maintainer (**Ye Yu**) does **not** have mathematical ability or training beyond the **undergraduate level**.
+> - **No Human Review & No Guarantee:** The human author has **not** carefully reviewed or audited the natural-language proof, correspondence text, or even these audit notes, and offers **no guarantee whatsoever** of the accuracy, faithfulness, or correctness of any natural-language content.
+> - **LLM-Generated Audit & Text:** Even this `AUDIT_NOTES.md` log and its `"APPROVED"` verdicts reflect **AI/LLM-executed adversarial checks** rather than careful human mathematical verification. Both the natural-language text and the LLM audit notes **may contain logical errors, oversights, or mistranslations**, and are unofficial / unreviewed by the upstream formalization authors.
+> - **Only Verified Fact:** The **only** certain and established part of this project is that the underlying **Lean 4 formal verification** compiles and passes the **Lean kernel verifier** (using only the three standard axioms: `propext`, `Classical.choice`, `Quot.sound`).
+
 ## Compact 2-Part `amsart` Release — Dual Adversarial Audit Log (Round 1 → Round 2 APPROVED)
 
 - **Audit Sources & Final Round-2 Verdicts**:
