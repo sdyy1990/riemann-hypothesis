@@ -8,7 +8,7 @@
 > - **唯一具有确定性的部分**：整个项目中**唯一确定且经严格机器验证的事实**，仅限于底层 **Lean 4 形式化证明代码**（来自 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)）已成功编译并通过 **Lean 内核验证器**（仅依赖三条标准公理：`propext`、`Classical.choice`、`Quot.sound`）。
 
 > **Language / 语言**：[English](./README.md) | [简体中文](./README.zh-CN.md)  
-> **可视化讲解视频（LLM 生成，未经验证）**：[哔哩哔哩 · 【硬核可视化】广义黎曼猜想 Lean 4 证明全拆解](https://b23.tv/vpTFcJD) | [YouTube（英文版）](https://youtu.be/vcHAl3cDcGI)  
+> **可视化讲解视频（LLM 生成，未经验证）**：[哔哩哔哩 · 【硬核可视化】广义黎曼猜想 Lean 4 证明全拆解](https://b23.tv/vpTFcJD) | [YouTube（英文版 v1.1）](https://youtu.be/3TiGJ2Bafis)  
 > **发布版本**：`sdyy1990/riemann-hypothesis` **v1.1**（紧凑双部分 `amsart` 公开版——包含 Issue #1 作者署名与逐页未经验证 LLM 免责标识、Issue #3 数学澄清 Q1–Q12 与第 5.1–5.2 节重写、PR #2 GitHub MathJax `\mathrm` 标准化，以及第 1–7 节全量多智能体双审校记录）  
 > **作者与维护者（非官方导读整理）**：Ye Yu（`yeyu.space`，using Gemini in Antigravity，基于 [`LICENSE`](./LICENSE) MIT 协议开源）
 
@@ -53,9 +53,9 @@
 | 平台 / 语言版本 | 视频链接 | 形式与说明 |
 |---|---|---|
 | **哔哩哔哩（简体中文 + 双语字幕）** | [【硬核可视化】广义黎曼猜想 Lean 4 证明全拆解（`b23.tv/vpTFcJD`）](https://b23.tv/vpTFcJD) | 中文配音 + 烧录中英双语字幕（约 10 分钟） |
-| **YouTube（English）** | [Watch on YouTube（`youtu.be/vcHAl3cDcGI`）](https://youtu.be/vcHAl3cDcGI) | 英文配音 + 英文字幕（约 10 分钟） |
+| **YouTube（English, v1.1）** | [Watch on YouTube（`youtu.be/3TiGJ2Bafis`）](https://youtu.be/3TiGJ2Bafis) | 英文配音 + 英文字幕，`v1.1` 修订版（约 10 分钟） |
 
-> **视频免责与版本说明**：与本仓库所有自然语言文本一样，以上讲解视频均**由 Antigravity 中的 Gemini 4 生成，未经数学专业人员审校**，不保证表述无误；当前已发布版本基于 `v1.0` 制作（早于 `v1.1` 第 1–7 节全量审校与方法论/压缩探索文档补充），最新细节请以 `v1.1` PDF 与上游 Lean 4 源码为准。
+> **视频免责与版本说明**：与本仓库所有自然语言文本一样，以上讲解视频均**由 Antigravity 中的 Gemini 4 生成，未经数学专业人员审校**，不保证表述无误；其中 YouTube 英文版（`youtu.be/3TiGJ2Bafis`）已更新至包含片头/全程免责标识与第 1–7 节审校修订的 `v1.1` 版，目前 B 站链接（`b23.tv/vpTFcJD`）仍为 `v1.0` 版（早于 `v1.1` 审校与方法论补充），最新细节请以 `v1.1` PDF 与上游 Lean 4 源码为准。
 
 ### 配套可复现构建与审计文件
 
