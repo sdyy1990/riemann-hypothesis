@@ -9,6 +9,7 @@
 
 > **Language / 语言**: [English](./README.md) | [简体中文](./README.zh-CN.md)  
 > **Visual Walkthrough Videos (LLM-Generated, Unverified)**: [YouTube (EN, v1.1)](https://youtu.be/3TiGJ2Bafis) | [Bilibili (中文 / 双语字幕, v1.1)](https://b23.tv/vpTFcJD)  
+> **Community Audits & PRs Welcome**: Issues and Pull Requests auditing or improving the exposition against `lsernau/grh-lean` are warmly welcomed — see [`CONTRIBUTING.md`](./CONTRIBUTING.md) (Markdown-only edits are fine; no need to rebuild PDFs).  
 > **Release**: `sdyy1990/riemann-hypothesis` **v1.1** (Compact 2-Part `amsart` Public Edition — incorporates Issue #1 authorship & per-page unverified-LLM disclaimers, Issue #3 mathematical clarifications Q1–Q12 & §§5.1–5.2 rewrite, PR #2 `\mathrm` GitHub MathJax standardization, and the Round 3 full §§1–7 multi-agent dual audit)  
 > **Author & Maintainer (Unofficial Exposition)**: Ye Yu (`yeyu.space`), using Gemini in Antigravity ([`LICENSE`](./LICENSE), MIT)
 
@@ -63,6 +64,7 @@ An unofficial, 3Blue1Brown-style Manim animated overview of the proof architectu
 |---|---|
 | [`METHODOLOGY_AND_EXPLORATIONS.md`](./METHODOLOGY_AND_EXPLORATIONS.md) ([简体中文](./METHODOLOGY_AND_EXPLORATIONS.zh-CN.md)) | Project methodology, LLM math-audit failure taxonomy, empirical Lean 4 proof-compression checkpoints, and cross-pillar mathematical obstruction analysis |
 | [`AUDIT_NOTES.md`](./AUDIT_NOTES.md) | Dual adversarial peer-review audit log (Rounds 1–3, including the full §§1–7 multi-agent dual audit against `lsernau/grh-lean`) |
+| [`CONTRIBUTING.md`](./CONTRIBUTING.md) | Community audit & Pull Request guide (how to cite `lsernau/grh-lean` and submit Markdown-only fixes) |
 | [`latex/build_amsart.py`](./latex/build_amsart.py) | Unified Markdown-to-`amsart` LaTeX/PDF compiler (`zh`, `en`, `corr`, `all`) |
 | [`run_option_a.sh`](./run_option_a.sh) | Reproducible cloud script for independent `con-leche --compare` kernel replay |
 | [`option_a_verify.log`](./option_a_verify.log) | Redacted execution log of the 2026-11-21 Option A cloud `con-leche --compare` kernel replay |
@@ -174,7 +176,17 @@ python3 latex/build_amsart.py --target corr --copy-root
 
 ---
 
-## 6. Three-Tier Attribution, Credits & Disclosure
+## 6. Contributing & Community Audits (PRs Welcome)
+
+Readers, mathematicians, and Lean 4 users are warmly invited to open **Issues** or **Pull Requests** to report or fix mathematical inaccuracies, missing hypotheses, translation errors, or correspondence mismatches against the verified Lean 4 formalization [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean).
+
+- **How to trace any claim**: Look up symbols in [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) §1 and jump 1-to-1 from Part 1 §$k$ ($k = 1,\dots,7$) to Companion §2.$k$ for the corresponding `src/Statements.lean`, `src/Main.lean`, and `src/New/` modules.
+- **Markdown-only PRs are fine**: Edit the `.md` files directly (even via the GitHub web editor) and cite the reviewed commit SHA plus the exact `lsernau/grh-lean` file/declaration. You do not need to install Tectonic or rebuild PDFs — the maintainer will regenerate the PDFs after merge.
+- **Full guidelines**: See [`CONTRIBUTING.md`](./CONTRIBUTING.md) (all contributions follow the repository MIT [`LICENSE`](./LICENSE)).
+
+---
+
+## 7. Three-Tier Attribution, Credits & Disclosure
 
 - **Tier 1 — Original Mathematical Formalization**: **Levent Alpöge** & **Claude** (2026-11-20 Lean 4 formalization of RH & Dirichlet GRH; [alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)).
 - **Tier 2 — Streamlined Source & Community Verification Ecosystem**: [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) (2026-11-25 human-readable refactoring), **Andrew Sutherland** ([math.mit.edu/~drew/grh/](https://math.mit.edu/~drew/grh/)), [`Deicyde/riemann-hypothesis`](https://github.com/Deicyde/riemann-hypothesis) (`comparator`/`nanoda`), `con-leche`, **Robin Zhang** / ConjectureLabs ([Hexagon Math `2611.00809`](https://hexagonmath.org/pdf/2611.00809v2)), **Kaiwen Jin** ([`yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis`](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis)), and [`tamnd/riemann`](https://github.com/tamnd/riemann).

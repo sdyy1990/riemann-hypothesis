@@ -9,6 +9,7 @@
 
 > **Language / 语言**：[English](./README.md) | [简体中文](./README.zh-CN.md)  
 > **可视化讲解视频（LLM 生成，未经验证）**：[哔哩哔哩 · 【硬核可视化 v1.1】广义黎曼猜想 Lean 4 证明全拆解](https://b23.tv/vpTFcJD) | [YouTube（英文版 v1.1）](https://youtu.be/3TiGJ2Bafis)  
+> **欢迎社区审校与 PR**：非常欢迎通过 Issue 或 Pull Request 核对正文与 `lsernau/grh-lean` 的差异并提交改进，详见 [`CONTRIBUTING.md`](./CONTRIBUTING.md)（仅修改 Markdown 即可，无需本地重编 PDF）。  
 > **发布版本**：`sdyy1990/riemann-hypothesis` **v1.1**（紧凑双部分 `amsart` 公开版——包含 Issue #1 作者署名与逐页未经验证 LLM 免责标识、Issue #3 数学澄清 Q1–Q12 与第 5.1–5.2 节重写、PR #2 GitHub MathJax `\mathrm` 标准化，以及第 1–7 节全量多智能体双审校记录）  
 > **作者与维护者（非官方导读整理）**：Ye Yu（`yeyu.space`，using Gemini in Antigravity，基于 [`LICENSE`](./LICENSE) MIT 协议开源）
 
@@ -63,6 +64,7 @@
 |---|---|
 | [`METHODOLOGY_AND_EXPLORATIONS.zh-CN.md`](./METHODOLOGY_AND_EXPLORATIONS.zh-CN.md) ([English](./METHODOLOGY_AND_EXPLORATIONS.md)) | 项目方法论与证明压缩探索实录（含双核校验、LLM 审校失效模式清单、Lean 4 重构里程碑及 `PropOf`/结构死锁负结果分析） |
 | [`AUDIT_NOTES.md`](./AUDIT_NOTES.md) | 双独立对抗式审稿记录（含第 1–3 轮及面向 `lsernau/grh-lean` 的第 1–7 节全量多智能体双审校核验清单） |
+| [`CONTRIBUTING.md`](./CONTRIBUTING.md) | 社区审校与 PR 贡献指南（如何对照 `lsernau/grh-lean` 定位核查并仅通过 Markdown 提交修正） |
 | [`latex/build_amsart.py`](./latex/build_amsart.py) | 统一 Markdown 转 `amsart` LaTeX/PDF 编译器（支持 `zh`、`en`、`corr`、`all`） |
 | [`run_option_a.sh`](./run_option_a.sh) | Option A 云端独立内核重放复现脚本（`con-leche --compare`） |
 | [`option_a_verify.log`](./option_a_verify.log) | 2026-11-21 Option A 云端 `con-leche --compare` 内核重放实测日志（已脱敏） |
@@ -174,7 +176,17 @@ python3 latex/build_amsart.py --target corr --copy-root
 
 ---
 
-## 六、三层署名、致谢与个人项目声明
+## 六、欢迎参与审校与提交 PR
+
+诚邀数学研究者、Lean 4 社区成员及所有读者通过 **Issue** 或 **Pull Request** 协助核查并改进本仓库中的数学表述、翻译细节或形式化对照映射。
+
+- **如何定位并核对源码**：可借助 [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) 第 1 节（全局符号词典）与第 $2.k$ 节（与正文第 $k$ 节 $k=1,\dots,7$ 一一对应），直接对照 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) 中的 `src/Statements.lean`、`src/Main.lean` 与 `src/New/` 源码。
+- **仅需修改 Markdown 即可提交 PR**：在 GitHub 网页端直接编辑 `.md` 并附上所审校的 commit SHA 与对应 Lean 文件/声明名即可，**无需本地安装 Tectonic 或重编 PDF**（PR 合并后由维护者统一重编更新 PDF）。
+- **详细规范**：请参阅 [`CONTRIBUTING.md`](./CONTRIBUTING.md)（所有贡献均按 MIT 协议 [`LICENSE`](./LICENSE) 开源）。
+
+---
+
+## 七、三层署名、致谢与个人项目声明
 
 - **第一层 · 原作数学形式化归属**：**Levent Alpöge** 与 **Claude**（2026-11-20 发布的 RH 与 Dirichlet GRH 完整 Lean 4 形式化证明；[alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)）。
 - **第二层 · 精简可读源码与社区校验生态**：[`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)（2026-11-25 人类可读重构版）、**Andrew Sutherland**（[math.mit.edu/~drew/grh/](https://math.mit.edu/~drew/grh/)）、[`Deicyde/riemann-hypothesis`](https://github.com/Deicyde/riemann-hypothesis)（`comparator`/`nanoda`）、`con-leche`、**Robin Zhang / ConjectureLabs**（[Hexagon Math `2611.00809`](https://hexagonmath.org/pdf/2611.00809v2)）、**Kaiwen Jin**（[`yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis`](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis)）及 [`tamnd/riemann`](https://github.com/tamnd/riemann)。
