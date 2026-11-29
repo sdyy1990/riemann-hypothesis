@@ -120,7 +120,7 @@
 
 \title[广义黎曼猜想（GRH）自然语言证明]{广义黎曼猜想：自包含自然语言证明}
 \author[LLM 生成 --- 未经验证 (LLM-generated, not verified)]{Ye Yu}
-\thanks{非官方自然语言证明导读、整编与 \LaTeX{} 排版：本仓库维护者（\texttt{yeyu.space}，using Gemini in Antigravity），基于精简可读版 Lean~4 形式化仓库 \texttt{lsernau/grh-lean}（源自 Levent Alp\"oge 与 Claude 2026-11-20 的原始 Lean~4 形式化证明，\texttt{alpo.ge/remark.pdf}）。声明：本文系独立的非官方自然语言解读，未经原形式化证明作者撰写、审阅或背书。个人项目声明：本仓库维护者目前就职于 Google；但本仓库及其证明文本、脚本与 PDF 均系作者以个人身份、通过个人账号在公开版本的 Gemini~4 系列模型（Antigravity）上独立生成，不代表 Google 的立场、工作成果或官方背书，亦未使用任何 Google 内部专有资源。\spacefactor=3000\relax}
+\thanks{非官方自然语言证明导读、整编与 \LaTeX{} 排版：本仓库维护者（\texttt{yeyu.space}，using Gemini in Antigravity），基于精简可读版 Lean~4 形式化仓库 \texttt{lsernau/grh-lean} 提交 \texttt{72fead102f663d5c7a407964a13dc0cf9d977207}（\texttt{72fead10}，2026-11-25）（源自 Levent Alp\"oge 与 Claude 2026-11-20 的原始 Lean~4 形式化证明，\texttt{alpo.ge/remark.pdf}）。声明：本文系独立的非官方自然语言解读，未经原形式化证明作者撰写、审阅或背书。个人项目声明：本仓库维护者目前就职于 Google；但本仓库及其证明文本、脚本与 PDF 均系作者以个人身份、通过个人账号在公开版本的 Gemini~4 系列模型（Antigravity）上独立生成，不代表 Google 的立场、工作成果或官方背书，亦未使用任何 Google 内部专有资源。\spacefactor=3000\relax}
 \date{}
 
 \begin{abstract}
@@ -130,8 +130,8 @@
 \maketitle
 
 \par\vspace{4pt}
-\noindent\fbox{\parbox{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}{\footnotesize
-\textbf{重要免责声明（LLM 生成文本——未经数学专业审校）。} 本项目整理者不具备超过本科水平的数学能力，并未对文本内容进行认真审核，对自然语言内容的准确性、忠实性与正确性不作任何保证。本文本由大语言模型（LLM）生成，可能存在逻辑错误、遗漏或误译；其为非官方文本，亦未经原形式化证明作者审阅或背书。\textbf{整个项目中唯一具有确定性的部分，仅限于底层 Lean~4 形式化证明代码已成功编译并通过 Lean 内核验证（仅依赖三条标准公理）。}
+\noindent\fbox{\parbox{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}{\footnotesize\emergencystretch=1.5em
+\textbf{重要免责声明（LLM 生成文本——未经数学专业审校）。} 本项目整理者不具备超过本科水平的数学能力，并未对文本内容进行认真审核，对自然语言内容的准确性、忠实性与正确性不作任何保证。本文本由大语言模型（LLM）生成，可能存在逻辑错误、遗漏或误译；其为非官方文本，亦未经原形式化证明作者审阅或背书。\textbf{整个项目中唯一具有确定性的部分，仅限于底层 Lean~4 形式化证明代码已成功编译并通过 Lean 内核验证（仅依赖三条标准公理）。} \textbf{上游源码锚定：}\texttt{lsernau/grh-lean} 提交 \texttt{72fead102f663d5c7a407964a13dc0cf9d977207}（\texttt{72fead10}，2026-11-25）。
 }}
 \par\vspace{6pt}
 \noindent\fbox{\parbox{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}{\footnotesize\emergencystretch=1.5em
@@ -749,6 +749,57 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \section{5. 定理 A 的证明：导数整除、跷跷板恒等式、初等因子与阿基米德尺寸}
 设全局参量 $P=(q_0,d)$、分圆 CM 域 $E=K(\zeta_{q_1})$、无穷素点群 $\Phi$（$f=|\Phi|$）、无穷素点子集 $\Phi_a, \Phi_b$、尺度 $(x, x_1, b, a=xb, m, r, k, t, \Delta)$、权函数 $\kappa, \kappa_j$、主级 $M=p_0 p_1$ 与级素数 $N\ge N_-$、空间链 $X_0\to\dots\to X_m$ 与 $Y_0\to\dots\to Y_m$、算子 $\Theta_\vartheta,\allowbreak  \widetilde{\Theta}_{\vartheta,\Psi},\allowbreak  \mathcal{P},\allowbreak  \mathcal{P}_s,\allowbreak  \mathcal{P}_s^{(0)}$，以及常数量 $\mathcal{E}=fa\log^3 b$、$\mathcal{L}=fa\log^4 b$、$\mathcal{M}$、$\mathrm{rem}$、$\gamma_\ell$、$c_B$ 均如第 3--\penalty50\hspace{0pt}4 节所固定。本节给出\textbf{定理 A} 的完整证明。
 
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  font=\rmfamily\footnotesize,
+  >=Stealth,
+  box/.style={
+    draw=black!85,
+    fill=#1,
+    rounded corners=3pt,
+    line width=0.6pt,
+    align=flush center,
+    inner sep=4pt,
+    minimum height=0.92cm
+  },
+  prep/.style={box=black!3},
+  sec/.style={box=black!6},
+  thm/.style={box=white, line width=0.9pt, draw=black},
+  arr/.style={->, line width=0.65pt, draw=black!80, rounded corners=3pt},
+  strong/.style={->, line width=0.9pt, draw=black, rounded corners=3pt}
+]
+\node[sec, anchor=north, text width=4.2cm, minimum height=1.65cm] (T53) at (-5.05, 0.0)
+  {\textbf{定理 5.3：迭代跷跷板}\\{\scriptsize $V_X^{\mathrm{ram}}$ 上 $\Theta_\vartheta(\mathcal{P}\varphi)=c_{\mathrm{ss}}\widetilde{\Theta}_{\vartheta,\Psi}(\varphi)$；\\有限切点 $\Omega_0\times\cdots\times\Omega_{m-1}$ 求和}};
+\node[prep, anchor=north, text width=4.2cm, minimum height=1.65cm] (P51) at (0.0, 0.0)
+  {\textbf{命题 5.1：CM 形式群同余}\\{\scriptsize $\theta(\pi_p z)\equiv\theta(z)^{q_p}\pmod{\pi_p}$、\\耦合标准型与 $\mathrm{SchurJet}_{\boldsymbol{\kappa}}$ 整除性}};
+\node[prep, anchor=north, text width=4.2cm, minimum height=1.65cm] (T54) at (5.05, 0.0)
+  {\textbf{定理 5.4：初等因子与级素数}\\{\scriptsize 边算子 $H_{\mathrm{edge}}$、例外素数 $Y^m$\\（$p<x_1$）与 $p=N$ 处 $\mathrm{Up}^{m/2}$}};
+
+\node[sec, text width=4.2cm, minimum height=1.65cm, below=0.65cm of P51] (P52)
+  {\textbf{命题 5.2：紧标架与真空 $\theta^\circ$}\\{\scriptsize 长 $M$ 标架与 Chowla--Selberg $\Omega$；\\十二拷贝赋值下界 $p^{-S_p}$}};
+\node[sec, text width=4.2cm, minimum height=1.65cm, below=0.65cm of T54] (T55)
+  {\textbf{定理 5.5：局部整除主定理}\\{\scriptsize 子模 $S_\ell$ 与 $\sum\mathrm{err}(\ell)\log\ell\le\mathcal{E}$，\\复合提升规范至多 $\ell^{\mathrm{err}(\ell)-\gamma_\ell}$}};
+
+\node[sec, text width=5.6cm, below=0.65cm of P52, xshift=-1.45cm] (P56)
+  {\textbf{命题 5.6：短分歧张成与 $N\ge N_-$ 对消}\\{\scriptsize $\exp(\mathcal{E})$-短张成 $V_X^{\mathrm{ram}}$、$\dim_{\mathbb{C}} V_X\le 2\dim_{\mathbb{C}} V_X^{\mathrm{ram}}$、\\$a\log N$ 抵消与类之和范数 $\le\exp(x^{99}+B)$}};
+
+\node[thm, text width=12.6cm, below=0.65cm of P56, xshift=1.45cm] (ThmA)
+  {\textbf{定理 A：短整分歧形式张成与小规范指标界}\\{\scriptsize 交织恒等式结合 $c_B$ 与 $e_0$ 抵消 $2\sum\gamma_p\log p$：(1) 满足 $\|\Theta_1(\mathcal{P}_s\varphi)\|_\sigma^2\le\exp(\mathcal{M}-m\cdot\mathrm{rem}+\mathcal{L})$ 的整分歧形式张成 $V_X^{\mathrm{ram}}$；\\(2) 由 $S_\ell$ 余长前推/拉回得 $\mathrm{ind}(y)\le |S|\cdot\dim_{\mathbb{C}}(V_X^{\mathrm{ram}})\cdot 2\mathcal{E}$}};
+
+\draw[arr] (P51.south) -- (P52.north);
+\draw[arr] (T54.south) -- (T55.north);
+\draw[arr] (P52.east) -- (T55.west |- P52.east);
+\draw[arr] (P52.south) -- ([xshift=1.45cm]P56.north);
+\draw[strong] (T53.south) -- ([xshift=-5.05cm]ThmA.north);
+\draw[arr] (T53.south |- P56.west) -- (P56.west);
+\draw[strong] (P56.south) -- ([xshift=-1.45cm]ThmA.north);
+\draw[strong] (T55.south) -- ([xshift=5.05cm]ThmA.north);
+\end{tikzpicture}
+\par\vspace{6pt}{\small\normalfont 图 5.1：第 5 节定理 A 内部证明架构（导数整除、迭代跷跷板、初等因子与阿基米德尺寸闭合）}
+\end{figure}
+
 \needspace{4.5\baselineskip}
 \subsection{5.1 CM 形式群导数整除性与赋值最优性}
 在分圆 CM 域 $E=K(\zeta_{q_1})$ 中，分圆多项式导数 $\mathrm{Cyc}'_{q_1}(\zeta_{q_1})$ 生成相对差理想 $\mathfrak{D}_{E/K}$；乘以显式单位根相位因子可得 $\mathfrak{D}_{E/K}$ 的全实生成元，再乘以生成 $\mathfrak{D}_{K/\mathbb{Q}}$ 的 $\sqrt{-d}$，便得到\textbf{绝对差理想} $\mathfrak{D}_{E/\mathbb{Q}} = \mathfrak{D}_{E/K}\mathfrak{D}_{K/\mathbb{Q}}$ 的纯虚生成元 $\delta_E \in \mathcal{O}_E$（$\overline{\delta_E} = -\delta_E$）。由 $|\mathrm{emb}_\tau(\delta_E)| = |\mathrm{Cyc}'_{q_0}(\mathrm{emb}_\tau(\zeta_{q_1})^{T(s)})|\,T(s)\sqrt{d}$ 及对一切 $w \in \mu_{q_0}^*$ 均有 $\big|\log|\mathrm{Cyc}'_{q_0}(w)|\big| \le C_0(P)$，可得对一切 $\tau \in \Phi$：
@@ -960,6 +1011,56 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \section{6. 定理 B 的证明：谱二阶矩与整体大筛法}
 本节证明\textbf{定理 B}：存在少量平移 $S\subset\mathsf{G}$ 覆盖目标空间 $V_Y$ 的 $(1-4/b^2)$ 份额维数。记全源空间维数 $D_X := \dim_{\mathbb{C}} V_X$，无穷素点离散系列表示形式次数之积为 $\mathrm{deg} := \prod_{v\in\Phi} d(w_v)$，秩 $r$ 标准 Hermitian 格的属质量为 $\mathrm{mass}_r$。
 
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  font=\rmfamily\footnotesize,
+  >=Stealth,
+  box/.style={
+    draw=black!85,
+    fill=#1,
+    rounded corners=3pt,
+    line width=0.6pt,
+    align=flush center,
+    inner sep=4pt,
+    minimum height=0.92cm
+  },
+  prep/.style={box=black!3},
+  sec/.style={box=black!6},
+  thm/.style={box=white, line width=0.9pt, draw=black},
+  arr/.style={->, line width=0.65pt, draw=black!80, rounded corners=3pt},
+  strong/.style={->, line width=0.9pt, draw=black, rounded corners=3pt}
+]
+\node[prep, anchor=north, text width=4.2cm, minimum height=1.65cm] (P61) at (-5.05, 0.0)
+  {\textbf{命题 6.1：迹公式对比}\\{\scriptsize Arthur--Selberg $Y_0\leftrightarrow W_m$ 重数相等；\\$d_T\le |\mathsf{G}|\cdot\mathrm{deg}\cdot\mathrm{mass}_r$}};
+\node[prep, anchor=north, text width=4.2cm, minimum height=1.65cm] (P62) at (0.0, 0.0)
+  {\textbf{命题 6.2：截断 Bessel 系统}\\{\scriptsize 大谱隙 Flensted-Jensen 衰减、\\$R_{\mathrm{loc}}$ Laplace 周期与 $R_{\mathrm{cut}}=b^{6n+2}$}};
+\node[sec, anchor=north, text width=4.2cm, minimum height=1.65cm] (T63) at (5.05, 0.0)
+  {\textbf{定理 6.3：Petersson 展开}\\{\scriptsize $\|P^*sP\|_{\mathrm{HS}}^2$ 展开；开胞腔 $\mathfrak{g}(\gamma)\neq 0$\\与退化 $\mathfrak{g}(\gamma)=0$（核心 $S_{\mathrm{Bes}}$）}};
+
+\node[sec, text width=4.2cm, minimum height=1.65cm, below=0.65cm of P62] (T65)
+  {\textbf{定理 6.5：整体大筛法与坏型}\\{\scriptsize $H(S_g,\mathcal{F}_D)$ 筛法上界 $(1+9b^{-4})\mathcal{D}_{\mathrm{main}}$，\\坏型稀有性 $\mathrm{Re}((1-e_{p_i})(1))\le\frac{1}{2b^8}$}};
+\node[sec, text width=4.2cm, minimum height=1.65cm, below=0.65cm of T63] (P64)
+  {\textbf{命题 6.4：Siegel 引理压制}\\{\scriptsize Bombieri--Vaaler 引理压制 $\Gamma^*$，\\含相遇范数 $\nu_{\mathrm{meet}}(s)$ 控制二阶矩}};
+
+\node[sec, text width=12.6cm, below=0.65cm of T65] (P66)
+  {\textbf{命题 6.6：几何常数对消、近等距与散布不等式}\\{\scriptsize 联立命题 6.1 与定理 6.5(2) 精确消去 $\mathrm{deg}\cdot\mathrm{mass}_r$，得 $d_T\sum_{s\in\mathsf{G}}\|P^*sP\|_{\mathrm{HS}}^2\le |\mathsf{G}|(1+\varepsilon_0)D_X^2$（$\varepsilon_0=\frac{1}{8b^2}$）；\\近等距界 $\|e_0 P\mathrm{pr}_U\|_{\mathrm{HS}}^2\ge\dim_{\mathbb{C}} U-\frac{5}{b^4}D_X$ 保证 $d_T>0$ 且存在 $s\in\mathsf{G}$ 使 $\dim_{\mathbb{C}}((\mathcal{P}_s^{(0)})^{-1}(W_0))\le(\frac{1+\alpha}{2}+\frac{3}{2}\varepsilon_0)D_X$}};
+
+\node[thm, text width=12.6cm, below=0.65cm of P66] (ThmB)
+  {\textbf{定理 B：少数 $\mathsf{G}$-平移充分覆盖}\\{\scriptsize Wolsey 亚模贪心覆盖（$l=\lceil\frac{5d_T}{2D_X}\log\frac{b^2}{2}\rceil$ 步）再限制至 $V_X^{\mathrm{ram}}$（$D_X-\dim_{\mathbb{C}} V_X^{\mathrm{ram}}\le b^{-8}D_X$）：\\$d_T>0$，$|S|\cdot\dim_{\mathbb{C}}(V_X^{\mathrm{ram}})\le 5\,d_T\log(1+2b^2)$，且 $\dim_{\mathbb{C}}(\bigvee_{s\in S}\mathrm{range}(\mathcal{P}_s))\ge (1-\frac{4}{b^2})d_T$}};
+
+\draw[arr] (P62.east) -- (T63.west |- P62.east);
+\draw[arr] (T63.south) -- (P64.north);
+\draw[arr] (P62.south) -- (T65.north);
+\draw[arr] (P64.west) -- (T65.east |- P64.west);
+\draw[arr] (P61.south) -- ([xshift=-5.05cm]P66.north);
+\draw[arr] (T65.south) -- (P66.north);
+\draw[strong] (P66.south) -- (ThmB.north);
+\end{tikzpicture}
+\par\vspace{6pt}{\small\normalfont 图 6.1：第 6 节定理 B 内部证明架构（迹比较、截断 Bessel 核、Petersson/Siegel 压制与整体大筛法）}
+\end{figure}
+
 \needspace{4.5\baselineskip}
 \subsection{6.1 重数相等与目标维数上界}
 \Needspace{5\baselineskip}
@@ -1111,6 +1212,57 @@ R_{q_0}(y) &\le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \l
 \needspace{6\baselineskip}
 \section{7. 定理 C 的证明：链行列式、单步比较算子与伽罗瓦同余}
 本节证明\textbf{定理 C}：对满足 $n\ge (1-4/b^2)d_T$ 的线性无关族 $y_1,\dots,y_n\in V_Y$（具备余体积界 $\mathrm{cov}(y)\le c$ 与指标界 $\mathrm{ind}(y)\le \delta$），成立 $d_T(\mathcal{M}-3\mathcal{L}) \le c + 2\delta$。记单步提升为 $\Theta_{\vartheta,j}^{\mathrm{good}} : V_{\mathrm{good}}(W_j) \to V_j^{\mathrm{form}}$（映入秩 $r+t=6r$ 的全正定空间 $V_j$ 上的形式空间 $V_j^{\mathrm{form}}$，因 $t = 5r$），链行列式 $Z_{\mathrm{ch}}(\vartheta) := \det(\Theta_\vartheta^*\Theta_\vartheta)$，单步行列式 $Z_j(\vartheta) := \det((\Theta_{\vartheta,j}^{\mathrm{good}})^*\Theta_{\vartheta,j}^{\mathrm{good}})$。
+
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  font=\rmfamily\footnotesize,
+  >=Stealth,
+  box/.style={
+    draw=black!85,
+    fill=#1,
+    rounded corners=3pt,
+    line width=0.6pt,
+    align=flush center,
+    inner sep=4pt,
+    minimum height=0.92cm
+  },
+  prep/.style={box=black!3},
+  sec/.style={box=black!6},
+  thm/.style={box=white, line width=0.9pt, draw=black},
+  arr/.style={->, line width=0.65pt, draw=black!80, rounded corners=3pt},
+  strong/.style={->, line width=0.9pt, draw=black, rounded corners=3pt}
+]
+\node[prep, anchor=north, text width=4.2cm, minimum height=1.65cm] (P73) at (-5.05, 0.0)
+  {\textbf{命题 7.3：伽罗瓦主直和项}\\{\scriptsize 秩 $r'$ 共轭自对偶表示 $R$；\\$\mathrm{tr}(\rho_{\mathrm{norm}})=\mathrm{tr}(\vartheta^{-1}R)+\sum_{e=0}^{t'-1}\chi_{\mathrm{cyc},\ell}^{-e}$}};
+\node[prep, anchor=north, text width=4.2cm, minimum height=1.65cm] (T71a) at (0.0, 0.0)
+  {\textbf{定理 7.1(1)–(2)：链行列式}\\{\scriptsize Siegel--Weil 方块恒等式将 $Z_{\mathrm{ch}}(1)/Z_{\mathrm{ch}}(\vartheta)$\\分解为单步比 $\prod_{j=1}^m Z_j(1)/Z_j(\vartheta^j)$}};
+
+\node[sec, text width=4.2cm, minimum height=1.65cm, below=0.65cm of P73] (T74)
+  {\textbf{定理 7.4：分母桥梁与绑定}\\{\scriptsize Amitsur--Fitting--Ribet 与 TW 绑定\\导出 $\Lambda\in\mathrm{End}_{\mathbb{C}}(Z)$ 清 $\mathrm{pr}_Z$ 分母}};
+
+\node[sec, text width=4.2cm, minimum height=1.75cm, below=0.65cm of T74] (T75)
+  {\textbf{定理 7.5：正则扭转族 $\theta$}\\{\scriptsize Selmer 下降、Stickelberger 与 Kisin\\$\mathrm{loc}_\ell\implies\sum_{\ell\in U}\beta_\ell\le\mathcal{B}_{\mathrm{den}}=\mathcal{E}/(mk)$}};
+\node[sec, anchor=north, text width=4.2cm, minimum height=1.75cm] (T72) at (0.0, 0 |- T75.north)
+  {\textbf{定理 7.2：单步比较算子 $U_\vartheta$}\\{\scriptsize $U_\vartheta=N_{\mathrm{grp}}\mathrm{hk}^2\mathcal{G}_j(\vartheta)\mathcal{G}_j(\vartheta)^*$ 消去伪提升；\\$\mathrm{ht}(Z_j(1)/Z_j((\theta\iota)^j))\le d_T k(\log b\,\mathcal{B}_{\mathrm{den}}-\mathrm{dir})$}};
+\node[sec, anchor=north, text width=4.2cm, minimum height=1.75cm] (T71b) at (5.05, 0 |- T75.north)
+  {\textbf{定理 7.1(3)：辅助补全基}\\{\scriptsize $m\times m$ 网格构造 $z_1,\dots,z_{n'}$（$n'\le\frac{4}{b^2}d_T$）\\张成 $V_Y$ 且 $\|\Theta_1 z\|_\sigma^2\le\exp(2x_1^2 b^2)$}};
+
+\node[thm, text width=12.6cm, below=0.65cm of T72] (ThmC)
+  {\textbf{定理 C：整形式长基下界}\\{\scriptsize 链体积高度 $\mathrm{ht}(Z_{\mathrm{ch}}(1)/Z_{\mathrm{ch}}(\theta\iota))\le d_T(b+\mathcal{L}-\mathcal{M})$ 与补全基 $z_1,\dots,z_{n'}$（$b_{\mathrm{short}}=2x_1^2 b^2$，$b_{\mathrm{denom}}=b$）\\代入扭转格乘积公式（定理 3.4）：$0\le c+2\delta+2d_T b+d_T\mathcal{L}-d_T\mathcal{M}\implies d_T(\mathcal{M}-3\mathcal{L})\le c+2\delta$}};
+
+\draw[arr] (P73.south) -- (T74.north);
+\draw[arr] (T74.south) -- (T75.north);
+\draw[arr] (T75.east) -- (T72.west |- T75.east);
+\draw[arr] (T71a.south) -- (T72.north);
+\draw[arr] (T71a.east) -| (T71b.north);
+\draw[strong] (T75.south) -- ([xshift=-5.05cm]ThmC.north);
+\draw[strong] (T72.south) -- (ThmC.north);
+\draw[strong] (T71b.south) -- ([xshift=5.05cm]ThmC.north);
+\end{tikzpicture}
+\par\vspace{6pt}{\small\normalfont 图 7.1：第 7 节定理 C 内部证明架构（链行列式分解、单步比较算子消伪提升与伽罗瓦同余正则扭转族）}
+\end{figure}
 
 \needspace{4.5\baselineskip}
 \subsection{7.1 Siegel--\penalty50\hspace{0pt}Weil 交换恒等式、链行列式分解与补全基}

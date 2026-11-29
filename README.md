@@ -10,10 +10,11 @@
 > **Language / 语言**: [English](./README.md) | [简体中文](./README.zh-CN.md)  
 > **Visual Walkthrough Videos (LLM-Generated, Unverified)**: [YouTube (EN, v1.1)](https://youtu.be/3TiGJ2Bafis) | [Bilibili (中文 / 双语字幕, v1.1)](https://b23.tv/vpTFcJD)  
 > **Community Audits, Issues & PRs Welcome**: **Issues** (even a quick question, comment, or suspected error — no template or Lean line number required) and Markdown-only **PRs** are very welcome, as are **AI-agent audits** against `lsernau/grh-lean` — see Section 6 below & [`CONTRIBUTING.md`](./CONTRIBUTING.md).  
-> **Release**: `sdyy1990/riemann-hypothesis` **v1.1** (Compact 2-Part `amsart` Public Edition — incorporates Issue #1 authorship & per-page unverified-LLM disclaimers, Issue #3 mathematical clarifications Q1–Q12 & §§5.1–5.2 rewrite, PR #2 `\mathrm` GitHub MathJax standardization, and the Round 3 full §§1–7 multi-agent dual audit)  
+> **Canonical Upstream Pin**: [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) commit [`72fead10`](https://github.com/lsernau/grh-lean/commit/72fead102f663d5c7a407964a13dc0cf9d977207) (`72fead102f663d5c7a407964a13dc0cf9d977207`, 2026-11-25)  
+> **Release**: `sdyy1990/riemann-hypothesis` **v1.1** (Compact 2-Part `amsart` Public Edition — incorporates Issue #1 authorship & per-page unverified-LLM disclaimers, Issue #3 mathematical clarifications Q1–Q12 & §§5.1–5.2 rewrite, PR #2 `\mathrm` GitHub MathJax standardization, Round 3 §§1–7 multi-agent dual audit, correspondence verifier, [`AGENTS.md`](./AGENTS.md), honest [`AUDIT_LEDGER.md`](./AUDIT_LEDGER.md), deterministic SHA-256 PDFs, and monochrome TikZ pillar diagrams Figs. 5.1/6.1/7.1)  
 > **Author & Maintainer (Unofficial Exposition)**: Ye Yu (`yeyu.space`), using Gemini in Antigravity ([`LICENSE`](./LICENSE), MIT)
 
-> **Unofficial Exposition Notice**: This repository is an **independent, unofficial natural-language exposition and correspondence guide** reconstructed from [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) (derived from the 2026-11-20 Lean 4 formalization by Levent Alpöge & Claude, [alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)). It has **not** been authored, reviewed, or endorsed by the upstream formalization authors.
+> **Unofficial Exposition Notice**: This repository is an **independent, unofficial natural-language exposition and correspondence guide** reconstructed from [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) at pinned commit `72fead102f663d5c7a407964a13dc0cf9d977207` (`72fead10`, 2026-11-25; derived from the 2026-11-20 Lean 4 formalization by Levent Alpöge & Claude, [alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)). It has **not** been authored, reviewed, or endorsed by the upstream formalization authors.
 
 > **Personal-Project Disclosure**: The repository maintainer is currently an employee of Google; however, this exposition and correspondence repository was generated using a personal account on public versions of the Gemini 4 family. Prepared independently in a personal capacity (using Antigravity), it does not represent the views, work, or official endorsement of Google, and uses no proprietary internal resources.
 
@@ -27,23 +28,23 @@ This repository provides a clean, self-contained **two-part** natural-language e
 
 Part 1 is written strictly in standard mathematical prose with **zero Lean 4 identifiers, file paths, or tactic terminology**, presenting an end-to-end proof from the main theorems (§1) through analytic reduction (§2), admissible cyclotomic CM data and twisted-lattice heights (§3), the master inequality closure (§4), and complete proofs of Theorems A, B, and C (§§5–7) with 49 classical references:
 
-| Language | Markdown Source | Typeset PDF (`amsart`, A4) | LaTeX Source | Current Size |
-|---|---|---|---|---|
-| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 50 pages / 501,475 bytes |
-| **Simplified Chinese** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 43 pages / 737,132 bytes |
+| Language | Markdown Source | Typeset PDF (`amsart`, A4) | LaTeX Source | Current Size | SHA-256 (`SOURCE_DATE_EPOCH=1795564800`) |
+|---|---|---|---|---|---|
+| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 52 pages / 528,835 bytes | `5b5b5c8a48fee9b3edc9568cc1c50018e0c67d4025f21d29fb1fc0249ff97998` |
+| **Simplified Chinese** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 45 pages / 766,012 bytes | `2c7d2846bfc42bb8138ea596090619b88cd7eec434e6259f83ededd138117291` |
 
 ### Part 2 — Lean 4 Correspondence, `src/Lib` Index & Verification Companion
 
-Part 2 bridges Part 1 line-by-line to the streamlined human-readable Lean 4 refactoring [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) (803 `.lean` files, 299,902 effective lines of code):
+Part 2 bridges Part 1 line-by-line to the streamlined human-readable Lean 4 refactoring [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) at commit `72fead102f663d5c7a407964a13dc0cf9d977207` (803 `.lean` files, 299,902 effective lines of code):
 
-| Document | Markdown Source | Typeset PDF (`amsart`, A4) | LaTeX Source | Current Size |
-|---|---|---|---|---|
-| **English Companion** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 57 pages / 336,026 bytes |
+| Document | Markdown Source | Typeset PDF (`amsart`, A4) | LaTeX Source | Current Size | SHA-256 (`SOURCE_DATE_EPOCH=1795564800`) |
+|---|---|---|---|---|---|
+| **English Companion** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 58 pages / 338,422 bytes | `c859b65181df2df563fbdd0d9dd1f948c90d20fb4c3d34ea689539b4fb7924a8` |
 
 Contents of Part 2:
 - **§1 Global Mathematical Notation to Lean 4 Dictionary**: Maps every symbol, parameter, space, operator, and analytic budget in Part 1 to its exact Lean 4 identifier and defining module.
-- **§2 Theorem, Proposition & File Correspondence**: Full mapping from Part 1 §§1–7 across `src/Statements.lean`, `src/Main.lean`, and all **306** files of `src/New/` (**308** files / **122,410** effective LOC total).
-- **§3 Background Library Overview (`src/Lib`)**: Technical index of all **16** foundational domains (**495** files / **177,492** effective LOC, including the zero-axiom `Lib/Speed` configuration).
+- **§2 Theorem, Proposition & File Correspondence**: Full mapping from Part 1 §§1–7 across `src/Statements.lean`, `src/Main.lean`, and all **306** files of `src/New/` (**308** files / **122,410** effective LOC total; continuously checked by [`verify_correspondence.py`](./verify_correspondence.py)).
+- **§3 Background Library Overview (`src/Lib`)**: Technical index of all **16** foundational domains (**495** files / **177,492** effective LOC, including the zero-axiom `src/Lib/Speed.lean` & `src/Lib/Base.lean` configuration).
 - **§4 Trusted Computing Base (TCB) & Verification**: Three-file statement boundary (`src/Statements.lean`, `src/Main.lean`, `src/New/Main.lean`) and independent `con-leche` kernel replay records.
 - **§5 Attribution, Credits & Personal-Project Disclosure**.
 
@@ -62,10 +63,13 @@ An unofficial, 3Blue1Brown-style Manim animated overview of the proof architectu
 
 | File | Role |
 |---|---|
+| [`AGENTS.md`](./AGENTS.md) | Agent & contributor rules (`72fead10` pin, document boundaries, wanted vs. unwanted changes, verification gates) |
+| [`AUDIT_LEDGER.md`](./AUDIT_LEDGER.md) | Radical-honesty 31-unit tracking ledger explicitly contrasting AI-audited checks (`v1.1`: `31/31`) against human review (`0/31` unreviewed) and flagging compressed sections |
+| [`verify_correspondence.py`](./verify_correspondence.py) | Standalone zero-dependency verifier checking pinned commit, 803-file inventory, brace-expanded `src/...` paths, Lean declarations, row attribution, and `308/308` core coverage |
 | [`METHODOLOGY_AND_EXPLORATIONS.md`](./METHODOLOGY_AND_EXPLORATIONS.md) ([简体中文](./METHODOLOGY_AND_EXPLORATIONS.zh-CN.md)) | Project methodology, LLM math-audit failure taxonomy, empirical Lean 4 proof-compression checkpoints, and cross-pillar mathematical obstruction analysis |
 | [`AUDIT_NOTES.md`](./AUDIT_NOTES.md) | Dual adversarial peer-review audit log (Rounds 1–3, including the full §§1–7 multi-agent dual audit against `lsernau/grh-lean`) |
 | [`CONTRIBUTING.md`](./CONTRIBUTING.md) | Community audit & Pull Request guide (how to cite `lsernau/grh-lean` and submit Markdown-only fixes) |
-| [`latex/build_amsart.py`](./latex/build_amsart.py) | Unified Markdown-to-`amsart` LaTeX/PDF compiler (`zh`, `en`, `corr`, `all`) |
+| [`latex/build_amsart.py`](./latex/build_amsart.py) | Deterministic Markdown-to-`amsart` LaTeX/PDF compiler (`zh`, `en`, `corr`, `all`) with `SOURCE_DATE_EPOCH`, SHA-256 digests, and native TikZ figures (`Figs. 1.1, 5.1, 6.1, 7.1`) |
 | [`run_option_a.sh`](./run_option_a.sh) | Reproducible cloud script for independent `con-leche --compare` kernel replay |
 | [`option_a_verify.log`](./option_a_verify.log) | Redacted execution log of the 2026-11-21 Option A cloud `con-leche --compare` kernel replay |
 | [`grh_source_verify.log`](./grh_source_verify.log) | Redacted execution log of the 2026-11-27 full from-source `lake build` (803 `.olean`s), `PrintAxioms`, and `leanchecker Main` replay of `lsernau/grh-lean/grh` |
@@ -78,6 +82,13 @@ An unofficial, 3Blue1Brown-style Manim animated overview of the proof architectu
 ---
 
 ## 2. Three-Pillar Proof Architecture
+
+### One-Minute Reading Guide: The Covolume Squeeze
+
+Suppose a large counterexample to GRH gave an overly large weighted prime-power remainder $\mathrm{rem}$ on some modulus/level scale $(x, b)$. The proof manufactures a finite-dimensional lattice of integral algebraic modular forms $V_Y$ (of dimension $d_T = \dim_{\mathbb{C}} V_Y$) over a definite unitary group attached to an admissible cyclotomic CM field $E = K(\zeta_{q_1})$, and traps any linearly independent long basis $y_1, \dots, y_n \in V_Y$ inside a **two-sided covolume squeeze**:
+
+- **Upper Bound + Coverage (Theorems A & B)**: Formal-group congruences, the iterated seesaw identity, and elementary-divisor bookkeeping produce many short, integral source forms spanning $V_X^{\mathrm{ram}}$ (**Theorem A**), while a discrete-series large sieve plus greedy translates covers at least $n \ge (1 - 4/b^2) d_T$ dimensions of $V_Y$ (**Theorem B**), yielding a spanning tuple whose total twisted-lattice covolume and canonical index sit comfortably below $d_T \mathcal{M} - n \cdot \mathrm{rem} + \text{error}$.
+- **Lower Bound + Cancellation (Theorem C $\to$ Theorem 4.2)**: Chain-determinant factorization, comparison operators $U_\vartheta$ that eliminate false lifts, and Taylor–Wiles / Kisin / Selmer congruences prove the opposite global height inequality $d_T(\mathcal{M} - 3\mathcal{L}) \le c + 2\delta$ (**Theorem C**). Comparing both sides cancels the gigantic main height $d_T \mathcal{M}$ identically, forcing $m \cdot \mathrm{rem} \le f a \log^5 b$ (**Theorem 4.2**), hence a power-saving one-sided bound $R_{q_0}(y) \le y^{-1/2 + \varepsilon}$ (**Theorem 4.3**), right half-plane non-vanishing, and both GRH and RH.
 
 Part 1 establishes **Theorem 1.1** (GRH for all Dirichlet $L$-functions) and **Theorem 1.2** (the classical Riemann Hypothesis for $\zeta(s)$) via a four-stage architecture:
 
@@ -122,7 +133,7 @@ Part 1 establishes **Theorem 1.1** (GRH for all Dirichlet $L$-functions) and **T
 | **Kaiwen Jin** ([`yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis`](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis)) | Pioneering natural-language proof exposition & `amsart` typesetting precedent | Inspired the clean monochrome `amsart` monograph formatting adopted here |
 | **This Repository (`sdyy1990/riemann-hypothesis`)** | Self-contained bilingual proofs + full `lsernau/grh-lean` correspondence | Strictly separates pure mathematical exposition (Part 1: EN/ZH) from Lean 4 identifiers, `src/Lib` 16-domain index, and verification logs (Part 2) |
 
-Other key community verification and decomposition efforts include Andrew Sutherland's [MIT verification tracker](https://math.mit.edu/~drew/grh/), [`Deicyde/riemann-hypothesis`](https://github.com/Deicyde/riemann-hypothesis) (`comparator`/`nanoda`), and [`tamnd/riemann`](https://github.com/tamnd/riemann).
+Other key community verification, exposition, and tooling efforts include Andrew Sutherland's [MIT verification tracker](https://math.mit.edu/~drew/grh/), [`Deicyde/riemann-hypothesis`](https://github.com/Deicyde/riemann-hypothesis) (`comparator`/`nanoda` & `AGENTS.md` governance model), [`tamnd/riemann`](https://github.com/tamnd/riemann), [`tamnd/grh-lean-handbook`](https://github.com/tamnd/grh-lean-handbook) (structured handbook & ledger framing), [`gmailbob/verify-RH-Lean`](https://github.com/gmailbob/verify-RH-Lean) (automated identifier verification scripts & pillar TikZ diagrams), [`jae-63/rh-alpoge-blueprint`](https://github.com/jae-63/rh-alpoge-blueprint) (Lean proof blueprint decomposition), and [`slatinwine/grh-lean-guide`](https://github.com/slatinwine/grh-lean-guide).
 
 ---
 
@@ -153,19 +164,23 @@ On **2026-11-27**, we independently built all **803** `.lean` modules of the str
 
 ---
 
-## 5. Reproducible `amsart` Build
+## 5. Reproducible `amsart` Build & Automated Correspondence Checks
 
-All three PDFs are generated deterministically from their Markdown sources by [`latex/build_amsart.py`](./latex/build_amsart.py) using **Tectonic** (XeTeX engine, zero errors, zero missing characters, zero overfull `\hbox`, zero underfull badness-10000 warnings).
+All three PDFs are generated deterministically (`SOURCE_DATE_EPOCH=1795564800` by default) from their Markdown sources by [`latex/build_amsart.py`](./latex/build_amsart.py) using **Tectonic** (XeTeX engine, zero errors, zero missing characters, zero overfull `\hbox`, zero underfull badness-10000 warnings), printing exact byte sizes, page counts, and SHA-256 checksums. Correspondence mappings in [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) are verified read-only against the pinned upstream commit by [`verify_correspondence.py`](./verify_correspondence.py).
 
 ### Prerequisites
-- Python 3.10+
-- [Tectonic](https://tectonic-typesetting.github.io/) (with `Songti SC` / `Hiragino Sans GB` available on macOS for Chinese typesetting)
+- Python 3.10+ (for both `verify_correspondence.py` and `build_amsart.py`; `verify_correspondence.py` requires only Python standard library + `git`)
+- [Tectonic](https://tectonic-typesetting.github.io/) (for PDF builds; with `Songti SC` / `Hiragino Sans GB` available on macOS for Chinese typesetting)
 
-### Build Commands
+### Build & Verification Commands
 
 ```bash
-# Build all three PDFs (GRH_Proof_ZH.pdf, GRH_Proof_EN.pdf, GRH_Lean4_Correspondence.pdf)
-# and copy them to the repository root:
+# Verify GRH_Lean4_Correspondence.md read-only against lsernau/grh-lean @ 72fead10:
+python3 verify_correspondence.py \
+  --lean-repo /path/to/grh-lean \
+  --commit 72fead102f663d5c7a407964a13dc0cf9d977207
+
+# Build all three PDFs deterministically and copy them to the repository root:
 python3 latex/build_amsart.py --target all --copy-root
 
 # Or build individual targets:
@@ -186,13 +201,13 @@ Readers, mathematicians, Lean 4 users, and automated audit workflows are warmly 
 
 ### For AI Agents Auditing This Repository
 
-If you are an AI agent (or human running an agent) auditing this repo or drafting an Issue/PR:
+If you are an AI agent (or human running an agent) auditing this repo or drafting an Issue/PR, start with [`AGENTS.md`](./AGENTS.md) and [`AUDIT_LEDGER.md`](./AUDIT_LEDGER.md):
 
-1. **Audit latest `main` & cite the commit SHA**: Earlier cuts (such as `v1.0` / `5edf43c`) had discrepancies already surfaced and fixed in `v1.1` (`2ccacd7`, `6d92bc5`, `8a9250a`) and logged in [`AUDIT_NOTES.md`](./AUDIT_NOTES.md). Check the current `HEAD` commit SHA first so you do not re-report already-fixed issues.
-2. **Read actual Lean 4 declaration bodies**: Treat [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) as ground truth. Use [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) (§1 & §2.$k$) and the prose PDFs strictly as a navigation index — never infer proof mechanisms from theorem names or natural-language summaries alone.
-3. **Include 3 concrete items in each Issue / PR**: `(a)` exact `main` commit SHA plus the section, theorem/proposition, and line range in this repo; `(b)` exact `.lean` file path and declaration name in `lsernau/grh-lean` (with any quoted signatures checked verbatim); `(c)` the specific mathematical discrepancy, keeping exposition bugs cleanly separate from the Lean kernel validity of the upstream formalization.
+1. **Audit latest `main` & pinned upstream `72fead10`**: Earlier cuts (such as `v1.0` / `5edf43c`) had discrepancies already surfaced and fixed in `v1.1` (`2ccacd7`, `6d92bc5`, `8a9250a`) and logged in [`AUDIT_NOTES.md`](./AUDIT_NOTES.md). Check the current `HEAD` commit SHA, [`AGENTS.md`](./AGENTS.md), and [`AUDIT_LEDGER.md`](./AUDIT_LEDGER.md) first so you understand what prose units are compressed summaries and do not re-report already-fixed issues.
+2. **Read actual Lean 4 declaration bodies**: Treat [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) at commit `72fead102f663d5c7a407964a13dc0cf9d977207` as ground truth. Use [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) (§1 & §2.$k$) and the prose PDFs strictly as a navigation index — never infer proof mechanisms from theorem names or natural-language summaries alone.
+3. **Include 3 concrete items in each Issue / PR**: `(a)` exact `main` commit SHA plus the section, theorem/proposition, and line range in this repo; `(b)` exact `.lean` file path and declaration name in `lsernau/grh-lean` (`72fead10`, with any quoted signatures checked verbatim); `(c)` the specific mathematical discrepancy, keeping exposition bugs cleanly separate from the Lean kernel validity of the upstream formalization.
 4. **Prioritize known LLM math failure modes**: [`METHODOLOGY_AND_EXPLORATIONS.md`](./METHODOLOGY_AND_EXPLORATIONS.md) documents recurring traps caught in prior audit rounds (fabricated proof mechanisms, flipped inequalities/scales, citation drift, bilingual EN-vs-ZH or symbol drift, and post-patch regressions).
-5. **Follow repo PR conventions**: Submit **Markdown-only** edits (let the maintainer rebuild PDFs); keep Part 1 §§1–7 free of Lean identifiers; keep GitHub MathJax syntax (`\mathrm{...}`, `\mathsf{G}`; avoid `operatorname`, `mathfrakG`, `Rm`); preserve all unverified-LLM disclaimer banners.
+5. **Follow repo PR conventions & checks**: See [`AGENTS.md`](./AGENTS.md) (`Changes we want` vs. `Changes we don't want`); submit **Markdown-only** edits (or verify locally via `verify_correspondence.py` and `build_amsart.py`); keep Part 1 §§1–7 free of Lean identifiers; keep GitHub MathJax syntax (`\mathrm{...}`, `\mathsf{G}`; avoid `operatorname`, `mathfrakG`, `Rm`); preserve all unverified-LLM disclaimer banners.
 
 ---
 

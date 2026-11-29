@@ -10,10 +10,11 @@
 > **Language / 语言**：[English](./README.md) | [简体中文](./README.zh-CN.md)  
 > **可视化讲解视频（LLM 生成，未经验证）**：[哔哩哔哩 · 【硬核可视化 v1.1】广义黎曼猜想 Lean 4 证明全拆解](https://b23.tv/vpTFcJD) | [YouTube（英文版 v1.1）](https://youtu.be/3TiGJ2Bafis)  
 > **欢迎直接提 Issue 与 PR（含 AI Agent 审校）**：非常欢迎随时提 **Issue**（即使只是随手留个疑问、指出可疑处，无需填模板或先找代码行号）或仅修改 Markdown 的 **PR**，也欢迎用 **AI Agent** 对照 `lsernau/grh-lean` 提交审校反馈——详见下文第六节与 [`CONTRIBUTING.md`](./CONTRIBUTING.md)。  
-> **发布版本**：`sdyy1990/riemann-hypothesis` **v1.1**（紧凑双部分 `amsart` 公开版——包含 Issue #1 作者署名与逐页未经验证 LLM 免责标识、Issue #3 数学澄清 Q1–Q12 与第 5.1–5.2 节重写、PR #2 GitHub MathJax `\mathrm` 标准化，以及第 1–7 节全量多智能体双审校记录）  
+> **上游源码锚定（Canonical Upstream Pin）**：[`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) commit [`72fead10`](https://github.com/lsernau/grh-lean/commit/72fead102f663d5c7a407964a13dc0cf9d977207)（`72fead102f663d5c7a407964a13dc0cf9d977207`，2026-11-25）  
+> **发布版本**：`sdyy1990/riemann-hypothesis` **v1.1**（紧凑双部分 `amsart` 公开版——包含 Issue #1 作者署名与逐页未经验证 LLM 免责标识、Issue #3 数学澄清 Q1–Q12 与第 5.1–5.2 节重写、PR #2 GitHub MathJax `\mathrm` 标准化、第 1–7 节全量多智能体双审校记录、自动对照校验脚本、[`AGENTS.md`](./AGENTS.md)、诚实审计台账 [`AUDIT_LEDGER.md`](./AUDIT_LEDGER.md)、确定性 SHA-256 PDF 以及黑白 TikZ 三大支柱图 5.1/6.1/7.1）  
 > **作者与维护者（非官方导读整理）**：Ye Yu（`yeyu.space`，using Gemini in Antigravity，基于 [`LICENSE`](./LICENSE) MIT 协议开源）
 
-> **非官方解读声明（Unofficial Exposition Notice）**：本仓库系基于精简可读版 Lean 4 形式化仓库 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)（源自 Levent Alpöge 与 Claude 于 2026-11-20 发布的原始 Lean 4 形式化证明，[alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)）独立整理的**非官方自然语言导读与对照手册**，未经原形式化证明作者撰写、审阅或背书。
+> **非官方解读声明（Unofficial Exposition Notice）**：本仓库系基于精简可读版 Lean 4 形式化仓库 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) 锚定提交 `72fead102f663d5c7a407964a13dc0cf9d977207`（`72fead10`，2026-11-25；源自 Levent Alpöge 与 Claude 于 2026-11-20 发布的原始 Lean 4 形式化证明，[alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)）独立整理的**非官方自然语言导读与对照手册**，未经原形式化证明作者撰写、审阅或背书。
 
 > **个人项目声明（Personal-Project Disclosure）**：本仓库维护者目前就职于 Google；但本自然语言证明与形式化对照仓库系作者使用个人账号、通过公开版本的 Gemini 4 系列模型生成与整理（The repository maintainer is currently an employee of Google; however, this exposition and correspondence repository was generated using a personal account on public versions of the Gemini 4 family.）。本项目在个人身份下于 Antigravity 独立完成，不代表 Google 的立场、工作成果或官方背书，亦未使用任何 Google 内部非公开资源。
 
@@ -27,23 +28,23 @@
 
 第一部分严格使用标准数学自然语言撰写，**不含任何 Lean 4 标识符、文件路径或证明策略术语**，端到端完整覆盖主要定理（第 1 节）、解析归约（第 2 节）、分圆 CM 域容许数据与扭转格高度理论（第 3 节）、主不等式闭合（第 4 节）以及三大核心算术定理 A、B、C 的完整证明（第 5–7 节）与 49 篇参考文献：
 
-| 语言版本 | Markdown 源码 | `amsart` 排版 PDF（A4） | LaTeX 源码 | 当前页数与体积 |
-|---|---|---|---|---|
-| **简体中文** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 43 页 / 737,132 字节 |
-| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 50 页 / 501,475 字节 |
+| 语言版本 | Markdown 源码 | `amsart` 排版 PDF（A4） | LaTeX 源码 | 当前页数与体积 | SHA-256（`SOURCE_DATE_EPOCH=1795564800`） |
+|---|---|---|---|---|---|
+| **简体中文** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 45 页 / 766,012 字节 | `2c7d2846bfc42bb8138ea596090619b88cd7eec434e6259f83ededd138117291` |
+| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 52 页 / 528,835 字节 | `5b5b5c8a48fee9b3edc9568cc1c50018e0c67d4025f21d29fb1fc0249ff97998` |
 
 ### 第二部分：Lean 4 形式化对照、`src/Lib` 十六大领域索引与验证记录
 
-第二部分（英文技术手册）将第一部分的全部符号、定理与证明步骤逐项映射至精简可读版 Lean 4 仓库 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)（共 803 个 `.lean` 文件、299,902 行有效代码）：
+第二部分（英文技术手册）将第一部分的全部符号、定理与证明步骤逐项映射至精简可读版 Lean 4 仓库 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) 锚定提交 `72fead102f663d5c7a407964a13dc0cf9d977207`（共 803 个 `.lean` 文件、299,902 行有效代码）：
 
-| 文档 | Markdown 源码 | `amsart` 排版 PDF（A4） | LaTeX 源码 | 当前页数与体积 |
-|---|---|---|---|---|
-| **英文技术对照手册** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 57 页 / 336,026 字节 |
+| 文档 | Markdown 源码 | `amsart` 排版 PDF（A4） | LaTeX 源码 | 当前页数与体积 | SHA-256（`SOURCE_DATE_EPOCH=1795564800`） |
+|---|---|---|---|---|---|
+| **英文技术对照手册** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 58 页 / 338,422 字节 | `c859b65181df2df563fbdd0d9dd1f948c90d20fb4c3d34ea689539b4fb7924a8` |
 
 第二部分核心内容包括：
 - **第 1 节 · 全局数学符号—Lean 4 对照词典**：将第一部分每个符号、参数、空间、算子与分析预算精确映射至 `src/` 中的 Lean 标识符与定义文件。
-- **第 2 节 · 定理、命题与模块逐一对应**：完整覆盖 `src/Statements.lean`、`src/Main.lean` 以及 `src/New/` 全部 **306** 个文件（合计 **308** 个文件 / **122,410** 行有效代码）。
-- **第 3 节 · 背景基础库总览（`src/Lib`）**：系统梳理十六大数学基础领域（**495** 个文件 / **177,492** 行有效代码，含零公理配置模块 `Lib/Speed`）。
+- **第 2 节 · 定理、命题与模块逐一对应**：完整覆盖 `src/Statements.lean`、`src/Main.lean` 以及 `src/New/` 全部 **306** 个文件（合计 **308** 个文件 / **122,410** 行有效代码；由 [`verify_correspondence.py`](./verify_correspondence.py) 持续自动核验）。
+- **第 3 节 · 背景基础库总览（`src/Lib`）**：系统梳理十六大数学基础领域（**495** 个文件 / **177,492** 行有效代码，含零公理配置模块 `src/Lib/Speed.lean` 与 `src/Lib/Base.lean`）。
 - **第 4 节 · 可信计算基（TCB）与内核校验**：说明极小三文件定理边界（`src/Statements.lean`、`src/Main.lean`、`src/New/Main.lean`）及独立 `con-leche` 内核重放记录。
 - **第 5 节 · 三层署名、致谢与个人项目声明**。
 
@@ -62,10 +63,13 @@
 
 | 文件 | 用途说明 |
 |---|---|
+| [`AGENTS.md`](./AGENTS.md) | AI Agent 与贡献者规范（`72fead10` 真值锚定、文档边界、鼓励与禁止的改动清单、提交前核验门禁） |
+| [`AUDIT_LEDGER.md`](./AUDIT_LEDGER.md) | 诚实审计台账（逐条追踪 31 个证明单元：明确区分 AI 审校 `v1.1` `31/31` 与人工审阅 `0/31` 未审，并标注压缩段落） |
+| [`verify_correspondence.py`](./verify_correspondence.py) | 零外部依赖只读核验脚本：自动核查锚定 commit、803 文件清单、花括号展开路径、Lean 声明存在性、表格归属与 `308/308` 核心覆盖 |
 | [`METHODOLOGY_AND_EXPLORATIONS.zh-CN.md`](./METHODOLOGY_AND_EXPLORATIONS.zh-CN.md) ([English](./METHODOLOGY_AND_EXPLORATIONS.md)) | 项目方法论与证明压缩探索实录（含双核校验、LLM 审校失效模式清单、Lean 4 重构里程碑及 `PropOf`/结构死锁负结果分析） |
 | [`AUDIT_NOTES.md`](./AUDIT_NOTES.md) | 双独立对抗式审稿记录（含第 1–3 轮及面向 `lsernau/grh-lean` 的第 1–7 节全量多智能体双审校核验清单） |
 | [`CONTRIBUTING.md`](./CONTRIBUTING.md) | 社区审校与 PR 贡献指南（如何对照 `lsernau/grh-lean` 定位核查并仅通过 Markdown 提交修正） |
-| [`latex/build_amsart.py`](./latex/build_amsart.py) | 统一 Markdown 转 `amsart` LaTeX/PDF 编译器（支持 `zh`、`en`、`corr`、`all`） |
+| [`latex/build_amsart.py`](./latex/build_amsart.py) | 确定性 Markdown 转 `amsart` LaTeX/PDF 编译器（支持 `zh`/`en`/`corr`/`all`、`SOURCE_DATE_EPOCH`、SHA-256 输出及原生 TikZ 架构图 1.1/5.1/6.1/7.1） |
 | [`run_option_a.sh`](./run_option_a.sh) | Option A 云端独立内核重放复现脚本（`con-leche --compare`） |
 | [`option_a_verify.log`](./option_a_verify.log) | 2026-11-21 Option A 云端 `con-leche --compare` 内核重放实测日志（已脱敏） |
 | [`grh_source_verify.log`](./grh_source_verify.log) | 2026-11-27 `lsernau/grh-lean/grh` 全量 803 文件源码编译、`PrintAxioms` 与 `leanchecker Main` 实测日志（已脱敏） |
@@ -78,6 +82,13 @@
 ---
 
 ## 二、三大支柱证明架构概览
+
+### 一分钟速览主线：体积挤压缩减（The Covolume Squeeze）
+
+假设 GRH 存在反例，从而在某个模与尺度层级 $(x, b)$ 上产生过大的加权素数幂余项 $\mathrm{rem}$。整个证明在容许分圆 CM 域 $E = K(\zeta_{q_1})$ 上构造全正定酉群的整代数自守形式有限维格 $V_Y$（维数 $d_T = \dim_{\mathbb{C}} V_Y$），并将任意足够长的线性无关整基 $y_1, \dots, y_n \in V_Y$ 夹入一条**双向体积挤压（two-sided covolume squeeze）**之中：
+
+- **上界与覆盖（定理 A 与定理 B）**：形式群导数同余、迭代跷跷板恒等式与初等因子消去产生大量短且处处整的源形式并张成 $V_X^{\mathrm{ram}}$（**定理 A**）；同时离散系列大筛法与贪心平移覆得至少 $n \ge (1 - 4/b^2) d_T$ 维目标空间（**定理 B**），从而构造出总体扭转格余体积与规范指标受控于 $d_T \mathcal{M} - n \cdot \mathrm{rem} + \text{误差项}$ 的张成基。
+- **下界与对消（定理 C $\to$ 定理 4.2）**：链行列式乘法分解、消去伪提升的比较算子 $U_\vartheta$ 以及 Taylor–Wiles / Kisin / Selmer 伽罗瓦同余给出反向全局高度下界 $d_T(\mathcal{M} - 3\mathcal{L}) \le c + 2\delta$（**定理 C**）。两界相撞使巨型主高度项 $d_T \mathcal{M}$ 恒等对消，迫使 $m \cdot \mathrm{rem} \le f a \log^5 b$（**定理 4.2**），进而确立幂次省界 $R_{q_0}(y) \le y^{-1/2+\varepsilon}$（**定理 4.3**）、右半平面非零与 GRH/RH 闭合。
 
 第一部分通过四个衔接阶段证成 **定理 1.1**（全体 Dirichlet $L$-函数的 GRH）与 **定理 1.2**（Riemann $\zeta$ 函数的经典 RH）：
 
@@ -122,7 +133,7 @@
 | **Kaiwen Jin**（[`yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis`](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis)） | 自然语言证明整编与 `amsart` 排版先例 | 本仓库采用同等纯黑白 `amsart` 期刊排版风格 |
 | **本仓库（`sdyy1990/riemann-hypothesis`）** | 自包含双语证明 + 完整 `lsernau/grh-lean` 对照体系 | 严格区分纯数学正文（第一部分：中/英）与 Lean 4 标识符、`src/Lib` 十六大领域索引及内核校验日志（第二部分） |
 
-社区独立校验与拆解生态还包括 Andrew Sutherland 维护的 [MIT 实时校验追踪页](https://math.mit.edu/~drew/grh/)、[`Deicyde/riemann-hypothesis`](https://github.com/Deicyde/riemann-hypothesis)（`comparator`/`nanoda`）与 [`tamnd/riemann`](https://github.com/tamnd/riemann)。
+社区独立校验、自然语言拆解与工具生态还包括 Andrew Sutherland 维护的 [MIT 实时校验追踪页](https://math.mit.edu/~drew/grh/)、[`Deicyde/riemann-hypothesis`](https://github.com/Deicyde/riemann-hypothesis)（`comparator`/`nanoda` 与 `AGENTS.md` 贡献边界体例）、[`tamnd/riemann`](https://github.com/tamnd/riemann)、[`tamnd/grh-lean-handbook`](https://github.com/tamnd/grh-lean-handbook)（结构化手册与审计台账体例）、[`gmailbob/verify-RH-Lean`](https://github.com/gmailbob/verify-RH-Lean)（形式化标识符校验脚本与支柱架构图）、[`jae-63/rh-alpoge-blueprint`](https://github.com/jae-63/rh-alpoge-blueprint)（证明蓝图拆解）以及 [`slatinwine/grh-lean-guide`](https://github.com/slatinwine/grh-lean-guide)。
 
 ---
 
@@ -153,19 +164,23 @@
 
 ---
 
-## 五、可复现 `amsart` 编译命令
+## 五、可复现 `amsart` 编译命令与自动化对照核验
 
-三份 PDF 均由 [`latex/build_amsart.py`](./latex/build_amsart.py) 调用 **Tectonic**（XeTeX 引擎）确定性编译生成，满足零报错、零缺字、零溢框（`Overfull \hbox`）及零 badness-10000 稀疏行警告。
+三份 PDF 均由 [`latex/build_amsart.py`](./latex/build_amsart.py) 默认以固定时间戳（`SOURCE_DATE_EPOCH=1795564800`）调用 **Tectonic**（XeTeX 引擎）确定性编译生成，输出精确文件体积、页数与 SHA-256 哈希，并满足零报错、零缺字、零溢框（`Overfull \hbox`）及零 badness-10000 稀疏行警告。[`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) 中的全部路径与 Lean 声明映射由 [`verify_correspondence.py`](./verify_correspondence.py) 面向锚定上游提交执行只读自动校验。
 
 ### 环境依赖
-- Python 3.10+
-- [Tectonic](https://tectonic-typesetting.github.io/)（中文排版需系统具备 `Songti SC` 与 `Hiragino Sans GB` 字体）
+- Python 3.10+（同时服务于 `verify_correspondence.py` 与 `build_amsart.py`；其中 `verify_correspondence.py` 仅需标准库与 `git`）
+- [Tectonic](https://tectonic-typesetting.github.io/)（用于编译 PDF；中文排版需系统具备 `Songti SC` 与 `Hiragino Sans GB` 字体）
 
-### 编译命令
+### 编译与自动核验命令
 
 ```bash
-# 一次编译全部三份 PDF（GRH_Proof_ZH.pdf、GRH_Proof_EN.pdf、GRH_Lean4_Correspondence.pdf）
-# 并自动复制到仓库根目录：
+# 只读核验 GRH_Lean4_Correspondence.md 对照映射（锚定 lsernau/grh-lean @ 72fead10）：
+python3 verify_correspondence.py \
+  --lean-repo /path/to/grh-lean \
+  --commit 72fead102f663d5c7a407964a13dc0cf9d977207
+
+# 确定性编译全部三份 PDF 并自动复制到仓库根目录：
 python3 latex/build_amsart.py --target all --copy-root
 
 # 或按需单独编译：
@@ -186,13 +201,13 @@ python3 latex/build_amsart.py --target corr --copy-root
 
 ### 致参与审校的 AI Agent 提示（For AI Agents）
 
-如果你是正在审校本仓库（或辅助人类生成 Issue/PR）的 **AI Agent**：
+如果你是正在审校本仓库（或辅助人类生成 Issue/PR）的 **AI Agent**，请先阅读 [`AGENTS.md`](./AGENTS.md) 与 [`AUDIT_LEDGER.md`](./AUDIT_LEDGER.md)：
 
-1. **请基于最新 `main` 审校并注明 commit SHA**：早期版本（如 `v1.0` / `5edf43c`）中的若干问题已在 `v1.1`（`2ccacd7`、`6d92bc5`、`8a9250a`）中修复并记录于 [`AUDIT_NOTES.md`](./AUDIT_NOTES.md)。动手前请先确认当前 `HEAD` 的 commit SHA，避免重复报告已修复的历史问题。
-2. **以 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) 真实源码体为准**：请将 [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md)（第 1 节与第 $2.k$ 节）及 PDF 正文仅作导航索引，务必直读上游 Lean 4 定理与定义的完整源码体，切忌只凭定理名称或自然语言上下文猜测证明机理。
-3. **Issue / PR 建议包含三项关键信息**：`(a)` 审校所依据的 `main` commit SHA 与本文档章节/定理/行号；`(b)` 上游 `lsernau/grh-lean` 的精确 `.lean` 文件路径与声明名；`(c)` 具体数学差异，并将“自然语言文本错漏”与“上游 Lean 内核形式化本身的有效性”严格区分表述。
+1. **请基于最新 `main` 与锚定上游 `72fead10` 审校**：早期版本（如 `v1.0` / `5edf43c`）中的若干问题已在 `v1.1`（`2ccacd7`、`6d92bc5`、`8a9250a`）中修复并记录于 [`AUDIT_NOTES.md`](./AUDIT_NOTES.md)。动手前请先确认当前 `HEAD` commit SHA、[`AGENTS.md`](./AGENTS.md) 及 [`AUDIT_LEDGER.md`](./AUDIT_LEDGER.md) 中的压缩说明，避免重复报告已修复的历史问题。
+2. **以 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) `72fead10` 真实源码体为准**：请将 [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md)（第 1 节与第 $2.k$ 节）及 PDF 正文仅作导航索引，务必直读上游 Lean 4 定理与定义的完整源码体，切忌只凭定理名称或自然语言上下文猜测证明机理。
+3. **Issue / PR 建议包含三项关键信息**：`(a)` 审校所依据的 `main` commit SHA 与本文档章节/定理/行号；`(b)` 上游 `lsernau/grh-lean`（`72fead10`）的精确 `.lean` 文件路径与声明名；`(c)` 具体数学差异，并将“自然语言文本错漏”与“上游 Lean 内核形式化本身的有效性”严格区分表述。
 4. **重点排查已知高频大模型幻觉模式**：[`METHODOLOGY_AND_EXPLORATIONS.zh-CN.md`](./METHODOLOGY_AND_EXPLORATIONS.zh-CN.md) 总结了此前多轮审校捕获的五大高发失误（机理编造、不等号/尺标方向反转、文献幻觉、中英双语/符号漂移、以及局部补丁引入的回归错误）。
-5. **遵守仓库 PR 体例约束**：推荐仅提交 **Markdown 修改**（由维护者统一重编 PDF）；保持正文第 1–7 节不含 Lean 代码标识符；公式遵循 GitHub MathJax 兼容语法（使用 `\mathrm{...}`、`\mathsf{G}`，避免 `operatorname`、`mathfrakG`、`Rm` 等不兼容宏）；保留顶部与逐页的 LLM 未经审核免责声明。
+5. **遵守仓库 PR 体例与核验约定**：参见 [`AGENTS.md`](./AGENTS.md)（“鼓励的改动 / 不欢迎的改动”）；推荐仅提交 **Markdown 修改**（或在本地运行 `verify_correspondence.py` 与 `build_amsart.py` 校验）；保持正文第 1–7 节不含 Lean 代码标识符；公式遵循 GitHub MathJax 兼容语法（使用 `\mathrm{...}`、`\mathsf{G}`，避免 `operatorname`、`mathfrakG`、`Rm` 等不兼容宏）；保留顶部与逐页的 LLM 未经审核免责声明。
 
 ---
 

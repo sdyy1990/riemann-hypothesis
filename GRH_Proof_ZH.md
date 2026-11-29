@@ -8,7 +8,7 @@
 > - **唯一具有确定性的部分**：整个项目中**唯一确定且经严格验证的部分**，仅限于底层 **Lean 4 形式化证明代码**已成功编译并通过 **Lean 内核验证器**（仅依赖三条标准公理：`propext`、`Classical.choice`、`Quot.sound`）。
 
 > **作者（非官方自然语言导读与整理）**：Ye Yu（`yeyu.space`，using Gemini in Antigravity，[`LICENSE`](./LICENSE) MIT）  
-> **原始形式化依据**：整理自精简可读版 Lean 4 形式化仓库 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)，源自 Levent Alpöge 与 Claude 于 2026-11-20 发布的原始 Lean 4 形式化证明（[alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)）。**声明**：本文系独立的非官方自然语言解读，未经原形式化证明作者撰写、审阅或背书。  
+> **原始形式化依据**：整理自精简可读版 Lean 4 形式化仓库 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)（固定上游提交 [`72fead102f663d5c7a407964a13dc0cf9d977207`](https://github.com/lsernau/grh-lean/commit/72fead102f663d5c7a407964a13dc0cf9d977207)，即 `72fead10`，2026-11-25），源自 Levent Alpöge 与 Claude 于 2026-11-20 发布的原始 Lean 4 形式化证明（[alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)）。**声明**：本文系独立的非官方自然语言解读，未经原形式化证明作者撰写、审阅或背书。  
 > **配套第二部分（Lean 4 对照、基础库索引与校验记录）**：[`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md)（[`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf)）——为保持纯数学可读性，本文正文不含 Lean 标识符；可按**全局符号词典（第 1 节）**查参数与算子定义，按**本文第 $k$ 节 ↔ 对照文档第 $2.k$ 节（$k=1,\dots,7$）**逐一对应定理、命题与 `src/Statements.lean` / `src/Main.lean` / `src/New/` 源码路径，第 3 节为 `src/Lib/` 十六大领域索引，第 4 节为三文件可信计算基与内核重放记录（对照文档同样由 LLM 生成且未经人工审核，任何断言请直接以 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) 源码为准）。  
 > **个人项目声明**：本仓库维护者目前就职于 Google；但本自然语言证明系作者使用个人账号、通过公开版本的 Gemini 4 系列模型在 Antigravity 独立生成与整理，不代表 Google 的立场、工作成果或官方背书，亦未使用任何 Google 内部非公开资源。
 

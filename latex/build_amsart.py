@@ -11,6 +11,8 @@ Supports --target zh|en|corr|all:
 from __future__ import annotations
 
 import argparse
+import hashlib
+import os
 import re
 import shutil
 import subprocess
@@ -21,6 +23,12 @@ from typing import Dict, List, Optional, Tuple
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 LATEX_DIR = REPO_ROOT / "latex"
+
+UPSTREAM_REPO = "lsernau/grh-lean"
+UPSTREAM_COMMIT = "72fead102f663d5c7a407964a13dc0cf9d977207"
+UPSTREAM_COMMIT_SHORT = "72fead10"
+UPSTREAM_COMMIT_DATE = "2026-11-25"
+DEFAULT_SOURCE_DATE_EPOCH = "1795564800"  # 2026-11-25T00:00:00Z
 
 # ---------------------------------------------------------------------------
 # Unicode -> LaTeX mapping (0 Missing character warnings)
@@ -611,13 +619,43 @@ def _format_italic_and_escape(s: str, escape_fn) -> str:
 
 
 # ---------------------------------------------------------------------------
-# Pure-Math Figure 1 TikZ Diagram (Part 1 §1.3, <=16.0cm, ZERO .lean paths)
+# Pure-Math TikZ Diagrams (Part 1 §§1.3, 5, 6, 7; <=15.5cm, ZERO .lean paths)
 # ---------------------------------------------------------------------------
+
+def _tikz_monochrome_figure(body_tikz: str, caption_tex: str, align: str = "flush center") -> str:
+    """Wrap a monochrome AMS TikZ diagram and caption in a floating figure."""
+    return rf"""
+\begin{{figure}}[H]
+\centering
+\begin{{tikzpicture}}[
+  font=\rmfamily\footnotesize,
+  >=Stealth,
+  box/.style={{
+    draw=black!85,
+    fill=#1,
+    rounded corners=3pt,
+    line width=0.6pt,
+    align={align},
+    inner sep=4pt,
+    minimum height=0.92cm
+  }},
+  prep/.style={{box=black!3}},
+  sec/.style={{box=black!6}},
+  thm/.style={{box=white, line width=0.9pt, draw=black}},
+  arr/.style={{->, line width=0.65pt, draw=black!80, rounded corners=3pt}},
+  strong/.style={{->, line width=0.9pt, draw=black, rounded corners=3pt}}
+]
+{body_tikz.strip()}
+\end{{tikzpicture}}
+\par\vspace{{6pt}}{{\small\normalfont {caption_tex}}}
+\end{{figure}}
+"""
+
 
 def tikz_part1_figure1(is_zh: bool) -> str:
     """
-    Monochrome AMS TikZ dependency diagram matching scratch_part1_zh_1_4.md §1.3
-    Mermaid graph (13 nodes, 14 edges, natural width <= 16.0cm, zero crossings,
+    Monochrome AMS TikZ dependency diagram matching Part 1 §1.3
+    Mermaid graph (13 nodes, 14 edges, natural width <= 15.5cm, zero crossings,
     pure math labels with zero .lean file paths).
     """
     if is_zh:
@@ -655,27 +693,7 @@ def tikz_part1_figure1(is_zh: bool) -> str:
             "cap": r"Figure 1.1: Global logical dependency architecture (from analytic and CM preliminaries to GRH and RH).",
         }
 
-    return rf"""
-\begin{{figure}}[H]
-\centering
-\begin{{tikzpicture}}[
-  font=\rmfamily\footnotesize,
-  >=Stealth,
-  box/.style={{
-    draw=black!85,
-    fill=#1,
-    rounded corners=3pt,
-    line width=0.6pt,
-    align=center,
-    inner sep=4pt,
-    minimum height=0.92cm
-  }},
-  prep/.style={{box=black!3}},
-  sec/.style={{box=black!6}},
-  thm/.style={{box=white, line width=0.9pt, draw=black}},
-  arr/.style={{->, line width=0.65pt, draw=black!80, rounded corners=3pt}},
-  strong/.style={{->, line width=0.9pt, draw=black, rounded corners=3pt}}
-]
+    body_tikz = rf"""
 % Left flank: Analytic reduction (x = -5.1)
 \node[prep, text width=4.3cm] (Ana) at (-5.1, 0.0)
   {{{labels["Ana"]}}};
@@ -729,10 +747,175 @@ def tikz_part1_figure1(is_zh: bool) -> str:
 \draw[strong] (Sec2.south) |- (OneSided.west);
 \draw[strong] (Star.south) -- ++(0,-0.45) -| ([xshift=1.8cm]OneSided.north);
 \draw[strong] (OneSided.south) -- (Main.north);
-\end{{tikzpicture}}
-\par\vspace{{6pt}}{{\small\normalfont {labels["cap"]}}}
-\end{{figure}}
 """
+    return _tikz_monochrome_figure(body_tikz, labels["cap"], align="center")
+
+
+def tikz_part1_figure5(is_zh: bool) -> str:
+    """Compact monochrome TikZ dependency diagram for Section 5 (Theorem A)."""
+    if is_zh:
+        labels = {
+            "T53": r"\textbf{定理 5.3：迭代跷跷板}\\{\scriptsize $V_X^{\mathrm{ram}}$ 上 $\Theta_\vartheta(\mathcal{P}\varphi)=c_{\mathrm{ss}}\widetilde{\Theta}_{\vartheta,\Psi}(\varphi)$；\\有限切点 $\Omega_0\times\cdots\times\Omega_{m-1}$ 求和}",
+            "P51": r"\textbf{命题 5.1：CM 形式群同余}\\{\scriptsize $\theta(\pi_p z)\equiv\theta(z)^{q_p}\pmod{\pi_p}$、\\耦合标准型与 $\mathrm{SchurJet}_{\boldsymbol{\kappa}}$ 整除性}",
+            "T54": r"\textbf{定理 5.4：初等因子与级素数}\\{\scriptsize 边算子 $H_{\mathrm{edge}}$、例外素数 $Y^m$\\（$p<x_1$）与 $p=N$ 处 $\mathrm{Up}^{m/2}$}",
+            "P52": r"\textbf{命题 5.2：紧标架与真空 $\theta^\circ$}\\{\scriptsize 长 $M$ 标架与 Chowla--Selberg $\Omega$；\\十二拷贝赋值下界 $p^{-S_p}$}",
+            "T55": r"\textbf{定理 5.5：局部整除主定理}\\{\scriptsize 子模 $S_\ell$ 与 $\sum\mathrm{err}(\ell)\log\ell\le\mathcal{E}$，\\复合提升规范至多 $\ell^{\mathrm{err}(\ell)-\gamma_\ell}$}",
+            "P56": r"\textbf{命题 5.6：短分歧张成与 $N\ge N_-$ 对消}\\{\scriptsize $\exp(\mathcal{E})$-短张成 $V_X^{\mathrm{ram}}$、$\dim_{\mathbb{C}} V_X\le 2\dim_{\mathbb{C}} V_X^{\mathrm{ram}}$、\\$a\log N$ 抵消与类之和范数 $\le\exp(x^{99}+B)$}",
+            "ThmA": r"\textbf{定理 A：短整分歧形式张成与小规范指标界}\\{\scriptsize 交织恒等式结合 $c_B$ 与 $e_0$ 抵消 $2\sum\gamma_p\log p$：(1) 满足 $\|\Theta_1(\mathcal{P}_s\varphi)\|_\sigma^2\le\exp(\mathcal{M}-m\cdot\mathrm{rem}+\mathcal{L})$ 的整分歧形式张成 $V_X^{\mathrm{ram}}$；\\(2) 由 $S_\ell$ 余长前推/拉回得 $\mathrm{ind}(y)\le |S|\cdot\dim_{\mathbb{C}}(V_X^{\mathrm{ram}})\cdot 2\mathcal{E}$}",
+            "cap": r"图 5.1：第 5 节定理 A 内部证明架构（导数整除、迭代跷跷板、初等因子与阿基米德尺寸闭合）",
+        }
+    else:
+        labels = {
+            "T53": r"\textbf{Thm.~5.3: Iterated Seesaw}\\{\scriptsize $\Theta_\vartheta(\mathcal{P}\varphi)=c_{\mathrm{ss}}\widetilde{\Theta}_{\vartheta,\Psi}(\varphi)$ on $V_X^{\mathrm{ram}}$;\\cut-point sum $\Omega_0\times\cdots\times\Omega_{m-1}$}",
+            "P51": r"\textbf{Prop.~5.1: CM Formal Group}\\{\scriptsize $\theta(\pi_p z)\equiv\theta(z)^{q_p}\pmod{\pi_p}$,\\coupled normal form \& $\mathrm{SchurJet}_{\boldsymbol{\kappa}}$}",
+            "T54": r"\textbf{Thm.~5.4: Elementary Divisors}\\{\scriptsize Edge $H_{\mathrm{edge}}$ on $\Lambda_0$, exceptional $Y^m$\\($p<x_1$), \& $\mathrm{Up}^{m/2}$ at $p=N$}",
+            "P52": r"\textbf{Prop.~5.2: Tight Frames \& $\theta^\circ$}\\{\scriptsize Length-$M$ frame, Chowla--Selberg $\Omega$,\\12-copy sharpness attaining $p^{-S_p}$}",
+            "T55": r"\textbf{Thm.~5.5: Local Divisibility}\\{\scriptsize Submodules $S_\ell\subset V_X(\mathcal{O}_\iota)\cap V_X^{\mathrm{ram}}$,\\$\sum\mathrm{err}(\ell)\log\ell\le\mathcal{E}$, gauge $\le\ell^{\mathrm{err}(\ell)-\gamma_\ell}$}",
+            "P56": r"\textbf{Prop.~5.6: Short Spanning \& $N\ge N_-$}\\{\scriptsize $\exp(\mathcal{E})$-short spanning of $V_X^{\mathrm{ram}}$, $\dim_{\mathbb{C}} V_X\le 2\dim_{\mathbb{C}} V_X^{\mathrm{ram}}$,\\$a\log N$ cancellation \& class-sum norm $\le\exp(x^{99}+B)$}",
+            "ThmA": r"\textbf{Theorem A: Short Integral Spanning \& Canonical Index Bound}\\{\scriptsize Intertwining with $c_B$ \& $e_0$ cancels $2\sum\gamma_p\log p$: (1) $\mathrm{span}_{\mathbb{C}}\{\varphi\in V_X^{\mathrm{int}}:\|\Theta_1(\mathcal{P}_s\varphi)\|_\sigma^2\le\exp(\mathcal{M}-m\cdot\mathrm{rem}+\mathcal{L})\}=V_X^{\mathrm{ram}}$;\\(2) $\mathrm{ind}(y)\le |S|\cdot\dim_{\mathbb{C}}(V_X^{\mathrm{ram}})\cdot 2\mathcal{E}$ via colength pushforward/pullback on $S_\ell$}",
+            "cap": r"Figure 5.1: Internal proof architecture of Theorem A (derivative divisibility, iterated seesaw, elementary divisors, and Archimedean size).",
+        }
+
+    body_tikz = rf"""
+\node[sec, anchor=north, text width=4.2cm, minimum height=1.65cm] (T53) at (-5.05, 0.0)
+  {{{labels["T53"]}}};
+\node[prep, anchor=north, text width=4.2cm, minimum height=1.65cm] (P51) at (0.0, 0.0)
+  {{{labels["P51"]}}};
+\node[prep, anchor=north, text width=4.2cm, minimum height=1.65cm] (T54) at (5.05, 0.0)
+  {{{labels["T54"]}}};
+
+\node[sec, text width=4.2cm, minimum height=1.65cm, below=0.65cm of P51] (P52)
+  {{{labels["P52"]}}};
+\node[sec, text width=4.2cm, minimum height=1.65cm, below=0.65cm of T54] (T55)
+  {{{labels["T55"]}}};
+
+\node[sec, text width=5.6cm, below=0.65cm of P52, xshift=-1.45cm] (P56)
+  {{{labels["P56"]}}};
+
+\node[thm, text width=12.6cm, below=0.65cm of P56, xshift=1.45cm] (ThmA)
+  {{{labels["ThmA"]}}};
+
+\draw[arr] (P51.south) -- (P52.north);
+\draw[arr] (T54.south) -- (T55.north);
+\draw[arr] (P52.east) -- (T55.west |- P52.east);
+\draw[arr] (P52.south) -- ([xshift=1.45cm]P56.north);
+\draw[strong] (T53.south) -- ([xshift=-5.05cm]ThmA.north);
+\draw[arr] (T53.south |- P56.west) -- (P56.west);
+\draw[strong] (P56.south) -- ([xshift=-1.45cm]ThmA.north);
+\draw[strong] (T55.south) -- ([xshift=5.05cm]ThmA.north);
+"""
+    return _tikz_monochrome_figure(body_tikz, labels["cap"])
+
+
+def tikz_part1_figure6(is_zh: bool) -> str:
+    """Compact monochrome TikZ dependency diagram for Section 6 (Theorem B)."""
+    if is_zh:
+        labels = {
+            "P61": r"\textbf{命题 6.1：迹公式对比}\\{\scriptsize Arthur--Selberg $Y_0\leftrightarrow W_m$ 重数相等；\\$d_T\le |\mathsf{G}|\cdot\mathrm{deg}\cdot\mathrm{mass}_r$}",
+            "P62": r"\textbf{命题 6.2：截断 Bessel 系统}\\{\scriptsize 大谱隙 Flensted-Jensen 衰减、\\$R_{\mathrm{loc}}$ Laplace 周期与 $R_{\mathrm{cut}}=b^{6n+2}$}",
+            "T63": r"\textbf{定理 6.3：Petersson 展开}\\{\scriptsize $\|P^*sP\|_{\mathrm{HS}}^2$ 展开；开胞腔 $\mathfrak{g}(\gamma)\neq 0$\\与退化 $\mathfrak{g}(\gamma)=0$（核心 $S_{\mathrm{Bes}}$）}",
+            "T65": r"\textbf{定理 6.5：整体大筛法与坏型}\\{\scriptsize $H(S_g,\mathcal{F}_D)$ 筛法上界 $(1+9b^{-4})\mathcal{D}_{\mathrm{main}}$，\\坏型稀有性 $\mathrm{Re}((1-e_{p_i})(1))\le\frac{1}{2b^8}$}",
+            "P64": r"\textbf{命题 6.4：Siegel 引理压制}\\{\scriptsize Bombieri--Vaaler 引理压制 $\Gamma^*$，\\含相遇范数 $\nu_{\mathrm{meet}}(s)$ 控制二阶矩}",
+            "P66": r"\textbf{命题 6.6：几何常数对消、近等距与散布不等式}\\{\scriptsize 联立命题 6.1 与定理 6.5(2) 精确消去 $\mathrm{deg}\cdot\mathrm{mass}_r$，得 $d_T\sum_{s\in\mathsf{G}}\|P^*sP\|_{\mathrm{HS}}^2\le |\mathsf{G}|(1+\varepsilon_0)D_X^2$（$\varepsilon_0=\frac{1}{8b^2}$）；\\近等距界 $\|e_0 P\mathrm{pr}_U\|_{\mathrm{HS}}^2\ge\dim_{\mathbb{C}} U-\frac{5}{b^4}D_X$ 保证 $d_T>0$ 且存在 $s\in\mathsf{G}$ 使 $\dim_{\mathbb{C}}((\mathcal{P}_s^{(0)})^{-1}(W_0))\le(\frac{1+\alpha}{2}+\frac{3}{2}\varepsilon_0)D_X$}",
+            "ThmB": r"\textbf{定理 B：少数 $\mathsf{G}$-平移充分覆盖}\\{\scriptsize Wolsey 亚模贪心覆盖（$l=\lceil\frac{5d_T}{2D_X}\log\frac{b^2}{2}\rceil$ 步）再限制至 $V_X^{\mathrm{ram}}$（$D_X-\dim_{\mathbb{C}} V_X^{\mathrm{ram}}\le b^{-8}D_X$）：\\$d_T>0$，$|S|\cdot\dim_{\mathbb{C}}(V_X^{\mathrm{ram}})\le 5\,d_T\log(1+2b^2)$，且 $\dim_{\mathbb{C}}(\bigvee_{s\in S}\mathrm{range}(\mathcal{P}_s))\ge (1-\frac{4}{b^2})d_T$}",
+            "cap": r"图 6.1：第 6 节定理 B 内部证明架构（迹比较、截断 Bessel 核、Petersson/Siegel 压制与整体大筛法）",
+        }
+    else:
+        labels = {
+            "P61": r"\textbf{Prop.~6.1: Trace Comparison}\\{\scriptsize Arthur--Selberg $Y_0\leftrightarrow W_m$ equality;\\$d_T\le |\mathsf{G}|\cdot\mathrm{deg}\cdot\mathrm{mass}_r$}",
+            "P62": r"\textbf{Prop.~6.2: Bessel System $W_\flat$}\\{\scriptsize Large-gap Flensted-Jensen decay,\\Laplace period on $R_{\mathrm{loc}}$, $R_{\mathrm{cut}}=b^{6n+2}$}",
+            "T63": r"\textbf{Thm.~6.3: Petersson Expansion}\\{\scriptsize $\|P^*sP\|_{\mathrm{HS}}^2$ via $A_\gamma$; open $\mathfrak{g}(\gamma)\neq 0$\\vs.~degenerate $\mathfrak{g}(\gamma)=0$ \& $S_{\mathrm{Bes}}$}",
+            "T65": r"\textbf{Thm.~6.5: Global Large Sieve}\\{\scriptsize Kloosterman/Poisson sieve on $H(S_g,\mathcal{F}_D)$,\\$\sum_s\|P^*sP\|_{\mathrm{HS}}^2\le (1+9b^{-4})\mathcal{D}_{\mathrm{main}}$, bad-type rarity}",
+            "P64": r"\textbf{Prop.~6.4: Siegel Suppression}\\{\scriptsize Bombieri--Vaaler lemma kills $\Gamma^*$\\via $\mathcal{M}_2^{\mathrm{link}}(\Omega)/\nu^2+b^{-kf}\mathcal{D}_{\mathrm{id}}$ \& $\nu_{\mathrm{meet}}(s)$}",
+            "P66": r"\textbf{Prop.~6.6: Constant Cancellation, Near-Isometry \& Dispersion}\\{\scriptsize Prop.~6.1 $\times$ Thm.~6.5(2) cancels $\mathrm{deg}\cdot\mathrm{mass}_r$: $d_T\sum_{s\in\mathsf{G}}\|P^*sP\|_{\mathrm{HS}}^2\le |\mathsf{G}|(1+\varepsilon_0)D_X^2$ ($\varepsilon_0=\frac{1}{8b^2}$);\\near-isometry $\|e_0 P\mathrm{pr}_U\|_{\mathrm{HS}}^2\ge\dim_{\mathbb{C}} U-\frac{5}{b^4}D_X\implies d_T>0$ \& $\dim_{\mathbb{C}}((\mathcal{P}_s^{(0)})^{-1}(W_0))\le(\frac{1+\alpha}{2}+\frac{3}{2}\varepsilon_0)D_X$}",
+            "ThmB": r"\textbf{Theorem B: Sufficient Coverage by Few $\mathsf{G}$-Translates}\\{\scriptsize Wolsey submodular greedy covering ($l=\lceil\frac{5d_T}{2D_X}\log\frac{b^2}{2}\rceil$ steps) + restriction to $V_X^{\mathrm{ram}}$ ($D_X-\dim_{\mathbb{C}} V_X^{\mathrm{ram}}\le b^{-8}D_X$):\\$d_T>0$, $|S|\cdot\dim_{\mathbb{C}}(V_X^{\mathrm{ram}})\le 5\,d_T\log(1+2b^2)$, and $\dim_{\mathbb{C}}(\bigvee_{s\in S}\mathrm{range}(\mathcal{P}_s))\ge (1-\frac{4}{b^2})d_T$}",
+            "cap": r"Figure 6.1: Internal proof architecture of Theorem B (trace comparison, truncated Bessel kernel, Petersson/Siegel suppression, and global large sieve).",
+        }
+
+    body_tikz = rf"""
+\node[prep, anchor=north, text width=4.2cm, minimum height=1.65cm] (P61) at (-5.05, 0.0)
+  {{{labels["P61"]}}};
+\node[prep, anchor=north, text width=4.2cm, minimum height=1.65cm] (P62) at (0.0, 0.0)
+  {{{labels["P62"]}}};
+\node[sec, anchor=north, text width=4.2cm, minimum height=1.65cm] (T63) at (5.05, 0.0)
+  {{{labels["T63"]}}};
+
+\node[sec, text width=4.2cm, minimum height=1.65cm, below=0.65cm of P62] (T65)
+  {{{labels["T65"]}}};
+\node[sec, text width=4.2cm, minimum height=1.65cm, below=0.65cm of T63] (P64)
+  {{{labels["P64"]}}};
+
+\node[sec, text width=12.6cm, below=0.65cm of T65] (P66)
+  {{{labels["P66"]}}};
+
+\node[thm, text width=12.6cm, below=0.65cm of P66] (ThmB)
+  {{{labels["ThmB"]}}};
+
+\draw[arr] (P62.east) -- (T63.west |- P62.east);
+\draw[arr] (T63.south) -- (P64.north);
+\draw[arr] (P62.south) -- (T65.north);
+\draw[arr] (P64.west) -- (T65.east |- P64.west);
+\draw[arr] (P61.south) -- ([xshift=-5.05cm]P66.north);
+\draw[arr] (T65.south) -- (P66.north);
+\draw[strong] (P66.south) -- (ThmB.north);
+"""
+    return _tikz_monochrome_figure(body_tikz, labels["cap"])
+
+
+def tikz_part1_figure7(is_zh: bool) -> str:
+    """Compact monochrome TikZ dependency diagram for Section 7 (Theorem C)."""
+    if is_zh:
+        labels = {
+            "P73": r"\textbf{命题 7.3：伽罗瓦主直和项}\\{\scriptsize 秩 $r'$ 共轭自对偶表示 $R$；\\$\mathrm{tr}(\rho_{\mathrm{norm}})=\mathrm{tr}(\vartheta^{-1}R)+\sum_{e=0}^{t'-1}\chi_{\mathrm{cyc},\ell}^{-e}$}",
+            "T71a": r"\textbf{定理 7.1(1)–(2)：链行列式}\\{\scriptsize Siegel--Weil 方块恒等式将 $Z_{\mathrm{ch}}(1)/Z_{\mathrm{ch}}(\vartheta)$\\分解为单步比 $\prod_{j=1}^m Z_j(1)/Z_j(\vartheta^j)$}",
+            "T74": r"\textbf{定理 7.4：分母桥梁与绑定}\\{\scriptsize Amitsur--Fitting--Ribet 与 TW 绑定\\导出 $\Lambda\in\mathrm{End}_{\mathbb{C}}(Z)$ 清 $\mathrm{pr}_Z$ 分母}",
+            "T75": r"\textbf{定理 7.5：正则扭转族 $\theta$}\\{\scriptsize Selmer 下降、Stickelberger 与 Kisin\\$\mathrm{loc}_\ell\implies\sum_{\ell\in U}\beta_\ell\le\mathcal{B}_{\mathrm{den}}=\mathcal{E}/(mk)$}",
+            "T72": r"\textbf{定理 7.2：单步比较算子 $U_\vartheta$}\\{\scriptsize $U_\vartheta=N_{\mathrm{grp}}\mathrm{hk}^2\mathcal{G}_j(\vartheta)\mathcal{G}_j(\vartheta)^*$ 消去伪提升；\\$\mathrm{ht}(Z_j(1)/Z_j((\theta\iota)^j))\le d_T k(\log b\,\mathcal{B}_{\mathrm{den}}-\mathrm{dir})$}",
+            "T71b": r"\textbf{定理 7.1(3)：辅助补全基}\\{\scriptsize $m\times m$ 网格构造 $z_1,\dots,z_{n'}$（$n'\le\frac{4}{b^2}d_T$）\\张成 $V_Y$ 且 $\|\Theta_1 z\|_\sigma^2\le\exp(2x_1^2 b^2)$}",
+            "ThmC": r"\textbf{定理 C：整形式长基下界}\\{\scriptsize 链体积高度 $\mathrm{ht}(Z_{\mathrm{ch}}(1)/Z_{\mathrm{ch}}(\theta\iota))\le d_T(b+\mathcal{L}-\mathcal{M})$ 与补全基 $z_1,\dots,z_{n'}$（$b_{\mathrm{short}}=2x_1^2 b^2$，$b_{\mathrm{denom}}=b$）\\代入扭转格乘积公式（定理 3.4）：$0\le c+2\delta+2d_T b+d_T\mathcal{L}-d_T\mathcal{M}\implies d_T(\mathcal{M}-3\mathcal{L})\le c+2\delta$}",
+            "cap": r"图 7.1：第 7 节定理 C 内部证明架构（链行列式分解、单步比较算子消伪提升与伽罗瓦同余正则扭转族）",
+        }
+    else:
+        labels = {
+            "P73": r"\textbf{Prop.~7.3: Galois Main Summand}\\{\scriptsize Rank-$r'$ conjugate self-dual $R$;\\$\mathrm{tr}(\rho_{\mathrm{norm}})=\mathrm{tr}(\vartheta^{-1}R)+\sum_{e=0}^{t'-1}\chi_{\mathrm{cyc},\ell}^{-e}$}",
+            "T71a": r"\textbf{Thm.~7.1(1)--(2): Chain Det.}\\{\scriptsize Siegel--Weil square identity factors\\$Z_{\mathrm{ch}}(1)/Z_{\mathrm{ch}}(\vartheta)$ via $\prod_{j=1}^m Z_j(1)/Z_j(\vartheta^j)$}",
+            "T74": r"\textbf{Thm.~7.4: Denominator Bridge}\\{\scriptsize Amitsur--Fitting--Ribet + TW binding\\$\implies \Lambda\in\mathrm{End}_{\mathbb{C}}(Z)$ clears $\mathrm{pr}_Z$}",
+            "T75": r"\textbf{Thm.~7.5: Regular Family $\theta$}\\{\scriptsize Selmer descent, Stickelberger \& Kisin\\$\mathrm{loc}_\ell\implies\sum_{\ell\in U}\beta_\ell\le\mathcal{B}_{\mathrm{den}}=\mathcal{E}/(mk)$}",
+            "T72": r"\textbf{Thm.~7.2: Comparison Op.~$U_\vartheta$}\\{\scriptsize $U_\vartheta=N_{\mathrm{grp}}\mathrm{hk}^2\mathcal{G}_j(\vartheta)\mathcal{G}_j(\vartheta)^*$ kills false lifts;\\$\mathrm{ht}(Z_j(1)/Z_j((\theta\iota)^j))\le d_T k(\log b\,\mathcal{B}_{\mathrm{den}}-\mathrm{dir})$}",
+            "T71b": r"\textbf{Thm.~7.1(3): Completing Basis}\\{\scriptsize $m\times m$ grid gives $z_1,\dots,z_{n'}$ ($n'\le\frac{4}{b^2}d_T$)\\spanning $V_Y$ with $\|\Theta_1 z\|_\sigma^2\le\exp(2x_1^2 b^2)$}",
+            "ThmC": r"\textbf{Theorem C: Lower Bound for Long Bases of Integral Forms}\\{\scriptsize Chain volume $\mathrm{ht}(Z_{\mathrm{ch}}(1)/Z_{\mathrm{ch}}(\theta\iota))\le d_T(b+\mathcal{L}-\mathcal{M})$ + completing basis $z_1,\dots,z_{n'}$ ($b_{\mathrm{short}}=2x_1^2 b^2$, $b_{\mathrm{denom}}=b$)\\in twisted-lattice product formula (Thm.~3.4): $0\le c+2\delta+2d_T b+d_T\mathcal{L}-d_T\mathcal{M}\implies d_T(\mathcal{M}-3\mathcal{L})\le c+2\delta$}",
+            "cap": r"Figure 7.1: Internal proof architecture of Theorem C (chain determinant factorization, comparison operators, and regular Galois twist families).",
+        }
+
+    body_tikz = rf"""
+\node[prep, anchor=north, text width=4.2cm, minimum height=1.65cm] (P73) at (-5.05, 0.0)
+  {{{labels["P73"]}}};
+\node[prep, anchor=north, text width=4.2cm, minimum height=1.65cm] (T71a) at (0.0, 0.0)
+  {{{labels["T71a"]}}};
+
+\node[sec, text width=4.2cm, minimum height=1.65cm, below=0.65cm of P73] (T74)
+  {{{labels["T74"]}}};
+
+\node[sec, text width=4.2cm, minimum height=1.75cm, below=0.65cm of T74] (T75)
+  {{{labels["T75"]}}};
+\node[sec, anchor=north, text width=4.2cm, minimum height=1.75cm] (T72) at (0.0, 0 |- T75.north)
+  {{{labels["T72"]}}};
+\node[sec, anchor=north, text width=4.2cm, minimum height=1.75cm] (T71b) at (5.05, 0 |- T75.north)
+  {{{labels["T71b"]}}};
+
+\node[thm, text width=12.6cm, below=0.65cm of T72] (ThmC)
+  {{{labels["ThmC"]}}};
+
+\draw[arr] (P73.south) -- (T74.north);
+\draw[arr] (T74.south) -- (T75.north);
+\draw[arr] (T75.east) -- (T72.west |- T75.east);
+\draw[arr] (T71a.south) -- (T72.north);
+\draw[arr] (T71a.east) -| (T71b.north);
+\draw[strong] (T75.south) -- ([xshift=-5.05cm]ThmC.north);
+\draw[strong] (T72.south) -- (ThmC.north);
+\draw[strong] (T71b.south) -- ([xshift=5.05cm]ThmC.north);
+"""
+    return _tikz_monochrome_figure(body_tikz, labels["cap"])
 
 
 # ---------------------------------------------------------------------------
@@ -1058,7 +1241,12 @@ def is_block_starter(line: str) -> bool:
     return False
 
 
-def build_latex_body(lines: List[str], is_zh: bool, enable_theorems: bool = True) -> Tuple[str, str]:
+def build_latex_body(
+    lines: List[str],
+    is_zh: bool,
+    enable_theorems: bool = True,
+    include_pillar_figures: bool = False,
+) -> Tuple[str, str]:
     """Parse markdown lines into (extracted_title, body_tex)."""
     n = len(lines)
     i = 0
@@ -1193,6 +1381,13 @@ def build_latex_body(lines: List[str], is_zh: bool, enable_theorems: bool = True
                     out.append(r"\Needspace{16\baselineskip}" if followed_by_table else r"\needspace{6\baselineskip}")
                     out.append(rf"\section{{{htext}}}")
             elif lvl == 3:
+                if include_pillar_figures:
+                    if raw_heading.startswith("5.1 "):
+                        out.append(tikz_part1_figure5(is_zh=is_zh))
+                    elif raw_heading.startswith("6.1 "):
+                        out.append(tikz_part1_figure6(is_zh=is_zh))
+                    elif raw_heading.startswith("7.1 "):
+                        out.append(tikz_part1_figure7(is_zh=is_zh))
                 out.append(r"\Needspace{14\baselineskip}" if followed_by_table else r"\needspace{4.5\baselineskip}")
                 out.append(rf"\subsection{{{htext}}}")
             elif lvl == 4:
@@ -1452,7 +1647,21 @@ class TargetConfig:
     short_author: Optional[str] = None
 
 
+def _upstream_pin_tex(is_zh: bool) -> str:
+    if is_zh:
+        return (
+            rf"\texttt{{{UPSTREAM_REPO}}} 提交 \texttt{{{UPSTREAM_COMMIT}}}"
+            rf"（\texttt{{{UPSTREAM_COMMIT_SHORT}}}，{UPSTREAM_COMMIT_DATE}）"
+        )
+    return (
+        rf"\texttt{{{UPSTREAM_REPO}}} commit \texttt{{{UPSTREAM_COMMIT}}} "
+        rf"(\texttt{{{UPSTREAM_COMMIT_SHORT}}}, {UPSTREAM_COMMIT_DATE})"
+    )
+
+
 def get_target_configs() -> Dict[str, TargetConfig]:
+    zh_pin = _upstream_pin_tex(is_zh=True)
+    en_pin = _upstream_pin_tex(is_zh=False)
     return {
         "zh": TargetConfig(
             name="zh",
@@ -1466,7 +1675,7 @@ def get_target_configs() -> Dict[str, TargetConfig]:
             authors=["Ye Yu"],
             thanks=(
                 r"非官方自然语言证明导读、整编与 \LaTeX{} 排版：本仓库维护者（\texttt{yeyu.space}，using Gemini in Antigravity），"
-                r"基于精简可读版 Lean~4 形式化仓库 \texttt{lsernau/grh-lean}（源自 Levent Alp\"oge 与 Claude 2026-11-20 的原始 Lean~4 形式化证明，"
+                rf"基于精简可读版 Lean~4 形式化仓库 {zh_pin}（源自 Levent Alp\"oge 与 Claude 2026-11-20 的原始 Lean~4 形式化证明，"
                 r"\texttt{alpo.ge/remark.pdf}）。声明：本文系独立的非官方自然语言解读，未经原形式化证明作者撰写、审阅或背书。"
                 r"个人项目声明：本仓库维护者目前就职于 Google；但本仓库及其证明文本、脚本与 PDF 均系作者以个人身份、"
                 r"通过个人账号在公开版本的 Gemini~4 系列模型（Antigravity）上独立生成，"
@@ -1495,7 +1704,7 @@ def get_target_configs() -> Dict[str, TargetConfig]:
             authors=["Ye Yu"],
             thanks=(
                 r"Unofficial natural-language exposition and \LaTeX{} typesetting by the repository maintainer (\texttt{yeyu.space}, using Gemini in Antigravity), "
-                r"reconstructed from the streamlined Lean~4 formalization \texttt{lsernau/grh-lean} (derived from the 2026-11-20 Lean~4 formalization "
+                rf"reconstructed from the streamlined Lean~4 formalization {en_pin} (derived from the 2026-11-20 Lean~4 formalization "
                 r"by Levent Alp\"oge and Claude, \texttt{alpo.ge/remark.pdf}). Notice: this is an independent, unofficial exposition and has not been "
                 r"authored, reviewed, or endorsed by the upstream formalization authors. "
                 r"Personal-project disclosure: the repository maintainer is currently an employee of Google; however, this repository and its expositions, "
@@ -1529,7 +1738,7 @@ def get_target_configs() -> Dict[str, TargetConfig]:
             authors=["Ye Yu"],
             thanks=(
                 r"Prepared by the repository maintainer (\texttt{yeyu.space}, using Gemini in Antigravity), based on the streamlined Lean~4 formalization "
-                r"\texttt{lsernau/grh-lean} (2026-11-25) derived from the original 2026-11-20 formalization by Levent Alp\"oge and Claude "
+                rf"{en_pin}, derived from the original 2026-11-20 formalization by Levent Alp\"oge and Claude "
                 r"(\texttt{alpo.ge/remark.pdf}). Notice: this companion is an independent, unofficial reference and has not been authored, "
                 r"reviewed, or endorsed by the upstream formalization authors. "
                 r"Personal-project disclosure: the repository maintainer is currently an employee of Google; however, this repository and its expositions, "
@@ -1750,13 +1959,15 @@ def render_document(cfg: TargetConfig, extracted_title: str, body_tex: str) -> s
     toc_sub_font = r"\footnotesize" if cfg.name == "corr" else r"\small"
     toc_spread = "0.90" if cfg.name == "corr" else ("1.15" if cfg.is_zh else "1.08")
 
+    pin_tex = _upstream_pin_tex(is_zh=cfg.is_zh)
     if cfg.is_zh:
         disclaimer_text = (
             r"\textbf{重要免责声明（LLM 生成文本——未经数学专业审校）。} "
             r"本项目整理者不具备超过本科水平的数学能力，并未对文本内容进行认真审核，"
             r"对自然语言内容的准确性、忠实性与正确性不作任何保证。本文本由大语言模型（LLM）生成，"
             r"可能存在逻辑错误、遗漏或误译；其为非官方文本，亦未经原形式化证明作者审阅或背书。"
-            r"\textbf{整个项目中唯一具有确定性的部分，仅限于底层 Lean~4 形式化证明代码已成功编译并通过 Lean 内核验证（仅依赖三条标准公理）。}"
+            r"\textbf{整个项目中唯一具有确定性的部分，仅限于底层 Lean~4 形式化证明代码已成功编译并通过 Lean 内核验证（仅依赖三条标准公理）。} "
+            rf"\textbf{{上游源码锚定：}}{pin_tex}。"
         )
     else:
         disclaimer_text = (
@@ -1767,12 +1978,14 @@ def render_document(cfg: TargetConfig, extracted_title: str, body_tex: str) -> s
             r"language models (LLMs) and may contain logical errors, omissions, or mistranslations; it is "
             r"unofficial and has not been reviewed or endorsed by the upstream formalization authors. "
             r"\textbf{The only established and certain fact in this project is that the underlying Lean~4 "
-            r"formal verification compiles and passes the Lean kernel verifier (using only the three standard axioms).}"
+            r"formal verification compiles and passes the Lean kernel verifier (using only the three standard axioms).} "
+            rf"\textbf{{Pinned Upstream Basis:}} {pin_tex}."
         )
 
     disclaimer_box = (
         "\n\\par\\vspace{4pt}\n"
-        "\\noindent\\fbox{\\parbox{\\dimexpr\\textwidth-2\\fboxsep-2\\fboxrule\\relax}{\\footnotesize\n"
+        "\\noindent\\fbox{\\parbox{\\dimexpr\\textwidth-2\\fboxsep-2\\fboxrule\\relax}"
+        "{\\footnotesize\\emergencystretch=1.5em\n"
         + disclaimer_text
         + "\n}}\n\\par\\vspace{6pt}\n"
     )
@@ -1856,14 +2069,45 @@ def render_document(cfg: TargetConfig, extracted_title: str, body_tex: str) -> s
     )
 
 
-def compile_target(cfg: TargetConfig, tex_only: bool = False, copy_root: bool = False) -> None:
+def _resolve_source_date_epoch(cli_epoch: Optional[str]) -> str:
+    raw = cli_epoch if cli_epoch is not None else os.environ.get("SOURCE_DATE_EPOCH")
+    raw = (raw or DEFAULT_SOURCE_DATE_EPOCH).strip()
+    try:
+        val = int(raw)
+    except ValueError as exc:
+        raise ValueError(f"Invalid SOURCE_DATE_EPOCH {raw!r}: expected integer Unix timestamp") from exc
+    return str(val)
+
+
+def _get_pdf_page_count(pdf_path: Path) -> Optional[int]:
+    pdfinfo_bin = shutil.which("pdfinfo")
+    if pdfinfo_bin is None and Path("/opt/homebrew/bin/pdfinfo").is_file():
+        pdfinfo_bin = "/opt/homebrew/bin/pdfinfo"
+    if pdfinfo_bin is None:
+        return None
+    proc = subprocess.run([pdfinfo_bin, str(pdf_path)], capture_output=True, text=True)
+    if proc.returncode != 0:
+        return None
+    m = re.search(r"^Pages:\s*(\d+)\s*$", proc.stdout, flags=re.MULTILINE)
+    return int(m.group(1)) if m else None
+
+
+def compile_target(
+    cfg: TargetConfig,
+    tex_only: bool = False,
+    copy_root: bool = False,
+    source_date_epoch: Optional[str] = None,
+) -> None:
     if not cfg.input_md.exists():
         raise FileNotFoundError(f"Missing input markdown: {cfg.input_md}")
 
     text = cfg.input_md.read_text(encoding="utf-8")
     lines = text.splitlines()
     extracted_title, body_tex = build_latex_body(
-        lines, is_zh=cfg.is_zh, enable_theorems=True
+        lines,
+        is_zh=cfg.is_zh,
+        enable_theorems=True,
+        include_pillar_figures=(cfg.name in ("en", "zh")),
     )
     full_tex = render_document(cfg, extracted_title, body_tex)
 
@@ -1877,11 +2121,16 @@ def compile_target(cfg: TargetConfig, tex_only: bool = False, copy_root: bool = 
     if tex_only:
         return
 
+    epoch = _resolve_source_date_epoch(source_date_epoch)
+    env = os.environ.copy()
+    env["SOURCE_DATE_EPOCH"] = epoch
+
     cmd = ["tectonic", "-X", "compile", cfg.output_tex.name]
-    print(f"[{cfg.name}] Running: {' '.join(cmd)} (cwd={LATEX_DIR})")
+    print(f"[{cfg.name}] Running: {' '.join(cmd)} (cwd={LATEX_DIR}, SOURCE_DATE_EPOCH={epoch})")
     proc = subprocess.run(
         cmd,
         cwd=str(LATEX_DIR),
+        env=env,
         capture_output=True,
         text=True,
     )
@@ -1899,11 +2148,20 @@ def compile_target(cfg: TargetConfig, tex_only: bool = False, copy_root: bool = 
     underfull_bad = [
         l for l in combined_log.splitlines() if "Underfull \\hbox" in l and "badness 10000" in l
     ]
+    pdf_bytes = cfg.output_pdf.read_bytes()
+    sha256 = hashlib.sha256(pdf_bytes).hexdigest()
+    size_bytes = len(pdf_bytes)
+    page_count = _get_pdf_page_count(cfg.output_pdf)
+    pages_str = f", Pages: {page_count}" if page_count is not None else ""
     print(
         f"[{cfg.name}] Compiled {cfg.output_pdf} | "
         f"Missing chars: {len(missing_chars)}, "
         f"Overfull hbox: {len(overfull)}, "
         f"Underfull (10000): {len(underfull_bad)}"
+    )
+    print(
+        f"[{cfg.name}] SOURCE_DATE_EPOCH={epoch} | "
+        f"Size: {size_bytes:,} bytes{pages_str} | SHA-256: {sha256}"
     )
     for w in missing_chars + overfull + underfull_bad:
         print(f"  WARN: {w}")
@@ -1932,12 +2190,26 @@ def main() -> None:
         action="store_true",
         help="Copy compiled PDF to repository root.",
     )
+    parser.add_argument(
+        "--source-date-epoch",
+        type=str,
+        default=None,
+        help=(
+            "Unix timestamp for deterministic PDF metadata "
+            f"(defaults to SOURCE_DATE_EPOCH env or {DEFAULT_SOURCE_DATE_EPOCH} for {UPSTREAM_COMMIT_DATE}T00:00:00Z)."
+        ),
+    )
     args = parser.parse_args()
 
     configs = get_target_configs()
     targets = ["zh", "en", "corr"] if args.target == "all" else [args.target]
     for t in targets:
-        compile_target(configs[t], tex_only=args.tex_only, copy_root=args.copy_root)
+        compile_target(
+            configs[t],
+            tex_only=args.tex_only,
+            copy_root=args.copy_root,
+            source_date_epoch=args.source_date_epoch,
+        )
 
 
 if __name__ == "__main__":
