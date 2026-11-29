@@ -16,8 +16,6 @@
 
 > **非官方解读声明（Unofficial Exposition Notice）**：本仓库系基于精简可读版 Lean 4 形式化仓库 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) 锚定提交 `72fead102f663d5c7a407964a13dc0cf9d977207`（`72fead10`，2026-11-25；源自 Levent Alpöge 与 Claude 于 2026-11-20 发布的原始 Lean 4 形式化证明，[alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)）独立整理的**非官方自然语言导读与对照手册**，未经原形式化证明作者撰写、审阅或背书。
 
-> **个人项目声明（Personal-Project Disclosure）**：本仓库维护者目前就职于 Google；但本自然语言证明与形式化对照仓库系作者使用个人账号、通过公开版本的 Gemini 4 系列模型生成与整理（The repository maintainer is currently an employee of Google; however, this exposition and correspondence repository was generated using a personal account on public versions of the Gemini 4 family.）。本项目在个人身份下于 Antigravity 独立完成，不代表 Google 的立场、工作成果或官方背书，亦未使用任何 Google 内部非公开资源。
-
 ---
 
 ## 一、仓库结构（双部分 · 三份独立 `amsart` PDF）
@@ -30,8 +28,8 @@
 
 | 语言版本 | Markdown 源码 | `amsart` 排版 PDF（A4） | LaTeX 源码 | 当前页数与体积 | SHA-256（`SOURCE_DATE_EPOCH=1795564800`） |
 |---|---|---|---|---|---|
-| **简体中文** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 45 页 / 766,012 字节 | `2c7d2846bfc42bb8138ea596090619b88cd7eec434e6259f83ededd138117291` |
-| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 52 页 / 528,835 字节 | `5b5b5c8a48fee9b3edc9568cc1c50018e0c67d4025f21d29fb1fc0249ff97998` |
+| **简体中文** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 45 页 / 765,922 字节 | `9774cb491d81327ee840da6f70149d1a267e0110e249c006c9b03d1e9e464c84` |
+| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 52 页 / 528,631 字节 | `e069383cc9a0b9e80df75100633c175e79671aafe0f998377ba964b21661715b` |
 
 ### 第二部分：Lean 4 形式化对照、`src/Lib` 十六大领域索引与验证记录
 
@@ -39,14 +37,14 @@
 
 | 文档 | Markdown 源码 | `amsart` 排版 PDF（A4） | LaTeX 源码 | 当前页数与体积 | SHA-256（`SOURCE_DATE_EPOCH=1795564800`） |
 |---|---|---|---|---|---|
-| **英文技术对照手册** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 58 页 / 338,422 字节 | `c859b65181df2df563fbdd0d9dd1f948c90d20fb4c3d34ea689539b4fb7924a8` |
+| **英文技术对照手册** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 58 页 / 337,472 字节 | `67ee32e15355ba80a0187fad7b1ae870e8f0945c72411c419fb8666baf86ff54` |
 
 第二部分核心内容包括：
 - **第 1 节 · 全局数学符号—Lean 4 对照词典**：将第一部分每个符号、参数、空间、算子与分析预算精确映射至 `src/` 中的 Lean 标识符与定义文件。
 - **第 2 节 · 定理、命题与模块逐一对应**：完整覆盖 `src/Statements.lean`、`src/Main.lean` 以及 `src/New/` 全部 **306** 个文件（合计 **308** 个文件 / **122,410** 行有效代码；由 [`verify_correspondence.py`](./verify_correspondence.py) 持续自动核验）。
 - **第 3 节 · 背景基础库总览（`src/Lib`）**：系统梳理十六大数学基础领域（**495** 个文件 / **177,492** 行有效代码，含零公理配置模块 `src/Lib/Speed.lean` 与 `src/Lib/Base.lean`）。
 - **第 4 节 · 可信计算基（TCB）与内核校验**：说明极小三文件定理边界（`src/Statements.lean`、`src/Main.lean`、`src/New/Main.lean`）及独立 `con-leche` 内核重放记录。
-- **第 5 节 · 三层署名、致谢与个人项目声明**。
+- **第 5 节 · 三层署名与致谢**。
 
 ### 配套可视化讲解视频（约 10 分钟）
 
@@ -216,4 +214,4 @@ python3 latex/build_amsart.py --target corr --copy-root
 - **第一层 · 原作数学形式化归属**：**Levent Alpöge** 与 **Claude**（2026-11-20 发布的 RH 与 Dirichlet GRH 完整 Lean 4 形式化证明；[alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)）。
 - **第二层 · 精简可读源码与社区校验生态**：[`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)（2026-11-25 人类可读重构版）、**Andrew Sutherland**（[math.mit.edu/~drew/grh/](https://math.mit.edu/~drew/grh/)）、[`Deicyde/riemann-hypothesis`](https://github.com/Deicyde/riemann-hypothesis)（`comparator`/`nanoda`）、`con-leche`、**Robin Zhang / ConjectureLabs**（[Hexagon Math `2611.00809`](https://hexagonmath.org/pdf/2611.00809v2)）、**Kaiwen Jin**（[`yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis`](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis)）及 [`tamnd/riemann`](https://github.com/tamnd/riemann)。
 - **第三层 · 自然语言证明整编、双语转译、排版与对照手册**：本仓库维护者（使用 Gemini / Antigravity），依据 [`LICENSE`](./LICENSE) 采用 MIT 协议开源。
-- **个人项目声明**：本仓库维护者目前就职于 Google；但本自然语言证明与形式化对照仓库系作者使用个人账号、通过公开版本的 Gemini 4 系列模型生成与整理（The repository maintainer is currently an employee of Google; however, this exposition and correspondence repository was generated using a personal account on public versions of the Gemini 4 family.）。本项目在个人身份下于 Antigravity 独立完成，不代表 Google 的立场、工作成果或官方背书，亦未使用任何 Google 内部非公开资源。
+- **个人项目声明**：本仓库维护者目前就职于 Google；本项目系作者在个人身份下使用个人账号及公开版本 Gemini 4 模型（于 Antigravity）独立完成，不代表雇主立场、工作成果或官方背书，亦未使用任何内部非公开资源。

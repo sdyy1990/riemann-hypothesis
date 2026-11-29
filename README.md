@@ -16,8 +16,6 @@
 
 > **Unofficial Exposition Notice**: This repository is an **independent, unofficial natural-language exposition and correspondence guide** reconstructed from [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) at pinned commit `72fead102f663d5c7a407964a13dc0cf9d977207` (`72fead10`, 2026-11-25; derived from the 2026-11-20 Lean 4 formalization by Levent Alpöge & Claude, [alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)). It has **not** been authored, reviewed, or endorsed by the upstream formalization authors.
 
-> **Personal-Project Disclosure**: The repository maintainer is currently an employee of Google; however, this exposition and correspondence repository was generated using a personal account on public versions of the Gemini 4 family. Prepared independently in a personal capacity (using Antigravity), it does not represent the views, work, or official endorsement of Google, and uses no proprietary internal resources.
-
 ---
 
 ## 1. Repository Architecture (2-Part, 3-PDF Release)
@@ -30,8 +28,8 @@ Part 1 is written strictly in standard mathematical prose with **zero Lean 4 ide
 
 | Language | Markdown Source | Typeset PDF (`amsart`, A4) | LaTeX Source | Current Size | SHA-256 (`SOURCE_DATE_EPOCH=1795564800`) |
 |---|---|---|---|---|---|
-| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 52 pages / 528,835 bytes | `5b5b5c8a48fee9b3edc9568cc1c50018e0c67d4025f21d29fb1fc0249ff97998` |
-| **Simplified Chinese** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 45 pages / 766,012 bytes | `2c7d2846bfc42bb8138ea596090619b88cd7eec434e6259f83ededd138117291` |
+| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 52 pages / 528,631 bytes | `e069383cc9a0b9e80df75100633c175e79671aafe0f998377ba964b21661715b` |
+| **Simplified Chinese** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 45 pages / 765,922 bytes | `9774cb491d81327ee840da6f70149d1a267e0110e249c006c9b03d1e9e464c84` |
 
 ### Part 2 — Lean 4 Correspondence, `src/Lib` Index & Verification Companion
 
@@ -39,14 +37,14 @@ Part 2 bridges Part 1 line-by-line to the streamlined human-readable Lean 4 refa
 
 | Document | Markdown Source | Typeset PDF (`amsart`, A4) | LaTeX Source | Current Size | SHA-256 (`SOURCE_DATE_EPOCH=1795564800`) |
 |---|---|---|---|---|---|
-| **English Companion** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 58 pages / 338,422 bytes | `c859b65181df2df563fbdd0d9dd1f948c90d20fb4c3d34ea689539b4fb7924a8` |
+| **English Companion** | [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) | [`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf) | [`latex/GRH_Lean4_Correspondence.tex`](./latex/GRH_Lean4_Correspondence.tex) | 58 pages / 337,472 bytes | `67ee32e15355ba80a0187fad7b1ae870e8f0945c72411c419fb8666baf86ff54` |
 
 Contents of Part 2:
 - **§1 Global Mathematical Notation to Lean 4 Dictionary**: Maps every symbol, parameter, space, operator, and analytic budget in Part 1 to its exact Lean 4 identifier and defining module.
 - **§2 Theorem, Proposition & File Correspondence**: Full mapping from Part 1 §§1–7 across `src/Statements.lean`, `src/Main.lean`, and all **306** files of `src/New/` (**308** files / **122,410** effective LOC total; continuously checked by [`verify_correspondence.py`](./verify_correspondence.py)).
 - **§3 Background Library Overview (`src/Lib`)**: Technical index of all **16** foundational domains (**495** files / **177,492** effective LOC, including the zero-axiom `src/Lib/Speed.lean` & `src/Lib/Base.lean` configuration).
 - **§4 Trusted Computing Base (TCB) & Verification**: Three-file statement boundary (`src/Statements.lean`, `src/Main.lean`, `src/New/Main.lean`) and independent `con-leche` kernel replay records.
-- **§5 Attribution, Credits & Personal-Project Disclosure**.
+- **§5 Attribution & Credits**.
 
 ### Companion Visual Walkthrough Videos (~10 min)
 
@@ -216,4 +214,4 @@ If you are an AI agent (or human running an agent) auditing this repo or draftin
 - **Tier 1 — Original Mathematical Formalization**: **Levent Alpöge** & **Claude** (2026-11-20 Lean 4 formalization of RH & Dirichlet GRH; [alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)).
 - **Tier 2 — Streamlined Source & Community Verification Ecosystem**: [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) (2026-11-25 human-readable refactoring), **Andrew Sutherland** ([math.mit.edu/~drew/grh/](https://math.mit.edu/~drew/grh/)), [`Deicyde/riemann-hypothesis`](https://github.com/Deicyde/riemann-hypothesis) (`comparator`/`nanoda`), `con-leche`, **Robin Zhang** / ConjectureLabs ([Hexagon Math `2611.00809`](https://hexagonmath.org/pdf/2611.00809v2)), **Kaiwen Jin** ([`yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis`](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis)), and [`tamnd/riemann`](https://github.com/tamnd/riemann).
 - **Tier 3 — Natural-Language Exposition, Bilingual Translation, Typesetting & Correspondence**: The repository maintainer (using Gemini in Antigravity), released under the MIT License ([`LICENSE`](./LICENSE)).
-- **Personal-Project Disclosure**: The repository maintainer is currently an employee of Google; however, this exposition and correspondence repository was generated using a personal account on public versions of the Gemini 4 family. Prepared independently in a personal capacity (using Antigravity), it does not represent the views, work, or official endorsement of Google, and uses no proprietary internal resources.
+- **Personal-Project Disclosure**: The repository maintainer is currently a Google employee; this project was created independently in a personal capacity using a personal account on public Gemini 4 models (in Antigravity), with no employer endorsement or internal resources.

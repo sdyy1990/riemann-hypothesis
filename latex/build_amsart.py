@@ -1677,9 +1677,9 @@ def get_target_configs() -> Dict[str, TargetConfig]:
                 r"非官方自然语言证明导读、整编与 \LaTeX{} 排版：本仓库维护者（\texttt{yeyu.space}，using Gemini in Antigravity），"
                 rf"基于精简可读版 Lean~4 形式化仓库 {zh_pin}（源自 Levent Alp\"oge 与 Claude 2026-11-20 的原始 Lean~4 形式化证明，"
                 r"\texttt{alpo.ge/remark.pdf}）。声明：本文系独立的非官方自然语言解读，未经原形式化证明作者撰写、审阅或背书。"
-                r"个人项目声明：本仓库维护者目前就职于 Google；但本仓库及其证明文本、脚本与 PDF 均系作者以个人身份、"
-                r"通过个人账号在公开版本的 Gemini~4 系列模型（Antigravity）上独立生成，"
-                r"不代表 Google 的立场、工作成果或官方背书，亦未使用任何 Google 内部专有资源。\spacefactor=3000\relax"
+                r"个人项目声明：本仓库维护者目前就职于 Google；本项目系作者以个人身份、"
+                r"使用个人账号及公开版本 Gemini~4 模型（Antigravity）独立完成，"
+                r"不代表雇主立场、工作成果或官方背书，亦未使用任何内部非公开资源。\spacefactor=3000\relax"
             ),
             abstract=(
                 r"本文系基于精简可读版 Lean~4 形式化仓库 \texttt{lsernau/grh-lean}（源自 Levent Alp\"oge 与 Claude 2026-11-20 的原始形式化证明）"
@@ -1707,10 +1707,9 @@ def get_target_configs() -> Dict[str, TargetConfig]:
                 rf"reconstructed from the streamlined Lean~4 formalization {en_pin} (derived from the 2026-11-20 Lean~4 formalization "
                 r"by Levent Alp\"oge and Claude, \texttt{alpo.ge/remark.pdf}). Notice: this is an independent, unofficial exposition and has not been "
                 r"authored, reviewed, or endorsed by the upstream formalization authors. "
-                r"Personal-project disclosure: the repository maintainer is currently an employee of Google; however, this repository and its expositions, "
-                r"scripts, and PDFs were generated independently in a personal capacity using a personal account on public versions "
-                r"of the Gemini~4 model family (in Antigravity). It represents no views, work, or official endorsement of Google, "
-                r"and uses no proprietary internal resources."
+                r"Personal-project disclosure: the repository maintainer is currently a Google employee; this project was created "
+                r"independently in a personal capacity using a personal account on public Gemini~4 models (in Antigravity), "
+                r"with no employer endorsement or internal resources."
             ),
             abstract=(
                 r"This unofficial monograph presents an independent, self-contained natural-language exposition of the proof of the Riemann Hypothesis (RH) "
@@ -1741,10 +1740,9 @@ def get_target_configs() -> Dict[str, TargetConfig]:
                 rf"{en_pin}, derived from the original 2026-11-20 formalization by Levent Alp\"oge and Claude "
                 r"(\texttt{alpo.ge/remark.pdf}). Notice: this companion is an independent, unofficial reference and has not been authored, "
                 r"reviewed, or endorsed by the upstream formalization authors. "
-                r"Personal-project disclosure: the repository maintainer is currently an employee of Google; however, this repository and its expositions, "
-                r"correspondence manual, scripts, and PDFs were generated independently in a personal capacity using a personal account "
-                r"on public versions of the Gemini~4 model family (in Antigravity). It does not represent the views, work, or official "
-                r"endorsement of Google, and uses no proprietary internal resources."
+                r"Personal-project disclosure: the repository maintainer is currently a Google employee; this companion was created "
+                r"independently in a personal capacity using a personal account on public Gemini~4 models (in Antigravity), "
+                r"with no employer endorsement or internal resources."
             ),
             abstract=(
                 r"This companion reference documents the exact correspondence between the self-contained natural-language proof of RH and "

@@ -12,8 +12,6 @@
 
 > **Unofficial Attribution Notice**: The mathematical proof of the Riemann Hypothesis (RH) and Generalized Riemann Hypothesis (GRH) belongs entirely to **Levent Alpöge & Claude** (2026-11-20 Lean 4 formalization, [alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)), and the streamlined readable Lean 4 refactoring belongs to [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean). This repository's reusable contribution lies in the **reproducible verification/exposition methodology** and the **open record of formal compression experiments and mathematical obstructions** documented below.
 
-> **Personal-Project Disclosure**: The repository maintainer is currently an employee of Google; however, this repository, its experiments, and all prose documents were produced independently in a personal capacity using a personal account on public LLM models (in Antigravity). It does not represent the views, work, or official endorsement of Google, and uses no proprietary internal resources.
-
 ---
 
 ## Executive Summary: Why Methodology & Negative Results Are the Real Contribution
