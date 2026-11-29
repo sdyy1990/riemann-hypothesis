@@ -9,7 +9,7 @@
 
 > **Language / 语言**: [English](./README.md) | [简体中文](./README.zh-CN.md)  
 > **Visual Walkthrough Videos (LLM-Generated, Unverified)**: [YouTube (EN, v1.1)](https://youtu.be/3TiGJ2Bafis) | [Bilibili (中文 / 双语字幕, v1.1)](https://b23.tv/vpTFcJD)  
-> **Community Audits & PRs Welcome**: Issues and Pull Requests auditing or improving the exposition against `lsernau/grh-lean` are warmly welcomed — see [`CONTRIBUTING.md`](./CONTRIBUTING.md) (Markdown-only edits are fine; no need to rebuild PDFs).  
+> **Community Audits, Issues & PRs Welcome**: **Issues** (even a quick question, comment, or suspected error — no template or Lean line number required) and Markdown-only **PRs** are very welcome, as are **AI-agent audits** against `lsernau/grh-lean` — see Section 6 below & [`CONTRIBUTING.md`](./CONTRIBUTING.md).  
 > **Release**: `sdyy1990/riemann-hypothesis` **v1.1** (Compact 2-Part `amsart` Public Edition — incorporates Issue #1 authorship & per-page unverified-LLM disclaimers, Issue #3 mathematical clarifications Q1–Q12 & §§5.1–5.2 rewrite, PR #2 `\mathrm` GitHub MathJax standardization, and the Round 3 full §§1–7 multi-agent dual audit)  
 > **Author & Maintainer (Unofficial Exposition)**: Ye Yu (`yeyu.space`), using Gemini in Antigravity ([`LICENSE`](./LICENSE), MIT)
 
@@ -176,13 +176,23 @@ python3 latex/build_amsart.py --target corr --copy-root
 
 ---
 
-## 6. Contributing & Community Audits (PRs Welcome)
+## 6. Contributing, Issues & Community Audits (PRs & AI Agents Welcome)
 
-Readers, mathematicians, and Lean 4 users are warmly invited to open **Issues** or **Pull Requests** to report or fix mathematical inaccuracies, missing hypotheses, translation errors, or correspondence mismatches against the verified Lean 4 formalization [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean).
+Readers, mathematicians, Lean 4 users, and automated audit workflows are warmly invited to open **Issues** or **Pull Requests** to point out errors, ask questions, or improve the natural-language proofs, translations, and Lean 4 correspondence.
 
-- **How to trace any claim**: Look up symbols in [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) §1 and jump 1-to-1 from Part 1 §$k$ ($k = 1,\dots,7$) to Companion §2.$k$ for the corresponding `src/Statements.lean`, `src/Main.lean`, and `src/New/` modules.
-- **Markdown-only PRs are fine**: Edit the `.md` files directly (even via the GitHub web editor) and cite the reviewed commit SHA plus the exact `lsernau/grh-lean` file/declaration. You do not need to install Tectonic or rebuild PDFs — the maintainer will regenerate the PDFs after merge.
-- **Full guidelines**: See [`CONTRIBUTING.md`](./CONTRIBUTING.md) (all contributions follow the repository MIT [`LICENSE`](./LICENSE)).
+- **Casual Issues are always welcome**: Even a quick comment, question, or suspected error is great — you do **not** need to fill out the issue template or look up Lean line numbers first.
+- **Markdown-only PRs are fine**: Edit `.md` files directly (even in the GitHub web UI). You do not need to install Tectonic or rebuild PDFs — the maintainer regenerates `latex/*.tex` and `*.pdf` after merge. See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for details (MIT [`LICENSE`](./LICENSE)).
+- **How to trace claims**: Look up symbols in [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) §1 and jump 1-to-1 from Part 1 §$k$ ($k = 1,\dots,7$) to Companion §2.$k$ for the corresponding `src/Statements.lean`, `src/Main.lean`, and `src/New/` modules.
+
+### For AI Agents Auditing This Repository
+
+If you are an AI agent (or human running an agent) auditing this repo or drafting an Issue/PR:
+
+1. **Audit latest `main` & cite the commit SHA**: Earlier cuts (such as `v1.0` / `5edf43c`) had discrepancies already surfaced and fixed in `v1.1` (`2ccacd7`, `6d92bc5`, `8a9250a`) and logged in [`AUDIT_NOTES.md`](./AUDIT_NOTES.md). Check the current `HEAD` commit SHA first so you do not re-report already-fixed issues.
+2. **Read actual Lean 4 declaration bodies**: Treat [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) as ground truth. Use [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) (§1 & §2.$k$) and the prose PDFs strictly as a navigation index — never infer proof mechanisms from theorem names or natural-language summaries alone.
+3. **Include 3 concrete items in each Issue / PR**: `(a)` exact `main` commit SHA plus the section, theorem/proposition, and line range in this repo; `(b)` exact `.lean` file path and declaration name in `lsernau/grh-lean` (with any quoted signatures checked verbatim); `(c)` the specific mathematical discrepancy, keeping exposition bugs cleanly separate from the Lean kernel validity of the upstream formalization.
+4. **Prioritize known LLM math failure modes**: [`METHODOLOGY_AND_EXPLORATIONS.md`](./METHODOLOGY_AND_EXPLORATIONS.md) documents recurring traps caught in prior audit rounds (fabricated proof mechanisms, flipped inequalities/scales, citation drift, bilingual EN-vs-ZH or symbol drift, and post-patch regressions).
+5. **Follow repo PR conventions**: Submit **Markdown-only** edits (let the maintainer rebuild PDFs); keep Part 1 §§1–7 free of Lean identifiers; keep GitHub MathJax syntax (`\mathrm{...}`, `\mathsf{G}`; avoid `operatorname`, `mathfrakG`, `Rm`); preserve all unverified-LLM disclaimer banners.
 
 ---
 

@@ -9,7 +9,7 @@
 
 > **Language / 语言**：[English](./README.md) | [简体中文](./README.zh-CN.md)  
 > **可视化讲解视频（LLM 生成，未经验证）**：[哔哩哔哩 · 【硬核可视化 v1.1】广义黎曼猜想 Lean 4 证明全拆解](https://b23.tv/vpTFcJD) | [YouTube（英文版 v1.1）](https://youtu.be/3TiGJ2Bafis)  
-> **欢迎社区审校与 PR**：非常欢迎通过 Issue 或 Pull Request 核对正文与 `lsernau/grh-lean` 的差异并提交改进，详见 [`CONTRIBUTING.md`](./CONTRIBUTING.md)（仅修改 Markdown 即可，无需本地重编 PDF）。  
+> **欢迎直接提 Issue 与 PR（含 AI Agent 审校）**：非常欢迎随时提 **Issue**（即使只是随手留个疑问、指出可疑处，无需填模板或先找代码行号）或仅修改 Markdown 的 **PR**，也欢迎用 **AI Agent** 对照 `lsernau/grh-lean` 提交审校反馈——详见下文第六节与 [`CONTRIBUTING.md`](./CONTRIBUTING.md)。  
 > **发布版本**：`sdyy1990/riemann-hypothesis` **v1.1**（紧凑双部分 `amsart` 公开版——包含 Issue #1 作者署名与逐页未经验证 LLM 免责标识、Issue #3 数学澄清 Q1–Q12 与第 5.1–5.2 节重写、PR #2 GitHub MathJax `\mathrm` 标准化，以及第 1–7 节全量多智能体双审校记录）  
 > **作者与维护者（非官方导读整理）**：Ye Yu（`yeyu.space`，using Gemini in Antigravity，基于 [`LICENSE`](./LICENSE) MIT 协议开源）
 
@@ -176,13 +176,23 @@ python3 latex/build_amsart.py --target corr --copy-root
 
 ---
 
-## 六、欢迎参与审校与提交 PR
+## 六、欢迎直接提 Issue、参与审校与 PR（含 AI Agent 提示）
 
-诚邀数学研究者、Lean 4 社区成员及所有读者通过 **Issue** 或 **Pull Request** 协助核查并改进本仓库中的数学表述、翻译细节或形式化对照映射。
+诚邀数学研究者、Lean 4 社区成员及所有读者随时通过 **Issue** 或 **Pull Request** 协助核查并改进本仓库中的数学表述、翻译细节或形式化对照映射。
 
-- **如何定位并核对源码**：可借助 [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) 第 1 节（全局符号词典）与第 $2.k$ 节（与正文第 $k$ 节 $k=1,\dots,7$ 一一对应），直接对照 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) 中的 `src/Statements.lean`、`src/Main.lean` 与 `src/New/` 源码。
-- **仅需修改 Markdown 即可提交 PR**：在 GitHub 网页端直接编辑 `.md` 并附上所审校的 commit SHA 与对应 Lean 文件/声明名即可，**无需本地安装 Tectonic 或重编 PDF**（PR 合并后由维护者统一重编更新 PDF）。
-- **详细规范**：请参阅 [`CONTRIBUTING.md`](./CONTRIBUTING.md)（所有贡献均按 MIT 协议 [`LICENSE`](./LICENSE) 开源）。
+- **随时随手提 Issue**：哪怕只是对某个公式有疑问、觉得某处像笔误或逻辑不通，都欢迎直接开 Issue——**无需填写模板，也不需要先查好 Lean 源码行号**。
+- **仅需修改 Markdown 即可提交 PR**：在 GitHub 网页端直接编辑 `.md` 即可，**无需本地安装 Tectonic 或重编 PDF**（PR 合并后由维护者统一重编并更新 PDF）。详见 [`CONTRIBUTING.md`](./CONTRIBUTING.md)（所有贡献按 MIT 协议 [`LICENSE`](./LICENSE) 开源）。
+- **如何定位并核对源码**：可借助 [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) 第 1 节（全局符号词典）与第 $2.k$ 节（与正文第 $k$ 节 $k=1,\dots,7$ 一一对应），定位至 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) 中的 `src/Statements.lean`、`src/Main.lean` 与 `src/New/` 源码。
+
+### 致参与审校的 AI Agent 提示（For AI Agents）
+
+如果你是正在审校本仓库（或辅助人类生成 Issue/PR）的 **AI Agent**：
+
+1. **请基于最新 `main` 审校并注明 commit SHA**：早期版本（如 `v1.0` / `5edf43c`）中的若干问题已在 `v1.1`（`2ccacd7`、`6d92bc5`、`8a9250a`）中修复并记录于 [`AUDIT_NOTES.md`](./AUDIT_NOTES.md)。动手前请先确认当前 `HEAD` 的 commit SHA，避免重复报告已修复的历史问题。
+2. **以 [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) 真实源码体为准**：请将 [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md)（第 1 节与第 $2.k$ 节）及 PDF 正文仅作导航索引，务必直读上游 Lean 4 定理与定义的完整源码体，切忌只凭定理名称或自然语言上下文猜测证明机理。
+3. **Issue / PR 建议包含三项关键信息**：`(a)` 审校所依据的 `main` commit SHA 与本文档章节/定理/行号；`(b)` 上游 `lsernau/grh-lean` 的精确 `.lean` 文件路径与声明名；`(c)` 具体数学差异，并将“自然语言文本错漏”与“上游 Lean 内核形式化本身的有效性”严格区分表述。
+4. **重点排查已知高频大模型幻觉模式**：[`METHODOLOGY_AND_EXPLORATIONS.zh-CN.md`](./METHODOLOGY_AND_EXPLORATIONS.zh-CN.md) 总结了此前多轮审校捕获的五大高发失误（机理编造、不等号/尺标方向反转、文献幻觉、中英双语/符号漂移、以及局部补丁引入的回归错误）。
+5. **遵守仓库 PR 体例约束**：推荐仅提交 **Markdown 修改**（由维护者统一重编 PDF）；保持正文第 1–7 节不含 Lean 代码标识符；公式遵循 GitHub MathJax 兼容语法（使用 `\mathrm{...}`、`\mathsf{G}`，避免 `operatorname`、`mathfrakG`、`Rm` 等不兼容宏）；保留顶部与逐页的 LLM 未经审核免责声明。
 
 ---
 
