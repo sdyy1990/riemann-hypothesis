@@ -28,8 +28,8 @@
 
 | 语言版本 | Markdown 源码 | `amsart` 排版 PDF（A4） | LaTeX 源码 | 当前页数与体积 |
 |---|---|---|---|---|
-| **简体中文** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 43 页 / 715,357 字节 |
-| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 50 页 / 491,558 字节 |
+| **简体中文** | [`GRH_Proof_ZH.md`](./GRH_Proof_ZH.md) | [`GRH_Proof_ZH.pdf`](./GRH_Proof_ZH.pdf) | [`latex/GRH_Proof_ZH.tex`](./latex/GRH_Proof_ZH.tex) | 43 页 / 737,132 字节 |
+| **English** | [`GRH_Proof_EN.md`](./GRH_Proof_EN.md) | [`GRH_Proof_EN.pdf`](./GRH_Proof_EN.pdf) | [`latex/GRH_Proof_EN.tex`](./latex/GRH_Proof_EN.tex) | 50 页 / 501,475 字节 |
 
 ### 第二部分：Lean 4 形式化对照、`src/Lib` 十六大领域索引与验证记录
 

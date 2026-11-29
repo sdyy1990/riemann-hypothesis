@@ -9,7 +9,7 @@
 
 > **Author (Unofficial Exposition)**: Ye Yu (`yeyu.space`), using Gemini in Antigravity ([`LICENSE`](./LICENSE), MIT)  
 > **Source Basis (Upstream Formalization)**: Reconstructed from [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean), derived from the 2026-11-20 Lean 4 formalization by Levent Alpöge & Claude ([alpo.ge/remark.pdf](https://alpo.ge/remark.pdf)). **Notice**: This is an independent, unofficial exposition and has not been authored, reviewed, or endorsed by the upstream formalization authors.  
-> **Companion Part 2 (Lean 4 Correspondence, Library Index & Verification)**: [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) ([`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf))  
+> **Companion Part 2 (Lean 4 Correspondence, Library Index & Verification)**: [`GRH_Lean4_Correspondence.md`](./GRH_Lean4_Correspondence.md) ([`GRH_Lean4_Correspondence.pdf`](./GRH_Lean4_Correspondence.pdf)) — this document omits Lean identifiers for readability; look up **symbols/parameters** in Companion §1, **Part 1 §$k$ theorems & propositions** in Companion §2.$k$ ($k = 1,\dots,7$, mapping directly to `src/Statements.lean`, `src/Main.lean`, and `src/New/`), **background modules** in §3 (`src/Lib/`), and the **3-file TCB & kernel replay logs** in §4 (likewise LLM-generated and not human-audited; verify claims directly in [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean)).  
 > **Personal-Project Disclosure**: The repository maintainer is currently an employee of Google; however, this exposition was generated using a personal account on public versions of the Gemini 4 family, independently in a personal capacity (using Antigravity) with no proprietary internal resources and no Google endorsement.
 
 ---

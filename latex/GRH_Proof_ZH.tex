@@ -134,6 +134,10 @@
 \textbf{重要免责声明（LLM 生成文本——未经数学专业审校）。} 本项目整理者不具备超过本科水平的数学能力，并未对文本内容进行认真审核，对自然语言内容的准确性、忠实性与正确性不作任何保证。本文本由大语言模型（LLM）生成，可能存在逻辑错误、遗漏或误译；其为非官方文本，亦未经原形式化证明作者审阅或背书。\textbf{整个项目中唯一具有确定性的部分，仅限于底层 Lean~4 形式化证明代码已成功编译并通过 Lean 内核验证（仅依赖三条标准公理）。}
 }}
 \par\vspace{6pt}
+\noindent\fbox{\parbox{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}{\footnotesize\emergencystretch=1.5em
+\textbf{配套 Lean~4 定理与源码对照查询指南。} 为保持纯数学可读性，本文正文不含 Lean~4 标识符与文件路径。同一仓库（\texttt{github.com/sdyy1990/riemann-hypothesis}）旁配有技术对照文档 \texttt{GRH\_Lean4\_Correspondence.pdf}（及 \texttt{.md}），将本文逐项映射至上游精简版 Lean~4 源码库 \texttt{lsernau/grh-lean}（803 个文件、299,902 行有效代码），可按以下方式快速定位：\textbf{（1）按数学符号或参数查：}查对照文档第~1 节（全局符号---Lean~4 词典），直接获取精确标识符与定义文件；\textbf{（2）按章节、定理或命题编号查：}本文第~$k$ 节与对照文档第~$2.k$ 节一一对应（$k=1,\dots,7$：第~2.1 节主定理，第~2.2 节解析归约，第~2.3 节容许数据与高度，第~2.4 节主不等式闭合，第~2.5--2.7 节对应定理~A、B、C），可直接跳转至 \texttt{src/Statements.lean}、\texttt{src/Main.lean} 与 \texttt{src/New/} 对应模块；\textbf{（3）查基础库与内核校验：}见第~3 节（\texttt{src/Lib/} 十六大领域索引）与第~4 节（三文件可信计算基与独立内核重放日志）。\emph{注：对照文档同样由 LLM 生成且未经人工审核，仅作检索索引使用，任何数学断言请直接以 Lean~4 源码为准。}
+}}
+\par\vspace{6pt}
 
 \setcounter{secnumdepth}{0}
 \setcounter{tocdepth}{2}

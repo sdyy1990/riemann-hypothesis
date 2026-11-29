@@ -1777,6 +1777,51 @@ def render_document(cfg: TargetConfig, extracted_title: str, body_tex: str) -> s
         + "\n}}\n\\par\\vspace{6pt}\n"
     )
 
+    companion_box = ""
+    if cfg.name == "en":
+        companion_text = (
+            r"\textbf{Companion Lean~4 Correspondence \& Lookup Guide.} "
+            r"This document intentionally omits Lean identifiers for mathematical readability. "
+            r"A companion file in the same repository (\texttt{github.com/sdyy1990/riemann-hypothesis}), "
+            r"\texttt{GRH\_Lean4\_Correspondence.pdf} (and \texttt{.md}), maps this exposition to the upstream "
+            r"Lean~4 codebase \texttt{lsernau/grh-lean} (803 files, 299,902 effective lines): "
+            r"\textbf{(1)~By symbol or parameter:} consult \S1 (\emph{Global Mathematical Notation to Lean~4 Dictionary}) "
+            r"for exact Lean identifiers and defining files; "
+            r"\textbf{(2)~By section, theorem, or proposition:} Part~1 \S$k$ maps directly to Companion \S$2.k$ "
+            r"($k = 1,\dots,7$: \S2.1 main statements, \S2.2 analytic reduction, \S2.3 admissible data \& heights, "
+            r"\S2.4 main closure, and \S2.5--\S2.7 Theorems~A--C) with file paths in \texttt{src/Statements.lean}, "
+            r"\texttt{src/Main.lean}, and \texttt{src/New/}; "
+            r"\textbf{(3)~Library \& verification:} see \S3 for the 16-domain \texttt{src/Lib/} index and \S4 for "
+            r"the 3-file Trusted Computing Base and kernel replay logs. "
+            r"\emph{Note: the companion document is likewise LLM-generated and not human-audited; use it as a "
+            r"navigation index and verify claims directly in the Lean~4 source.}"
+        )
+        companion_box = (
+            "\\noindent\\fbox{\\parbox{\\dimexpr\\textwidth-2\\fboxsep-2\\fboxrule\\relax}"
+            "{\\footnotesize\\emergencystretch=1.5em\n"
+            + companion_text
+            + "\n}}\n\\par\\vspace{6pt}\n"
+        )
+    elif cfg.name == "zh":
+        companion_text = (
+            r"\textbf{配套 Lean~4 定理与源码对照查询指南。} "
+            r"为保持纯数学可读性，本文正文不含 Lean~4 标识符与文件路径。同一仓库（\texttt{github.com/sdyy1990/riemann-hypothesis}）"
+            r"旁配有技术对照文档 \texttt{GRH\_Lean4\_Correspondence.pdf}（及 \texttt{.md}），将本文逐项映射至上游精简版 "
+            r"Lean~4 源码库 \texttt{lsernau/grh-lean}（803 个文件、299,902 行有效代码），可按以下方式快速定位："
+            r"\textbf{（1）按数学符号或参数查：}查对照文档第~1 节（全局符号---Lean~4 词典），直接获取精确标识符与定义文件；"
+            r"\textbf{（2）按章节、定理或命题编号查：}本文第~$k$ 节与对照文档第~$2.k$ 节一一对应（$k=1,\dots,7$：第~2.1 节主定理，"
+            r"第~2.2 节解析归约，第~2.3 节容许数据与高度，第~2.4 节主不等式闭合，第~2.5--2.7 节对应定理~A、B、C），"
+            r"可直接跳转至 \texttt{src/Statements.lean}、\texttt{src/Main.lean} 与 \texttt{src/New/} 对应模块；"
+            r"\textbf{（3）查基础库与内核校验：}见第~3 节（\texttt{src/Lib/} 十六大领域索引）与第~4 节（三文件可信计算基与独立内核重放日志）。"
+            r"\emph{注：对照文档同样由 LLM 生成且未经人工审核，仅作检索索引使用，任何数学断言请直接以 Lean~4 源码为准。}"
+        )
+        companion_box = (
+            "\\noindent\\fbox{\\parbox{\\dimexpr\\textwidth-2\\fboxsep-2\\fboxrule\\relax}"
+            "{\\footnotesize\\emergencystretch=1.5em\n"
+            + companion_text
+            + "\n}}\n\\par\\vspace{6pt}\n"
+        )
+
     return (
         preamble
         + rf"""
@@ -1793,7 +1838,7 @@ def render_document(cfg: TargetConfig, extracted_title: str, body_tex: str) -> s
 \end{{abstract}}
 
 \maketitle
-{disclaimer_box}
+{disclaimer_box}{companion_box}
 \setcounter{{secnumdepth}}{{0}}
 \setcounter{{tocdepth}}{{2}}
 \makeatletter
